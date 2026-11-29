@@ -1,0 +1,8 @@
+{
+  "name": "MauPintar SAS Kelas 2",
+  "description": "Aplikasi persiapan ujian SAS Ganjil Kelas 2 SD Kabupaten Sidoarjo untuk bimbingan belajar MauPintar dengan tema Minecraft, suara pemandu, materi inti Kurikulum Merdeka, pengawas layar anti-cheat, dan sinkronisasi Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
