@@ -31,14 +31,14 @@ export const QUESTIONS_PART_2: Question[] = [
     "id": "pai-3",
     "number": 3,
     "subjectId": "pai",
-    "prompt": "Perhatikan bacaan ayat keempat dari Surah An-Nas berikut: \"Min syarril-waswasil-khannas\". Ayat tersebut mengajarkan agar kita berlindung kepada Allah Swt. dari kejahatan bisikan setan yang selalu ....",
+    "prompt": "Perhatikan bacaan ayat keempat dari Surah An-Nas berikut: \"Min syarril-waswaasil-khannaas\". Ayat tersebut mengajarkan agar kita berlindung kepada Allah Swt. dari kejahatan bisikan setan yang selalu ....",
     "options": [
       "bersembunyi dan membisikkan kejahatan ke dada",
       "mengajak manusia berbuat kebaikan dan sedekah",
       "mengingatkan manusia untuk segera menunaikan salat"
     ],
     "correctIndex": 0,
-    "explanation": "Ayat ke-4 Surah An-Nas berlindung dari kejahatan bisikan setan yang bersembunyi."
+    "explanation": "Ayat ke-4 Surah An-Nas berbunyi 'Min syarril-waswaasil-khannaas', yang artinya dari kejahatan (bisikan) setan yang bersembunyi."
   },
   {
     "id": "pai-4",
@@ -70,14 +70,14 @@ export const QUESTIONS_PART_2: Question[] = [
     "id": "pai-6",
     "number": 6,
     "subjectId": "pai",
-    "prompt": "Dalam ilmu makharijul huruf, huruf-huruf seperti Hamzah (ء), Ha' (هـ), 'Ain (ع), dan Ha' kecil (ح) tempat keluarnya bunyi berasal dari saluran ....",
+    "prompt": "Dalam ilmu makharijul huruf, huruf-huruf seperti Hamzah (ء), Ha' besar (هـ), 'Ain (ع), dan Ha' kecil (ح) tempat keluarnya bunyi berasal dari saluran ....",
     "options": [
       "tenggorokan (Al-Halq) dengan pelafalan yang jelas",
       "rongga mulut (Al-Jauf) untuk bacaan panjang",
       "pangkal hidung (Al-Khaisyum) untuk bacaan dengung"
     ],
     "correctIndex": 0,
-    "explanation": "Huruf ء، هـ، ع، ح، غ، خ keluar dari tenggorokan (Al-Halq)."
+    "explanation": "Enam huruf hijaiah (ء، هـ، ع، ح، غ، خ) memiliki makhraj di tenggorokan (Al-Halq)."
   },
   {
     "id": "pai-7",
@@ -111,12 +111,12 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pai",
     "prompt": "Bukti nyata bahwa Allah Swt. memiliki sifat Al-Hafiiz (Maha Memelihara) di alam semesta ini dapat kita saksikan melalui keteraturan ciptaan-Nya, yaitu ....",
     "options": [
-      "langit dan bumi tetap kokoh tidak bertabrakan",
+      "matahari, bulan, dan bumi beredar teratur tanpa bertabrakan",
       "manusia dapat menciptakan gunung dan lautan",
       "tumbuhan hidup subur tanpa air dan cahaya"
     ],
     "correctIndex": 0,
-    "explanation": "Keteraturan langit dan bumi tidak bertabrakan membuktikan Allah Al-Hafiiz (Maha Memelihara)."
+    "explanation": "Peredaran matahari, bulan, dan bumi yang teratur tanpa bertabrakan membuktikan Allah Al-Hafiiz (Maha Memelihara alam semesta)."
   },
   {
     "id": "pai-10",
@@ -285,7 +285,7 @@ export const QUESTIONS_PART_2: Question[] = [
       "dua puluh rakaat dalam lima waktu salat"
     ],
     "correctIndex": 0,
-    "explanation": "Total rakaat salat fardu 5 waktu dalam sehari semalam adalah 17 rakaat."
+    "explanation": "Total rakaat salat fardu 5 waktu dalam sehari semalam adalah 17 rakaat, terdiri atas Subuh (2), Zuhur (4), Asar (4), Magrib (3), dan Isya (4)."
   },
   {
     "id": "pai-23",
@@ -317,59 +317,59 @@ export const QUESTIONS_PART_2: Question[] = [
     "id": "pai-25",
     "number": 25,
     "subjectId": "pai",
-    "prompt": "Nabi Nuh as. adalah putra dari Lamik yang diutus oleh Allah Swt. untuk berdakwah mengajak kaum Bani Rasib meninggalkan penyembahan berhala dan hanya menyembah Allah Swt. Dalam urutan dua puluh lima nabi dan rasul, Nabi Nuh as. merupakan ....",
+    "prompt": "Nabi Nuh a.s. adalah putra dari Lamik yang diutus oleh Allah Swt. untuk berdakwah mengajak kaum Bani Rasib meninggalkan penyembahan berhala dan hanya menyembah Allah Swt. Dalam urutan dua puluh lima nabi dan rasul, Nabi Nuh a.s. merupakan ....",
     "options": [
       "rasul pertama yang diutus ke muka bumi",
       "nabi penutup seluruh nabi dan rasul",
       "rasul yang menerima kitab suci Injil"
     ],
     "correctIndex": 0,
-    "explanation": "Nabi Nuh as. adalah rasul pertama yang diutus Allah Swt. ke bumi."
+    "explanation": "Nabi pertama adalah Nabi Adam a.s., sedangkan rasul pertama yang diutus Allah Swt. kepada umat manusia yang menyimpang adalah Nabi Nuh a.s."
   },
   {
     "id": "pai-26",
     "number": 26,
     "subjectId": "pai",
-    "prompt": "Karena memiliki keteguhan hati, kesabaran, dan ketabahan yang sangat luar biasa dalam menyampaikan dakwah selama 950 tahun, Nabi Nuh as. mendapat gelar istimewa dari Allah Swt. sebagai salah satu dari lima rasul ....",
+    "prompt": "Karena memiliki keteguhan hati, kesabaran, dan ketabahan yang sangat luar biasa dalam menyampaikan dakwah selama 950 tahun, Nabi Nuh a.s. mendapat gelar istimewa dari Allah Swt. sebagai salah satu dari lima rasul ....",
     "options": [
       "Rasul Ulul Azmi yang sangat tabah hatinya",
       "Khulafaur Rasyidin sahabat utama Nabi Muhammad saw.",
       "Asmaulhusna nama-nama Allah yang sangat indah"
     ],
     "correctIndex": 0,
-    "explanation": "Nabi Nuh as. termasuk Rasul Ulul Azmi karena keteguhan hati dan kesabarannya luar biasa."
+    "explanation": "Nabi Nuh a.s. termasuk salah satu dari lima Rasul Ulul Azmi (Nuh a.s., Ibrahim a.s., Musa a.s., Isa a.s., dan Muhammad saw.) karena keteguhan hati dan kesabarannya luar biasa."
   },
   {
     "id": "pai-27",
     "number": 27,
     "subjectId": "pai",
-    "prompt": "Meskipun Nabi Nuh as. berdakwah dengan penuh kasih sayang dan lemah lembut selama ratusan tahun, sebagian besar kaumnya tetap ingkar dan menolak beriman. Bahkan salah satu putra kandung Nabi Nuh as. sendiri ikut membangkang dan menolak naik ke kapal, yaitu bernama ....",
+    "prompt": "Meskipun Nabi Nuh a.s. berdakwah dengan penuh kasih sayang dan lemah lembut selama ratusan tahun, sebagian besar kaumnya tetap ingkar dan menolak beriman. Bahkan salah satu putra kandung Nabi Nuh a.s. sendiri ikut membangkang dan menolak naik ke kapal, yaitu bernama ....",
     "options": [
       "Kan'an yang tenggelam bersama kaum kafir",
       "Ismail yang membantu membangun Ka'bah suci",
       "Yusuf yang menjadi menteri di negeri Mesir"
     ],
     "correctIndex": 0,
-    "explanation": "Putra Nabi Nuh as. yang ingkar dan tenggelam saat banjir besar bernama Kan'an."
+    "explanation": "Putra Nabi Nuh a.s. yang ingkar dan tenggelam saat banjir besar bernama Kan'an."
   },
   {
     "id": "pai-28",
     "number": 28,
     "subjectId": "pai",
-    "prompt": "Atas perintah Allah Swt., Nabi Nuh as. bersama para pengikutnya yang beriman membuat sebuah bahtera atau kapal besar di atas bukit untuk menghadapi datangnya banjir besar. Keteladanan sikap Nabi Nuh as. dalam menyelesaikan pembuatan kapal besar tersebut adalah ....",
+    "prompt": "Atas perintah Allah Swt., Nabi Nuh a.s. bersama para pengikutnya yang beriman membuat sebuah bahtera atau kapal besar di atas bukit untuk menghadapi datangnya banjir besar. Keteladanan sikap Nabi Nuh a.s. dalam menyelesaikan pembuatan kapal besar tersebut adalah ....",
     "options": [
       "bekerja keras dengan sungguh-sungguh dan penuh ketaatan",
       "bermalas-malasan dan menyerahkan tugas kepada orang lain",
       "mengeluh karena pekerjaan terasa sangat berat dilakukan"
     ],
     "correctIndex": 0,
-    "explanation": "Membuat bahtera di atas bukit mencerminkan sikap kerja keras dan ketaatan Nabi Nuh as."
+    "explanation": "Membuat bahtera di atas bukit mencerminkan sikap kerja keras dan ketaatan Nabi Nuh a.s."
   },
   {
     "id": "pai-29",
     "number": 29,
     "subjectId": "pai",
-    "prompt": "Ketika azab banjir besar datang menenggelamkan negeri kaum Bani Rasib yang durhaka, Allah Swt. menyelamatkan Nabi Nuh as., orang-orang yang beriman, serta berbagai jenis hewan berpasangan di dalam bahtera besar karena mereka ....",
+    "prompt": "Ketika azab banjir besar datang menenggelamkan negeri kaum Bani Rasib yang durhaka, Allah Swt. menyelamatkan Nabi Nuh a.s., orang-orang yang beriman, serta berbagai jenis hewan berpasangan di dalam bahtera besar karena mereka ....",
     "options": [
       "beriman dan taat kepada perintah Allah Swt.",
       "memiliki harta kekayaan emas yang sangat banyak",
@@ -382,14 +382,14 @@ export const QUESTIONS_PART_2: Question[] = [
     "id": "pai-30",
     "number": 30,
     "subjectId": "pai",
-    "prompt": "Dalam kehidupan sehari-hari di sekolah, seorang siswa kelas dua dapat meneladani sikap sabar dari kisah Nabi Nuh as. dengan cara ....",
+    "prompt": "Dalam kehidupan sehari-hari di sekolah, seorang siswa kelas dua dapat meneladani sikap sabar dari kisah Nabi Nuh a.s. dengan cara ....",
     "options": [
       "tidak mudah marah saat diejek oleh teman",
       "membalas ejekan teman dengan kata-kata kasar",
       "menangis keras dan merusak alat tulis teman"
     ],
     "correctIndex": 0,
-    "explanation": "Meneladani kesabaran Nabi Nuh as. dilakukan dengan tidak mudah marah saat diejek teman."
+    "explanation": "Meneladani kesabaran Nabi Nuh a.s. dilakukan dengan tidak mudah marah saat diejek teman."
   },
   {
     "id": "pjok-1",
@@ -434,14 +434,14 @@ export const QUESTIONS_PART_2: Question[] = [
     "id": "pjok-4",
     "number": 4,
     "subjectId": "pjok",
-    "prompt": "Dalam permainan \"Patung Ajaib\", siswa berjalan bebas mengikuti irama peluit guru. Begitu peluit berbunyi panjang, seluruh siswa harus langsung berhenti diam mematung dengan berbagai gaya tanpa bergerak sedikit pun. Permainan Patung Ajaib tersebut bertujuan melatih gerak dasar ....",
+    "prompt": "Dalam permainan \"Patung Ajaib\", siswa mula-mula bergerak bebas mengikuti irama musik atau aba-aba guru, lalu begitu musik berhenti siswa harus langsung berhenti diam mematung dengan berbagai pose tanpa berpindah tempat sedikit pun. Kemampuan mempertahankan pose diam di tempat pada permainan Patung Ajaib tersebut melatih gerak dasar ....",
     "options": [
-      "nonlokomotor agar tubuh seimbang di tempat",
+      "nonlokomotor dan keseimbangan tubuh di tempat",
       "lokomotor agar langkah kaki semakin cepat",
       "manipulatif agar lemparan bola tepat sasaran"
     ],
     "correctIndex": 0,
-    "explanation": "Permainan Patung Ajaib melatih siswa menahan posisi diam di tempat (nonlokomotor)."
+    "explanation": "Permainan Patung Ajaib melatih siswa mengontrol sikap tubuh dan menahan keseimbangan saat diam di tempat (gerak nonlokomotor)."
   },
   {
     "id": "pjok-5",
@@ -551,14 +551,14 @@ export const QUESTIONS_PART_2: Question[] = [
     "id": "pjok-13",
     "number": 13,
     "subjectId": "pjok",
-    "prompt": "Permainan tradisional \"Hadang\" atau gobak sodor yang dimainkan dua regu saling menghadang dan menerobos garis penjagaan melatih kejujuran menaati aturan garis serta kerja sama tim. Permainan Hadang dalam modul PJOK termasuk kegiatan untuk melatih ....",
+    "prompt": "Permainan tradisional \"Hadang\" atau gobak sodor yang dimainkan dua regu saling menghadang dan menerobos garis penjagaan menuntut kejujuran menaati aturan garis serta kekompakan regu. Dalam pembelajaran sikap olahraga PJOK, permainan Hadang sangat baik untuk melatih ....",
     "options": [
       "fair play dan kerja sama tim",
       "keseimbangan statis berdiri satu kaki",
       "kelentukan otot punggung saat kayang"
     ],
     "correctIndex": 0,
-    "explanation": "Permainan Hadang (gobak sodor) melatih fair play dan kerja sama tim."
+    "explanation": "Secara fisik pemain gobak sodor berlari dan mengelak (gerak lokomotor), sedangkan nilai sikap yang dilatih dalam permainan beregu ini adalah kejujuran menaati garis (fair play) dan kerja sama tim."
   },
   {
     "id": "pjok-14",
@@ -610,7 +610,7 @@ export const QUESTIONS_PART_2: Question[] = [
       "kekuatan otot lengan saat mengangkat beban"
     ],
     "correctIndex": 0,
-    "explanation": "Batu-gunting-kertas, lompat tali, dan hijau hitam melatih komponen kecepatan."
+    "explanation": "Batu-gunting-kertas dan Hijau Hitam melatih kecepatan reaksi, sedangkan lompat tali (skipping) melatih kecepatan serta kelincahan gerak kaki."
   },
   {
     "id": "pjok-18",
@@ -636,7 +636,7 @@ export const QUESTIONS_PART_2: Question[] = [
       "lambat, tegang, dan sulit menekuk sendi"
     ],
     "correctIndex": 0,
-    "explanation": "Kelentukan tubuh yang baik membuat gerakan lebih luwes, lentur, dan terhindar dari cedera."
+    "explanation": "Kelentukan tubuh yang baik membuat gerakan lebih luwes, lentur, dan terhindar dari cedera otot."
   },
   {
     "id": "pjok-20",
@@ -649,7 +649,7 @@ export const QUESTIONS_PART_2: Question[] = [
       "gerakan sikap pesawat terbang satu kaki"
     ],
     "correctIndex": 0,
-    "explanation": "Duduk selonjor mencium lutut disebut gerakan cium lutut."
+    "explanation": "Duduk selonjor dengan kedua lutut tetap lurus lalu membungkuk mencium lutut disebut gerakan cium lutut."
   },
   {
     "id": "pjok-21",
@@ -922,7 +922,7 @@ export const QUESTIONS_PART_2: Question[] = [
       "Drs. Mohammad Hatta dari Bukittinggi"
     ],
     "correctIndex": 0,
-    "explanation": "Perancang lambang negara Garuda Pancasila pada tahun 1950 adalah Sultan Hamid II."
+    "explanation": "Perancang lambang negara Garuda Pancasila pada tahun 1950 adalah Sultan Hamid II dari Pontianak, lalu disempurnakan bersama Presiden Ir. Soekarno."
   },
   {
     "id": "pancasila-12",
@@ -935,7 +935,7 @@ export const QUESTIONS_PART_2: Question[] = [
       "sekali merdeka tetap merdeka selamanya"
     ],
     "correctIndex": 0,
-    "explanation": "Bhinneka Tunggal Ika berarti berbeda-beda tetapi tetap satu jua."
+    "explanation": "Bhinneka Tunggal Ika (diambil dari Kitab Sutasoma karya Mpu Tantular) berarti berbeda-beda tetapi tetap satu jua."
   },
   {
     "id": "pancasila-13",
@@ -948,7 +948,7 @@ export const QUESTIONS_PART_2: Question[] = [
       "keindahan budaya tari dan lagu daerah Nusantara"
     ],
     "correctIndex": 0,
-    "explanation": "Perisai pada dada Garuda melambangkan perjuangan, pertahanan, dan perlindungan diri."
+    "explanation": "Perisai (tameng) pada dada Garuda melambangkan perjuangan, pertahanan, dan perlindungan diri bangsa Indonesia."
   },
   {
     "id": "pancasila-14",
@@ -961,7 +961,7 @@ export const QUESTIONS_PART_2: Question[] = [
       "empat puluh lima helai bulu"
     ],
     "correctIndex": 0,
-    "explanation": "Masing-masing sayap Garuda memiliki 17 helai bulu (tanggal 17)."
+    "explanation": "Masing-masing sayap kanan dan kiri Garuda memiliki 17 helai bulu yang melambangkan tanggal 17 (hari Proklamasi Kemerdekaan)."
   },
   {
     "id": "pancasila-15",
@@ -974,7 +974,7 @@ export const QUESTIONS_PART_2: Question[] = [
       "Oktober sebagai bulan kesepuluh dalam setahun"
     ],
     "correctIndex": 0,
-    "explanation": "8 helai bulu pada ekor melambangkan bulan ke-8 yaitu bulan Agustus."
+    "explanation": "8 helai bulu ekor melambangkan bulan ke-8 (Agustus), sedangkan 19 bulu di bawah perisai/pangkal ekor dan 45 bulu di leher melambangkan tahun 1945."
   },
   {
     "id": "pancasila-16",
@@ -987,7 +987,7 @@ export const QUESTIONS_PART_2: Question[] = [
       "tiga yang berbunyi Persatuan Indonesia yang kokoh"
     ],
     "correctIndex": 0,
-    "explanation": "Benda langit pada malam hari adalah Bintang, lambang sila ke-1 Ketuhanan Yang Maha Esa."
+    "explanation": "Benda langit pada malam hari adalah Bintang Emas, lambang sila ke-1 Ketuhanan Yang Maha Esa."
   },
   {
     "id": "pancasila-17",
@@ -1000,7 +1000,7 @@ export const QUESTIONS_PART_2: Question[] = [
       "kekuatan hewan banteng yang suka hidup berkelompok"
     ],
     "correctIndex": 0,
-    "explanation": "Rantai emas melambangkan hubungan antarmanusia yang saling membantu dan bersatu (sila ke-2)."
+    "explanation": "Mata rantai persegi melambangkan laki-laki dan mata rantai lingkaran melambangkan perempuan yang saling berkaitan, bermakna hubungan antarmanusia yang saling membantu dan bersatu (sila ke-2)."
   },
   {
     "id": "pancasila-18",
@@ -1325,7 +1325,7 @@ export const QUESTIONS_PART_2: Question[] = [
       "benar karena putih hasil campuran semua warna"
     ],
     "correctIndex": 0,
-    "explanation": "Putih dan hitam adalah warna netral, bukan warna primer."
+    "explanation": "Dalam teori warna seni rupa, merah, kuning, dan biru adalah warna primer (pokok), sedangkan putih dan hitam adalah warna netral (akromatik)."
   },
   {
     "id": "seni-rupa-13",
@@ -1500,27 +1500,27 @@ export const QUESTIONS_PART_2: Question[] = [
     "id": "seni-rupa-26",
     "number": 26,
     "subjectId": "seni-rupa",
-    "prompt": "Teknik dussel (gosok) merupakan teknik menggambar dengan cara menggosokkan goresan pensil atau krayon menggunakan jari, kapas, maupun penghapus. Tujuan utama penggunaan teknik dussel pada sebuah gambar adalah untuk menghasilkan kesan ....",
+    "prompt": "Teknik dussel (gosok) merupakan teknik menggambar dengan cara menggosokkan goresan pensil atau krayon menggunakan jari, kapas, tisu, maupun gulungan kertas. Tujuan utama penggunaan teknik dussel pada sebuah gambar adalah untuk menghasilkan kesan ....",
     "options": [
-      "efek gelap terang atau tekstur yang halus",
+      "efek gelap terang atau gradasi bayangan yang halus",
       "garis tepi putus-putus yang sangat kasar",
       "titik-titik warna yang terpisah saling berjauhan"
     ],
     "correctIndex": 0,
-    "explanation": "Teknik dussel (gosok) menghasilkan efek gelap terang atau tekstur halus pada gambar."
+    "explanation": "Teknik dussel (gosok) dilakukan dengan menggosok arsiran pensil atau krayon memakai kapas, tisu, atau jari agar menghasilkan efek gelap terang dan bayangan yang halus."
   },
   {
     "id": "seni-rupa-27",
     "number": 27,
     "subjectId": "seni-rupa",
-    "prompt": "Perhatikan pernyataan berikut: \"Menggambar menggunakan ujung penghapus di atas bidang arsiran pensil memiliki cara kerja yang sama seperti menggambar menggunakan jari pada kaca jendela yang berdebu.\" Berdasarkan materi teknik dussel dalam modul Seni Rupa kelas dua, pernyataan tersebut adalah ....",
+    "prompt": "Perhatikan pernyataan berikut: \"Menggambar menggunakan ujung penghapus di atas bidang arsiran pensil memiliki cara kerja yang sama seperti menggambar menggunakan jari pada kaca jendela yang berdebu, yaitu dengan menghapus sebagian lapisannya.\" Berdasarkan eksplorasi teknik gambar dalam modul Seni Rupa kelas dua, pernyataan tersebut adalah ....",
     "options": [
-      "benar karena keduanya menerapkan teknik gosok dussel",
-      "salah karena keduanya menerapkan teknik lipat origami",
-      "salah karena keduanya memakai cat air basah"
+      "benar karena keduanya membentuk gambar dengan menghapus sebagian lapisan",
+      "salah karena keduanya memakai teknik lipat kertas origami",
+      "salah karena keduanya harus memakai cat air basah"
     ],
     "correctIndex": 0,
-    "explanation": "Menggambar dengan penghapus pada arsiran pensil sama prinsipnya dengan menggambar pada debu di kaca jendela (teknik dussel)."
+    "explanation": "Menggambar dengan penghapus di atas arsiran pensil membentuk garis atau cahaya terang dengan cara menghilangkan sebagian arsiran, sama halnya seperti jari yang menyapu debu pada kaca jendela."
   },
   {
     "id": "seni-rupa-28",

@@ -43,7 +43,7 @@ var SUBJECTS = [
     id: "pai",
     name: "PAI & Budi Pekerti",
     shortName: "PAI",
-    description: "Surah An-Nas, makharijul huruf, Asmaulhusna, kasih sayang, azan-iqamah, salat fardu, dan Nabi Nuh as.",
+    description: "Surah An-Nas, makharijul huruf, Asmaulhusna, kasih sayang, azan-iqamah, salat fardu, dan Nabi Nuh a.s.",
     accent: "gold",
     speechLang: "id-ID",
     questionCount: 30

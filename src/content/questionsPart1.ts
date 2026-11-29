@@ -20,12 +20,12 @@ export const QUESTIONS_PART_1: Question[] = [
     "subjectId": "bahasa-indonesia",
     "prompt": "Adik David menangis keras karena berebut mobil mainan berwarna biru dengannya di ruang tamu. Agar pertengkaran segera berhenti dan adiknya kembali tenang, David sengaja memberikan mobil mainan itu kepada adiknya. Tindakan David mengalah kepada adiknya tersebut memiliki arti ....",
     "options": [
-      "dengan sengaja kalah agar tidak bertengkar",
+      "dengan sengaja tidak mau menang agar tidak bertengkar",
       "dengan terpaksa menang agar mendapat hadiah",
       "dengan marah pergi meninggalkan adik sendirian"
     ],
     "correctIndex": 0,
-    "explanation": "Mengalah berarti dengan sengaja kalah agar tidak bertengkar demi kerukunan."
+    "explanation": "Menurut KBBI, mengalah berarti mengaku kalah atau sengaja tidak mempertahankan keinginannya agar tidak bertengkar demi menjaga kerukunan."
   },
   {
     "id": "bahasa-indonesia-3",
@@ -59,12 +59,12 @@ export const QUESTIONS_PART_1: Question[] = [
     "subjectId": "bahasa-indonesia",
     "prompt": "Dalam buku pelajaran Bahasa Indonesia kelas dua, terdapat karangan yang tersusun atas bait-bait indah, memiliki irama, serta dibacakan dengan mimik wajah dan intonasi suara yang sesuai dengan isinya. Bentuk karya sastra tersebut dinamakan ....",
     "options": [
-      "puisi yang dibaca penuh penghayatan",
+      "puisi yang disusun dalam bait indah dan berirama",
       "kamus yang berisi daftar kosakata",
       "jadwal yang mengatur waktu kegiatan"
     ],
     "correctIndex": 0,
-    "explanation": "Karangan terikat bait, berirama, dan dibaca dengan mimik serta intonasi adalah puisi."
+    "explanation": "Puisi adalah karya sastra yang disusun dalam bait-bait indah, memiliki rima atau irama, serta dibaca dengan mimik dan intonasi yang tepat."
   },
   {
     "id": "bahasa-indonesia-6",
@@ -90,7 +90,7 @@ export const QUESTIONS_PART_1: Question[] = [
       "Pada Hari Senin wulan pergi ke sidoarjo."
     ],
     "correctIndex": 0,
-    "explanation": "Huruf kapital wajib pada awal kalimat (Pada), nama hari (Senin), nama orang (Wulan), dan nama kota (Sidoarjo)."
+    "explanation": "Sesuai EYD V, huruf kapital wajib dipakai pada awal kalimat (Pada), nama hari (Senin), nama orang (Wulan), dan nama kota/geografi (Sidoarjo). Kata 'hari' tetap memakai huruf kecil karena bukan nama diri."
   },
   {
     "id": "bahasa-indonesia-8",
@@ -103,20 +103,20 @@ export const QUESTIONS_PART_1: Question[] = [
       "Ibu membeli gula tepung, dan, minyak goreng."
     ],
     "correctIndex": 0,
-    "explanation": "Tanda koma (,) memisahkan perincian lebih dari dua benda sebelum kata \"dan\"."
+    "explanation": "Sesuai EYD V, tanda koma (,) dipakai di antara unsur-unsur perincian yang terdiri atas tiga benda atau lebih sebelum kata 'dan'."
   },
   {
     "id": "bahasa-indonesia-9",
     "number": 9,
     "subjectId": "bahasa-indonesia",
-    "prompt": "Perhatikan kalimat tanya berikut: \"Di mana rumah nenek David berada...\" Karena kalimat tersebut diawali dengan kata tanya \"Di mana\" yang menanyakan tempat, maka tanda baca yang wajib dibubuhkan pada akhir kalimat tersebut adalah ....",
+    "prompt": "Perhatikan kalimat tanya berikut: \"Di mana rumah nenek David berada (...)\" Karena kalimat tersebut diawali dengan kata tanya \"Di mana\" yang menanyakan tempat, maka tanda baca yang wajib dibubuhkan pada akhir kalimat tersebut adalah ....",
     "options": [
       "tanda tanya (?) di akhir kalimat",
       "tanda seru (!) di akhir kalimat",
       "tanda koma (,) di akhir kalimat"
     ],
     "correctIndex": 0,
-    "explanation": "Kalimat tanya yang diawali kata tanya \"Di mana\" wajib diakhiri tanda tanya (?)."
+    "explanation": "Kalimat tanya yang memakai kata tanya 'Di mana' (ditulis terpisah karena menanyakan tempat) wajib diakhiri tanda tanya (?)."
   },
   {
     "id": "bahasa-indonesia-10",
@@ -129,7 +129,7 @@ export const QUESTIONS_PART_1: Question[] = [
       "membaca di tempat gelap dengan jarak lima sentimeter"
     ],
     "correctIndex": 0,
-    "explanation": "Jarak aman membaca buku adalah minimal 30 cm dengan posisi duduk tegak di tempat terang."
+    "explanation": "Jarak aman membaca buku adalah minimal 30 cm dengan posisi duduk tegak dan pencahayaan yang cukup terang agar mata tidak cepat lelah."
   },
   {
     "id": "bahasa-indonesia-11",
@@ -142,7 +142,7 @@ export const QUESTIONS_PART_1: Question[] = [
       "kue cokelat, es krim, dan gorengan"
     ],
     "correctIndex": 0,
-    "explanation": "Wortel, bayam, tomat, dan pepaya kaya akan vitamin A untuk kesehatan mata."
+    "explanation": "Wortel, bayam, tomat, dan pepaya kaya vitamin A untuk kesehatan mata. Aturan 20-20-20 berarti setiap 20 menit menatap layar, alihkan pandangan ke benda berjarak 20 kaki (sekitar 6 meter) selama 20 detik."
   },
   {
     "id": "bahasa-indonesia-12",
@@ -155,7 +155,7 @@ export const QUESTIONS_PART_1: Question[] = [
       "sapu lidi, kemoceng, dan ember plastik"
     ],
     "correctIndex": 0,
-    "explanation": "Gawai adalah peranti elektronik praktis seperti telepon pintar, laptop, dan tablet."
+    "explanation": "Menurut KBBI dan buku Bahasa Indonesia kelas 2, gawai adalah peranti elektronik dengan fungsi praktis seperti telepon pintar, laptop, dan komputer tablet."
   },
   {
     "id": "bahasa-indonesia-13",
@@ -168,7 +168,7 @@ export const QUESTIONS_PART_1: Question[] = [
       "empat siswa kelas dua sekolah dasar"
     ],
     "correctIndex": 0,
-    "explanation": "Terbanyak (jeruk = 12) dikurangi tersedikit (pisang = 5) menghasilkan selisih 7 siswa."
+    "explanation": "Pada grafik batang, batang tertinggi adalah jeruk (12 siswa) dan terpendek adalah pisang (5 siswa). Selisihnya = 12 - 5 = 7 siswa."
   },
   {
     "id": "bahasa-indonesia-14",
@@ -239,14 +239,14 @@ export const QUESTIONS_PART_1: Question[] = [
     "id": "bahasa-indonesia-19",
     "number": 19,
     "subjectId": "bahasa-indonesia",
-    "prompt": "Ketika menyeberang jalan raya menggunakan fasilitas zebra cross, penyeberang jalan juga harus memperhatikan warna lampu lalu lintas. Warna lampu lalu lintas yang menandakan bahwa kendaraan wajib berhenti total sehingga pejalan kaki aman menyeberang adalah warna ....",
+    "prompt": "Ketika menyeberang jalan raya menggunakan fasilitas zebra cross, penyeberang jalan harus memperhatikan warna lampu lalu lintas untuk kendaraan. Warna lampu lalu lintas yang menandakan bahwa kendaraan wajib berhenti total sehingga pejalan kaki aman menyeberang adalah warna ....",
     "options": [
-      "merah menyala pada lampu lalu lintas",
-      "hijau menyala pada lampu lalu lintas",
-      "kuning berkedip pada lampu lalu lintas"
+      "merah menyala pada lampu lalu lintas kendaraan",
+      "hijau menyala pada lampu lalu lintas kendaraan",
+      "kuning berkedip pada lampu lalu lintas kendaraan"
     ],
     "correctIndex": 0,
-    "explanation": "Lampu lalu lintas berwarna merah berarti kendaraan wajib berhenti."
+    "explanation": "Jika lampu lalu lintas untuk kendaraan menyala merah, seluruh kendaraan wajib berhenti sehingga pejalan kaki aman menyeberang di zebra cross."
   },
   {
     "id": "bahasa-indonesia-20",
@@ -330,14 +330,14 @@ export const QUESTIONS_PART_1: Question[] = [
     "id": "bahasa-indonesia-26",
     "number": 26,
     "subjectId": "bahasa-indonesia",
-    "prompt": "Noken merupakan tas rajut tradisional khas masyarakat Papua yang memiliki keunikan cara pemakaian dibandingkan tas pada umumnya. Bahan dasar pembuatan tas noken serta cara memakainya yang benar dalam kehidupan sehari-hari adalah ....",
+    "prompt": "Noken merupakan tas rajut tradisional khas masyarakat Papua yang memiliki keunikan cara pemakaian dibandingkan tas pada umumnya. Bahan dasar pembuatan tas noken serta cara memakainya yang benar dalam cerita buku Bahasa Indonesia kelas dua adalah ....",
     "options": [
       "terbuat dari serat kulit kayu dan disangkutkan di kepala",
       "terbuat dari plastik daur ulang dan dijinjing di tangan",
       "terbuat dari lembaran kain sutra dan digendong di punggung"
     ],
     "correctIndex": 0,
-    "explanation": "Tas noken khas Papua terbuat dari serat kulit kayu dan dipakai dengan cara disangkutkan di kepala/dahi."
+    "explanation": "Sesuai bacaan 'Noken Kebanggaan Kami', tas noken khas Papua dibuat dari serat kulit kayu (seperti pohon genemo) dan dipakai dengan cara disangkutkan di kepala atau dahi."
   },
   {
     "id": "bahasa-indonesia-27",
@@ -350,20 +350,20 @@ export const QUESTIONS_PART_1: Question[] = [
       "melipat kertas origami menjadi bentuk burung"
     ],
     "correctIndex": 0,
-    "explanation": "Memintal atau memutar serat kulit kayu menjadi tali disebut memilin."
+    "explanation": "Menurut KBBI, memilin berarti memintal atau memutar beberapa helai serat/benang menjadi satu tali."
   },
   {
     "id": "bahasa-indonesia-28",
     "number": 28,
     "subjectId": "bahasa-indonesia",
-    "prompt": "Saat membaca tabel jadwal tugas piket membersihkan rumah keluarga David, baris mendatar ke samping berisi nama anggota keluarga (Ayah, Ibu, David, Adik), sedangkan kolom menurun ke bawah berisi hari (Sabtu dan Minggu). Jika pada baris David dan kolom Minggu tertulis \"Menyiram bunga\", maka tugas David pada hari Minggu adalah ....",
+    "prompt": "Perhatikan tabel jadwal tugas piket membersihkan rumah keluarga David. Baris mendatar ke samping menunjukkan nama anggota keluarga (Ayah, Ibu, David, Adik), sedangkan kolom menurun ke bawah menunjukkan hari (Sabtu dan Minggu). Jika pada pertemuan baris David dan kolom Minggu tertulis \"Menyiram bunga\", maka tugas David pada hari Minggu adalah ....",
     "options": [
       "menyiram bunga di halaman rumah",
       "mengepel lantai di ruang tamu",
       "mencuci piring di dapur rumah"
     ],
     "correctIndex": 0,
-    "explanation": "Pertemuan baris David dan kolom Minggu menunjukkan tugas menyiram bunga di halaman."
+    "explanation": "Cara membaca tabel adalah mencocokkan baris nama (David) dengan kolom hari (Minggu), sehingga diperoleh tugas menyiram bunga."
   },
   {
     "id": "bahasa-indonesia-29",
@@ -371,12 +371,12 @@ export const QUESTIONS_PART_1: Question[] = [
     "subjectId": "bahasa-indonesia",
     "prompt": "Perhatikan kalimat aktif berikut: \"Mama memilin serat kulit kayu pohon genemo menjadi benang.\" Jika kalimat aktif tersebut diubah menjadi bentuk kalimat pasif yang tepat tanpa mengubah makna ceritanya, susunan kalimatnya menjadi ....",
     "options": [
-      "Serat kulit kayu pohon genemo dipilin oleh Mama.",
+      "Serat kulit kayu pohon genemo dipilin oleh Mama menjadi benang.",
       "Mama sedang memintal serat kulit kayu pohon genemo.",
       "Pohon genemo ditanam oleh Mama di kebun belakang."
     ],
     "correctIndex": 0,
-    "explanation": "Kalimat aktif \"memilin\" diubah menjadi pasif dengan menukar S-O dan memakai awalan di- (\"dipilin\")."
+    "explanation": "Untuk mengubah kalimat aktif menjadi pasif, objek ('serat kulit kayu pohon genemo') dipindahkan ke posisi subjek di depan dan predikat 'memilin' diubah menjadi 'dipilin'."
   },
   {
     "id": "bahasa-indonesia-30",
@@ -428,46 +428,46 @@ export const QUESTIONS_PART_1: Question[] = [
       "sarung anyar tuku saka pasar"
     ],
     "correctIndex": 0,
-    "explanation": "Tembung \"udan\" nduweni swara \"u\" jejeg (diwaca sampurna u), dene watuk lan sarung \"u\" miring."
+    "explanation": "Tembung 'udan' nduweni swara 'u' jejeg (pangucapane sampurna tetep [u]), dene 'watuk' lan 'sarung' nduweni swara 'u' miring (pangucapane owah dadi [ʊ])."
   },
   {
     "id": "bahasa-jawa-4",
     "number": 4,
     "subjectId": "bahasa-jawa",
-    "prompt": "Gatekna tembung-tembung iki: \"sapa\", \"apa\", \"desa\", lan \"sega\". Kabeh tembung kasebut nggunakake aksara swara \"a\" kang unine owah diwaca kaya swara \"o\". Miturut paugeran aksara swara Jawa, swara \"a\" kasebut diarani ....",
+    "prompt": "Gatekna tembung-tembung iki: \"sapa\", \"apa\", \"desa\", lan \"sega\". Kabeh tembung kasebut nggunakake vokal \"a\" kang pangucapane sampurna padha karo swara asli aksara Jawa legena (diwaca /ɔ/ utawa mirib swara o). Miturut paugeran buku Tantri Basa Jawa, swara \"a\" ing tembung-tembung kasebut diarani ....",
     "options": [
-      "swara a jejeg sampurna unine",
-      "swara a miring owah unine",
-      "swara o miring kaya kodhok"
+      "swara a jejeg (sampurna kaya aksara asline)",
+      "swara a miring (owah dadi kaya tembung bapak)",
+      "swara o miring (kaya ing tembung kodhok)"
     ],
     "correctIndex": 0,
-    "explanation": "Ing aksara swara Jawa, \"a\" kang diwaca kaya \"o\" (sapa, apa, desa, sega) diarani swara a jejeg."
+    "explanation": "Miturut buku Tantri Basa, swara jejeg yaiku swara kang pangucapane padha karo aksara Jawa asline (ora owah). Ing aksara Jawa legena, vokal 'a' asline diwaca /ɔ/ kaya ing tembung sapa, apa, desa, lan sega (swara a jejeg). Dene yen diwaca /a/ rata kaya ing 'bapak' lan 'anak', iku diarani swara a miring."
   },
   {
     "id": "bahasa-jawa-5",
     "number": 5,
     "subjectId": "bahasa-jawa",
-    "prompt": "Ing ngisor iki tuladha tembung basa Jawa kang nduweni swara \"i\" miring amarga unine rada owah kaya swara \"é\" yaiku ....",
+    "prompt": "Ing ngisor iki tuladha tembung basa Jawa kang nduweni swara \"i\" miring amarga pangucapane rada owah saka swara \"i\" asli yaiku ....",
     "options": [
       "piring kaca lan gadhing gajah",
       "pari kuning lan wesi atos",
       "pipi abang lan siji loro"
     ],
     "correctIndex": 0,
-    "explanation": "Piring lan gadhing nduweni swara \"i\" miring (unine owah kaya é)."
+    "explanation": "Tembung 'piring' lan 'gadhing' nduweni swara 'i' miring (diwaca [ɪ] rada mirib 'é'), dene 'pari', 'wesi', 'pipi', lan 'siji' nduweni swara 'i' jejeg."
   },
   {
     "id": "bahasa-jawa-6",
     "number": 6,
     "subjectId": "bahasa-jawa",
-    "prompt": "Tembung \"lele\", \"sate\", lan \"jahe\" nduweni vokal \"e\" kang diwaca kanthi cetha \"é\", dene tembung \"pelem\" lan \"sega\" nduweni vokal \"e\" pepet kang diwaca \"ê\". Tembung ing ngisor iki kang nduweni swara \"o\" miring (diwaca å) yaiku ....",
+    "prompt": "Tembung \"lele\", \"sate\", lan \"jahe\" nduweni vokal \"e\" jejeg (diwaca \"é\"), dene tembung \"pelem\" lan \"sega\" nduweni vokal \"e\" pepet (diwaca \"ê\"). Klompok tembung ing ngisor iki kang kabeh nduweni swara \"o\" miring (diwaca /ɔ/ utawa å) yaiku ....",
     "options": [
-      "kodhok ijo ing pinggir blumbang",
-      "soto ayam ing warung kulon",
-      "toko buku ing tengah kutha"
+      "kodhok, dhondhong, lan terong",
+      "soto, loro, lan toko",
+      "kono, kilo, lan belo"
     ],
     "correctIndex": 0,
-    "explanation": "Kodhok lan dhondhong nduweni swara \"o\" miring (diwaca å), dene soto lan toko \"o\" jejeg."
+    "explanation": "Tembung 'kodhok', 'dhondhong', lan 'terong' kabeh nduweni swara 'o' miring (pangucapane owah dadi /ɔ/ luwih menga), dene 'soto', 'loro', 'toko', 'kono', 'kilo', lan 'belo' nduweni swara 'o' jejeg [o]."
   },
   {
     "id": "bahasa-jawa-7",
@@ -515,11 +515,11 @@ export const QUESTIONS_PART_1: Question[] = [
     "prompt": "Dolanan tradhisional kang migunakake rong lonjor pring dawa kang diwenehi pancadan kanggo mlaku supaya awake katon dhuwur banget lan nglatih keseimbangan awak diarani ....",
     "options": [
       "dolanan egrang saka pring pilihan",
-      "dolanan bekelan nganggo wiji kuwuk",
+      "dolanan bekelan nganggo wiji kewuk",
       "dolanan engklek ing latar omah"
     ],
     "correctIndex": 0,
-    "explanation": "Dolanan nganggo rong lonjor pring mawa pancadan diarani egrang."
+    "explanation": "Dolanan nganggo rong lonjor pring mawa pancadan diarani egrang (ing Sidoarjo uga ana sing ngarani jangkungan)."
   },
   {
     "id": "bahasa-jawa-11",
@@ -629,14 +629,14 @@ export const QUESTIONS_PART_1: Question[] = [
     "id": "bahasa-jawa-19",
     "number": 19,
     "subjectId": "bahasa-jawa",
-    "prompt": "Pak Guru nulis tuladha ukara ing papan tulis: \"Adi tekan sekolahan jam setengah pitu.\" Yen ukara kasebut dipilah miturut unsur-unsur pandhapuke saka ngarep nganti pungkasan, pola ukara kang bener yaiku ....",
+    "prompt": "Pak Guru nulis tuladha ukara ing papan tulis: \"Adi tekan ing sekolahan jam setengah pitu.\" Yen ukara kasebut dipilah miturut unsur-unsur pandhapuke saka ngarep nganti pungkasan, pola ukara kang bener yaiku ....",
     "options": [
       "Jejer, Wasesa, Katrangan panggonan, Katrangan wektu",
       "Jejer, Wasesa, Lesan, Katrangan panggonan",
       "Katrangan wektu, Jejer, Wasesa, Lesan"
     ],
     "correctIndex": 0,
-    "explanation": "Adi (Jejer) + tekan (Wasesa) + sekolahan (Katrangan panggonan) + jam setengah pitu (Katrangan wektu)."
+    "explanation": "Adi (Jejer) + tekan (Wasesa) + ing sekolahan (Katrangan panggonan) + jam setengah pitu (Katrangan wektu)."
   },
   {
     "id": "bahasa-jawa-20",
@@ -649,7 +649,7 @@ export const QUESTIONS_PART_1: Question[] = [
       "Risma mangan roti ing kamar."
     ],
     "correctIndex": 0,
-    "explanation": "Wingi sore (K) + Risma (J) + tuku (W) + roti (L)."
+    "explanation": "Wingi sore (Katrangan wektu) + Risma (Jejer) + tuku (Wasesa) + roti (Lesan)."
   },
   {
     "id": "bahasa-jawa-21",
@@ -675,7 +675,7 @@ export const QUESTIONS_PART_1: Question[] = [
       "katrangan sajrone ukara kasebut"
     ],
     "correctIndex": 0,
-    "explanation": "Tembung \"masak\" nuduhake pakaryan sehingga dadi Wasesa."
+    "explanation": "Tembung 'masak' nuduhake pakaryan saengga kalungguhane dadi Wasesa."
   },
   {
     "id": "bahasa-jawa-23",
@@ -688,7 +688,7 @@ export const QUESTIONS_PART_1: Question[] = [
       "komplikasi minangka punjering prakara crita"
     ],
     "correctIndex": 0,
-    "explanation": "Koda yaiku bagean panutup teks narasi kang isine dudutan utawa amanat."
+    "explanation": "Koda yaiku perangan panutup teks narasi kang isine dudutan utawa amanat crita."
   },
   {
     "id": "bahasa-jawa-24",
@@ -701,20 +701,20 @@ export const QUESTIONS_PART_1: Question[] = [
       "komplikasi nalika muncul prakara"
     ],
     "correctIndex": 0,
-    "explanation": "Orientasi yaiku bagean pambuka crita kang nepungake paraga, wektu, lan panggonan."
+    "explanation": "Orientasi yaiku perangan pambuka crita kang nepungake paraga, wektu, lan panggonan."
   },
   {
     "id": "bahasa-jawa-25",
     "number": 25,
     "subjectId": "bahasa-jawa",
-    "prompt": "Nalika maca crita narasi, kadhangkala paraga utama ngadhepi prakara utawa masalah kang abot, nanging ing pungkasane crita masalah kasebut bisa dirampungi kanthi becik. Bagean pangudhare prakara utawa cara ngrampungake masalah sajrone teks narasi diarani ....",
+    "prompt": "Nalika maca crita narasi, kadhangkala paraga utama ngadhepi prakara utawa masalah kang abot, nanging ing pungkasane crita masalah kasebut bisa dirampungi kanthi becik. Perangan pangudhare prakara utawa cara ngrampungake masalah sajrone teks narasi diarani ....",
     "options": [
       "resolusi kang ngrampungake prakara crita",
       "orientasi kang ngenalake paraga crita",
       "koda kang nutup lakuning crita"
     ],
     "correctIndex": 0,
-    "explanation": "Resolusi yaiku bagean pangudhare prakara utawa cara ngrampungake masalah."
+    "explanation": "Resolusi yaiku perangan pangudhare prakara utawa cara ngrampungake masalah ing crita."
   },
   {
     "id": "bahasa-jawa-26",
@@ -792,7 +792,7 @@ export const QUESTIONS_PART_1: Question[] = [
       "bagian tengah menuju ke bagian atas"
     ],
     "correctIndex": 0,
-    "explanation": "Penulisan huruf hijaiah atau tulisan Arab dimulai dari kanan ke kiri."
+    "explanation": "Huruf hijaiah ditulis dan dibaca dari sebelah kanan menuju sebelah kiri. Dalam buku PAI/BTQ, huruf hijaiah berjumlah 29 jika Alif dan Hamzah dihitung terpisah (atau 28 jika disatukan, dan 30 jika ditambah Lam-Alif)."
   },
   {
     "id": "btq-2",
@@ -902,14 +902,14 @@ export const QUESTIONS_PART_1: Question[] = [
     "id": "btq-10",
     "number": 10,
     "subjectId": "btq",
-    "prompt": "Perhatikan bunyi bacaan dari Surah An-Nas ayat keempat berikut: \"waswasi\". Jika bunyi bacaan tersebut ditulis menggunakan huruf hijaiah bersambung berharakat lengkap, bentuk tulisan yang paling tepat adalah ....",
+    "prompt": "Perhatikan potongan bacaan dari Surah An-Nas ayat kelima berikut: \"yuwaswisu\". Jika bunyi bacaan tersebut ditulis menggunakan huruf hijaiah bersambung berharakat lengkap, bentuk tulisan yang paling tepat adalah ....",
     "options": [
-      "وَسْوَسِ dengan sukun pada huruf sin",
-      "وَسَوَسَ dengan fathah pada semua huruf",
-      "وُسْوُسِ dengan dammah pada huruf wau"
+      "يُوَسْوِسُ dengan sukun pada huruf sin",
+      "يَوَسْوَسَ dengan fathah pada huruf ya' dan wau",
+      "يُوَسْوَسِ dengan kasrah pada huruf sin akhir"
     ],
     "correctIndex": 0,
-    "explanation": "Bunyi \"waswasi\" ditulis dengan sukun pada Sin: وَسْوَسِ."
+    "explanation": "Pada Surah An-Nas ayat ke-5 terdapat lafaz يُوَسْوِسُ (yuwaswisu), tersusun atas Ya' dammah (يُ), Wau fathah (وَ), Sin sukun (سْ), Wau kasrah (وِ), dan Sin dammah (سُ)."
   },
   {
     "id": "btq-11",
@@ -928,27 +928,27 @@ export const QUESTIONS_PART_1: Question[] = [
     "id": "btq-12",
     "number": 12,
     "subjectId": "btq",
-    "prompt": "Selain enam huruf yang tidak dapat disambung ke kiri, terdapat juga dua huruf hijaiah yang bentuk dasarnya tetap utuh dan tidak berubah meskipun disambung di awal, tengah, maupun akhir kata. Kedua huruf tersebut adalah ....",
+    "prompt": "Selain enam huruf yang tidak dapat disambung ke kiri, terdapat juga dua huruf hijaiah yang bentuk pokoknya tetap utuh dan tidak berubah meskipun disambung di awal, tengah, maupun akhir kata. Kedua huruf tersebut adalah ....",
     "options": [
       "huruf Tha' (ط) dan huruf Zha' (ظ)",
       "huruf 'Ain (ع) dan huruf Ghain (غ)",
       "huruf Mim (م) dan huruf Ha' (هـ)"
     ],
     "correctIndex": 0,
-    "explanation": "Huruf Tha' (ط) dan Zha' (ظ) tidak berubah bentuk dasarnya saat disambung."
+    "explanation": "Huruf Tha' (ط) dan Zha' (ظ) bentuk pokoknya tetap utuh tidak berubah saat disambung, hanya bertambah garis penyambungnya."
   },
   {
     "id": "btq-13",
     "number": 13,
     "subjectId": "btq",
-    "prompt": "Huruf Hamzah (ء) merupakan huruf hijaiah istimewa karena bentuk dasarnya tidak pernah berubah di mana pun tempatnya berada dalam kata. Dalam penulisan Al-Qur'an, huruf Hamzah dapat ditulis dalam empat keadaan, yaitu berdiri sendiri, di atas Alif, di atas Ya' tanpa titik, dan ....",
+    "prompt": "Huruf Hamzah (ء) merupakan huruf hijaiah istimewa karena bentuk dasarnya tidak pernah berubah di mana pun tempatnya berada dalam kata. Dalam penulisan Al-Qur'an, huruf Hamzah dapat ditulis dalam empat keadaan, yaitu berdiri sendiri, pada huruf Alif, di atas Ya' tanpa titik, dan ....",
     "options": [
       "berada di atas huruf Wau (ؤ)",
       "berada di bawah huruf Lam (ل)",
       "berada di samping huruf Mim (م)"
     ],
     "correctIndex": 0,
-    "explanation": "Hamzah ditulis dalam 4 keadaan: sendiri (ء), di atas Alif (أ/إ), di atas Ya' tanpa titik (ئـ), dan di atas Wau (ؤ)."
+    "explanation": "Hamzah ditulis dalam 4 keadaan: berdiri sendiri (ء), di atas atau di bawah Alif (أ/إ), di atas Ya' tanpa titik (ئـ), dan di atas Wau (ؤ)."
   },
   {
     "id": "btq-14",
@@ -1073,12 +1073,12 @@ export const QUESTIONS_PART_1: Question[] = [
     "subjectId": "btq",
     "prompt": "Perhatikan akhir ayat ketujuh yang merupakan penutup Surah Al-Fatihah: \"غَيْرِ الْمَغْضُوْبِ عَلَيْهِمْ وَلَا الضَّاۤلِّيْنَ\". Bacaan huruf Latin yang tepat untuk akhir ayat ketujuh tersebut adalah ....",
     "options": [
-      "gairil-magdhuubi 'alaihim wa ladh-dhaalliin",
+      "ghairil-maghdhuubi 'alaihim wa ladh-dhaalliin",
       "shiraathalladziina an'amta 'alaihim",
       "ihdinash-shiraathal-mustaqiim"
     ],
     "correctIndex": 0,
-    "explanation": "Akhir ayat ke-7 Surah Al-Fatihah dibaca gairil-magdhuubi 'alaihim wa ladh-dhaalliin."
+    "explanation": "Akhir ayat ke-7 Surah Al-Fatihah dibaca ghairil-maghdhuubi 'alaihim wa ladh-dhaalliin (huruf Ghain dilafalkan 'gh', bukan 'g')."
   },
   {
     "id": "btq-24",
@@ -1377,7 +1377,7 @@ export const QUESTIONS_PART_1: Question[] = [
       "ubin lantai yang berbentuk persegi"
     ],
     "correctIndex": 0,
-    "explanation": "Jam dinding bulat (lingkaran) dibatasi garis lengkung sehingga bukan segi banyak."
+    "explanation": "Segi banyak adalah bangun datar tertutup yang seluruh sisinya berupa garis lurus (minimal 3 sisi, seperti segitiga dan persegi). Jam dinding bulat berbentuk lingkaran yang dibatasi garis lengkung sehingga bukan segi banyak."
   },
   {
     "id": "matematika-17",
@@ -1390,7 +1390,7 @@ export const QUESTIONS_PART_1: Question[] = [
       "lima sisi dan lima titik sudut"
     ],
     "correctIndex": 0,
-    "explanation": "Segitiga memiliki 3 sisi lurus dan 3 titik sudut."
+    "explanation": "Bangun datar segitiga selalu memiliki 3 sisi lurus dan 3 titik sudut."
   },
   {
     "id": "matematika-18",
@@ -1403,20 +1403,20 @@ export const QUESTIONS_PART_1: Question[] = [
       "segitiga yang memiliki tiga titik sudut"
     ],
     "correctIndex": 0,
-    "explanation": "Permukaan pintu dan papan tulis berbentuk persegi panjang."
+    "explanation": "Permukaan pintu dan papan tulis berbentuk persegi panjang karena memiliki 2 pasang sisi berhadapan sama panjang dan 4 sudut siku-siku."
   },
   {
     "id": "matematika-19",
     "number": 19,
     "subjectId": "matematika",
-    "prompt": "Siti memiliki dua buah kertas origami berbentuk segitiga sama kaki yang sama besar. Ketika Siti menyusun dan menggabungkan kedua potongan segitiga tersebut secara rapat pada sisi miringnya, terbentuklah satu bangun datar baru yang memiliki empat sisi dan empat sudut, yaitu bangun ....",
+    "prompt": "Siti memiliki dua buah kertas origami berbentuk segitiga siku-siku yang sama besar. Ketika Siti menyusun dan menggabungkan kedua potongan segitiga siku-siku tersebut secara rapat tepat pada sisi miringnya, terbentuklah satu bangun datar baru yang memiliki empat sisi dan empat sudut, yaitu bangun ....",
     "options": [
-      "segi empat yang tersusun dari segitiga",
+      "segi empat yang tersusun dari dua segitiga",
       "lingkaran yang tersusun dari garis lengkung",
       "segi enam yang memiliki enam sudut"
     ],
     "correctIndex": 0,
-    "explanation": "Dua segitiga sama kaki yang digabungkan sisi miringnya membentuk bangun segi empat."
+    "explanation": "Dua segitiga siku-siku yang sama besar jika digabungkan tepat pada sisi miringnya akan membentuk bangun segi empat (persegi panjang atau layang-layang)."
   },
   {
     "id": "matematika-20",

@@ -4,68 +4,86 @@ export const MATERI_INTI_LIST: StudyGuide[] = [
   {
     subjectId: 'bahasa-indonesia',
     overview:
-      'Memahami perasaan tokoh, aturan huruf kapital & tanda baca, menjaga kesehatan mata, unsur kalimat SPOK, kata depan di, keselamatan jalan raya, serta kerukunan keluarga dan budaya Noken.',
+      'Buku Bahasa Indonesia Kelas 2 SD Kurikulum Merdeka ("Keluargaku Unik"): Bab 1 Mengenal Perasaan, Bab 2 Menjaga Kesehatan, Bab 3 Berhati-hati di Mana Saja, dan Bab 4 Keluargaku Unik.',
     chapters: [
       {
         id: 'bi-bab-1',
-        title: 'Bab 1 · Mengenal Perasaan & Menenangkan Diri',
+        title: 'Bab 1 · Mengenal Perasaan',
         summary:
-          'Setiap kejadian menimbulkan perasaan berbeda yang tampak dari mimik wajah dan sikap tubuh kita. Puisi juga dibaca dengan mimik serta intonasi yang sesuai.',
+          'Setiap peristiwa menimbulkan perasaan yang berbeda dan terlihat dari mimik wajah. Siswa juga belajar menenangkan diri saat marah, membaca puisi, serta memakai huruf kapital dan tanda baca sesuai EYD V.',
         keyConcepts: [
-          'Senang & bangga: bibir tersenyum lebar melengkung ke atas dan kedua mata berbinar.',
-          'Malu: wajah menunduk, pipi memerah, dan merasa tidak enak hati karena berbuat salah.',
-          'Terkejut: mata membelalak lebar dan mulut terbuka bulat saat mendengar suara keras.',
-          'Mengalah: sengaja mengalah agar tidak terjadi pertengkaran dan suasana kembali rukun.',
-          'Menenangkan diri saat marah: tarik napas dalam-dalam lalu berhitung 1 sampai 10.',
+          'Senang & bangga: bibir tersenyum lebar melengkung ke atas dan kedua mata berbinar cerah.',
+          'Malu: wajah menunduk, pipi memerah, dan merasa tidak enak hati karena telah berbuat kurang baik.',
+          'Terkejut: kedua mata membelalak lebar dan mulut terbuka bulat saat mendengar suara keras seperti petir.',
+          'Mengalah (KBBI): mengaku kalah atau sengaja tidak mempertahankan keinginannya agar tidak bertengkar demi kerukunan.',
+          'Menenangkan diri saat marah: menarik napas dalam-dalam lalu berhitung 1 sampai 10 secara perlahan.',
         ],
         rulesAndFormulas: [
-          'Puisi = karya sastra tersusun atas bait-bait indah, berirama, dibaca dengan mimik & intonasi.',
-          'Huruf kapital wajib dipakai di: awal kalimat, nama hari (Senin), nama orang (Wulan), dan nama kota (Sidoarjo).',
-          'Tanda koma (,) memisahkan perincian lebih dari dua benda sebelum kata "dan" (Contoh: gula, tepung, dan minyak).',
-          'Kalimat tanya memakai kata tanya (Di mana, Apa, Siapa) dan wajib diakhiri tanda tanya (?).',
+          'Puisi = karya sastra yang disusun dalam bait-bait indah, memiliki rima atau irama, serta dibaca dengan mimik dan intonasi yang sesuai isi.',
+          'Huruf kapital (EYD V): dipakai di awal kalimat, nama hari (Senin), nama orang (Wulan), dan nama kota/geografi (Sidoarjo). Kata "hari" tetap huruf kecil.',
+          'Tanda koma (,): dipakai di antara unsur-unsur perincian lebih dari dua benda sebelum kata "dan" (Contoh: Ibu membeli gula, tepung, dan minyak goreng.).',
+          'Kalimat tanya memakai kata tanya seperti "Di mana" (ditulis terpisah karena menanyakan tempat) dan wajib diakhiri tanda tanya (?).',
         ],
         thinkingPattern:
-          'Baca ciri mimik wajah pada cerita dulu (senyum, menunduk, atau mata membelalak), lalu cocokkan dengan nama perasaannya. Untuk ejaan, cek 4 hal: awal kalimat, nama orang, hari, dan kota!',
+          'Amati petunjuk mimik wajah pada bacaan (senyum, menunduk, atau mata membelalak) untuk menentukan perasaannya. Untuk ejaan, periksa 4 hal: awal kalimat, nama orang, nama hari, dan nama tempat!',
       },
       {
         id: 'bi-bab-2',
-        title: 'Bab 2 · Menjaga Mata, Gawai & Unsur Kalimat (SPOK)',
+        title: 'Bab 2 · Menjaga Kesehatan',
         summary:
-          'Belajar membaca dengan posisi sehat, mengenal arti gawai, membaca grafik batang sederhana, serta mengenali Subjek, Predikat, Objek, dan Keterangan.',
+          'Membiasakan posisi membaca yang sehat, menjaga kesehatan mata dari layar gawai dengan aturan 20-20-20, membaca grafik batang sederhana, serta mengenali pola kalimat S-P-O-K.',
         keyConcepts: [
-          'Jarak aman membaca buku adalah 30 sentimeter dengan duduk tegak dan cahaya terang.',
-          'Aturan kesehatan mata saat menatap layar adalah 20-20-20, disertai makan sayur/buah kaya vitamin A (wortel, bayam, tomat, pepaya).',
-          'Gawai = peranti elektronik praktis untuk komunikasi & belajar (telepon pintar, laptop, tablet).',
-          'Selisih data pada grafik batang = jumlah terbanyak dikurangi jumlah tersedikit.',
+          'Posisi membaca sehat: duduk tegak dengan jarak aman mata ke buku minimal 30 sentimeter di tempat yang cukup terang.',
+          'Aturan 20-20-20 saat memakai gawai: setiap 20 menit menatap layar, alihkan pandangan ke objek berjarak 20 kaki (sekitar 6 meter) selama 20 detik.',
+          'Makanan sumber vitamin A untuk kesehatan mata: wortel, bayam, tomat, dan buah pepaya.',
+          'Gawai (KBBI): peranti elektronik atau mekanis dengan fungsi praktis (contoh: telepon pintar, laptop, dan komputer tablet).',
+          'Grafik batang tegak: tinggi batang menunjukkan jumlah data; selisih dicari dengan mengurangi jumlah terbanyak dengan jumlah tersedikit (Jeruk 12 - Pisang 5 = 7 siswa).',
         ],
         rulesAndFormulas: [
-          'Subjek (S) = pelaku yang melakukan pekerjaan (siapa yang berbuat).',
-          'Predikat (P) = kata kerja atau pekerjaan yang dilakukan.',
-          'Objek (O) = benda/hal yang dikenai pekerjaan tepat setelah kata kerja.',
-          'Keterangan (K) = penjelas tempat (di halaman) atau waktu (pada pagi hari).',
+          'Subjek (S) = pelaku yang melakukan pekerjaan (siapa yang berbuat, misal: Kucing peliharaan Gina).',
+          'Predikat (P) = kata kerja atau pekerjaan yang dilakukan pelaku (misal: memakan, menyiram, menangkap).',
+          'Objek (O) = benda atau sasaran langsung yang dikenai pekerjaan tepat setelah kata kerja (misal: buah pepaya manis).',
+          'Keterangan (K) = penjelas tempat (di teras rumah, di halaman) atau penjelas waktu (pada pagi hari).',
         ],
         thinkingPattern:
-          'Untuk mencari Subjek, tanya "Siapa yang melakukan?". Untuk Objek, tanya "Apa yang dimakan/ditangkap?". Jika ada kata tempat seperti "di halaman", itu pasti Keterangan Tempat.',
+          'Untuk menemukan Subjek, tanyakan "Siapa yang melakukan?". Untuk Objek, tanyakan "Apa yang dimakan/ditangkap?". Kata yang diawali "di + tempat" seperti "di halaman" berfungsi sebagai Keterangan Tempat.',
       },
       {
         id: 'bi-bab-3',
-        title: 'Bab 3 · Keselamatan Jalan, Kata Depan "di", Keluarga & Noken',
+        title: 'Bab 3 · Berhati-hati di Mana Saja',
         summary:
-          'Memahami aturan menyeberang jalan 4T, membedakan "di" kata depan dan awalan, mengenal keluarga besar, dan kalimat aktif-pasif bertema tas Noken.',
+          'Mengutamakan keselamatan pejalan kaki di jalan raya dengan aturan 4T, memahami kalimat perintah larangan, dan membedakan kata depan "di" (terpisah) dengan awalan "di-" (serangkai).',
         keyConcepts: [
-          'Pejalan kaki berjalan di trotoar dan menyeberang di zebra cross saat lampu lalu lintas berwarna merah.',
-          'Aturan 4T menyeberang jalan: Tunggu sebentar, Tengok kanan, Tengok kiri, Tengok kanan lagi.',
-          'Kalimat perintah larangan memakai kata "Jangan" dan diakhiri tanda seru (!).',
-          'Keluarga besar = keluarga inti (ayah, ibu, anak sulung/bungsu) + kakek, nenek, paman, bibi.',
-          'Noken = tas rajut khas Papua dari serat kulit kayu pohon genemo yang dipilin lalu disangkutkan di kepala.',
+          'Trotoar: jalur khusus pejalan kaki yang ditinggikan di tepi jalan raya agar aman dari kendaraan bermotor.',
+          'Zebra cross: garis-garis putih di jalan sebagai tempat aman untuk menyeberang jalan saat lampu lalu lintas kendaraan menyala merah (kendaraan berhenti).',
+          'Aturan 4T sebelum menyeberang: (1) Tunggu sebentar di tepi jalan, (2) Tengok kanan, (3) Tengok kiri, (4) Tengok kanan lagi.',
+          'Kalimat perintah larangan: diawali kata "Jangan" (misalnya "Jangan bermain kejar-kejaran di tepi jalan raya!") dan diakhiri tanda seru (!).',
         ],
         rulesAndFormulas: [
-          '"di" DIPISAH jika diikuti nama tempat/lokasi (contoh: di lemari, di ruang kelas, di rumah).',
-          '"di-" DIGABUNG jika membentuk kata kerja pasif (contoh: ditemukan, dibantu, dipakai, dipilin).',
-          'Kalimat Aktif -> Pasif: tukar posisi Objek menjadi Subjek, dan ubah awalan me- menjadi di- (Mama memilin serat -> Serat dipilin oleh Mama).',
+          'Kata depan "di" DIPISAH jika diikuti kata benda penunjuk tempat/lokasi (contoh: di lemari, di ruang kelas, di rumah).',
+          'Awalan "di-" DIGABUNG jika membentuk kata kerja pasif (contoh: disimpan, ditemukan, dibantu, dipakai, dipilin).',
         ],
         thinkingPattern:
-          'Uji kata "di": bisakah diganti "ke" atau "dari"? Jika bisa (di lemari -> ke lemari), tulis DIPISAH. Jika itu kata kerja (dipakai, dibantu), tulis SERANGKAI.',
+          'Uji cepat kata "di": bisakah diganti dengan kata "ke" atau "dari"? Jika bisa (di lemari -> ke lemari), tulis DIPISAH. Jika menunjukkan tindakan/kata kerja (dipakai, dibantu), tulis SERANGKAI.',
+      },
+      {
+        id: 'bi-bab-4',
+        title: 'Bab 4 · Keluargaku Unik',
+        summary:
+          'Mengenal perbedaan keluarga inti dan keluarga besar, keberagaman budaya melalui tas Noken Papua, membaca tabel jadwal piket keluarga, serta mengubah kalimat aktif menjadi pasif.',
+        keyConcepts: [
+          'Keluarga inti terdiri atas ayah, ibu, dan anak (anak pertama disebut anak sulung; anak terakhir/termuda disebut anak bungsu).',
+          'Keluarga besar adalah keluarga inti ditambah kerabat lain seperti kakek, nenek, paman, dan bibi.',
+          'Noken adalah tas rajut tradisional khas masyarakat Papua dari serat kulit kayu pohon genemo (melinjo) yang dipakai dengan cara disangkutkan di kepala/dahi.',
+          'Memilin adalah kegiatan memutar atau memintal serat kulit kayu menggunakan tangan hingga menjadi tali panjang sebelum dirajut menjadi noken.',
+          'Membaca tabel: pertemukan baris mendatar (nama anggota keluarga) dengan kolom menurun (hari Sabtu/Minggu).',
+        ],
+        rulesAndFormulas: [
+          'Kalimat Aktif: Subjek melakukan pekerjaan dan predikat berawalan me- (Contoh: Mama memilin serat kulit kayu pohon genemo menjadi benang).',
+          'Kalimat Pasif: Subjek dikenai pekerjaan dan predikat berawalan di- (Contoh: Serat kulit kayu pohon genemo dipilin oleh Mama menjadi benang).',
+        ],
+        thinkingPattern:
+          'Saat mengubah kalimat aktif ke pasif, tukar posisi Objek ke depan menjadi Subjek, ubah awalan me- pada kata kerja menjadi di-, dan pertahankan seluruh keterangan makna kalimat.',
       },
     ],
     sources: [
@@ -80,7 +98,7 @@ export const MATERI_INTI_LIST: StudyGuide[] = [
         url: 'https://rumah.pendidikan.go.id/',
       },
       {
-        title: 'Ensiklopedia Ejaan Bahasa Indonesia yang Disempurnakan (EYD)',
+        title: 'Ejaan Bahasa Indonesia yang Disempurnakan (EYD V)',
         publisher: 'Wikipedia Bahasa Indonesia',
         url: 'https://id.wikipedia.org/wiki/Ejaan_Bahasa_Indonesia_yang_Disempurnakan',
       },
@@ -94,62 +112,79 @@ export const MATERI_INTI_LIST: StudyGuide[] = [
   {
     subjectId: 'bahasa-jawa',
     overview:
-      'Sinau babagan alam semesta lan swara aksara Jawa (jejeg-miring), dolanan tradhisional, basa krama inggil, pola ukara J-W-L-K, nganti struktur teks narasi.',
+      'Kurikulum Basa Jawa Jawa Timur & Sidoarjo (Tantri Basa Kelas 2 SD): Wulangan Swara Jejeg-Miring, Alam Semesta, Dolanan Tradhisional, Unggah-Ungguh Basa Krama, Unsur Ukara J-W-L-K, lan Teks Narasi.',
     chapters: [
       {
         id: 'bj-bab-1',
-        title: 'Pasinaon 1 · Alam Semesta & Aksara Swara (Jejeg lan Miring)',
+        title: 'Wulangan 1 · Alam Semesta & Swara Jejeg lan Swara Miring',
         summary:
-          'Mengenal perangan utama alam (srengenge, banyu, bumi) serta membedakan pengucapan vokal Jawa jejeg (sempurna) dan miring (berubah bunyi).',
+          'Mangerteni perangan utama alam semesta (banyu, bumi, lan srengenge) sarta mbedakake pangucapan vokal basa Jawa kang diarani swara jejeg (sampurna) lan swara miring (owah unine).',
         keyConcepts: [
-          'Srengenge menehi cahya lan panas ing wayah awan; banyu kanggo ngombe, adus, lan nyirami tanduran.',
-          'Swara "a" jejeg ing basa Jawa diwaca kaya "o" (tuladha: sapa, apa, desa, sega).',
-          'Swara "u" jejeg diwaca sampurna "u" (udan), dene "u" miring owah (watuk, sarung).',
-          'Swara "i" miring unine rada owah kaya "é" (piring, gadhing), dene "i" jejeg cetha (pari, siji).',
-          'Swara "o" miring diwaca "å" (kodhok), dene "o" jejeg diwaca "o" cetha (soto, toko).',
+          'Perangan utama alam kang dibutuhake manungsa, kewan, lan tanduran yaiku srengenge (menehi cahya lan panas ing wayah awan) sarta banyu (kanggo ngombe, adus, lan nyirami tanduran).',
+          'Swara Jejeg (swara sampurna): swara kang pangucapane padha karo aksara Jawa asline (ora owah).',
+          'Swara Miring (swara ora sampurna): swara kang pangucapane owah utawa beda karo aksara asline.',
+          'Swara "a" jejeg ing aksara Jawa legena diwaca /ɔ/ (mirib swara o ing basa Indonesia), tuladha: sapa, apa, desa, sega, ana, mara. Dene swara "a" miring diwaca /a/ rata, tuladha: bapak, anak, sekolah.',
+          'Swara "i" jejeg: pari, wesi, pipi, siji. Swara "i" miring (rada mirib é): piring, gadhing, adhik, lading.',
+          'Swara "u" jejeg [u]: udan, guru, biru. Swara "u" miring [ʊ]: watuk, sarung, wisuh.',
         ],
         rulesAndFormulas: [
-          'Paugeran gampang: "a" jejeg Jawa = unine dadi /ɔ/ kaya "sapa, sega".',
-          'Vokal "e" taling diwaca "é" (lele, sate, jahe), dene "e" pepet diwaca "ê" (pelem, sega).',
+          'Swara "e" jejeg / taling diwaca cetha "é": lele, sate, jahe, kowe.',
+          'Swara "e" pepet diwaca "ê": pelem, sega, wareg.',
+          'Swara "o" jejeg [o]: soto, loro, toko, kono, kilo, belo. Swara "o" miring [ɔ / å]: kodhok, dhondhong, terong, adoh.',
         ],
         thinkingPattern:
-          'Ucapkan kata Jawa dengan suara pelan: jika bunyinya tetap asli (u pada udan, o pada soto), itu jejeg (kecuali vokal a Jawa yang justru jejeg saat berbunyi o seperti sapa, desa).',
+          'Eling-eling paugeran Tantri Basa: jejeg tegese ora owah saka swara asli aksara Jawa. Mung vokal "a" jejeg sing unine /ɔ/ kaya "sapa, desa, sega", dene "a" miring unine /a/ kaya "bapak".',
       },
       {
         id: 'bj-bab-2',
-        title: 'Pasinaon 2 · Dolanan Tradhisional & Basa Krama Alus',
+        title: 'Wulangan 2 · Dolanan Tradhisional Ing Lingkunganku',
         summary:
-          'Mengenal aneka permainan tradisional Jawa beserta manfaatnya serta membiasakan unggah-ungguh basa krama ketika berbicara dengan orang tua.',
+          'Ngenal maneka warna dolanan tradhisional Jawa (nganggo piranti utawa tembang dolanan) sarta mupangate tumrap kasarasan lan karukunan bocah.',
         keyConcepts: [
-          'Dhakon: dolanan wong loro nganggo papan kayu bolong-bolong lan wiji kewuk, nglatih etungan.',
-          'Egrang: nganggo rong lonjor pring mawa pancadan, nglatih keseimbangan awak.',
-          'Dolanan nganggo tembang: Jamuran lan Cublak-cublak Suweng.',
-          'Mupangate dolanan tradhisional: nglatih urip rukun, jujur, lan gotong-royong.',
+          'Dhakon: dolanan wong loro adhep-adhepan nganggo papan kayu kang ana bolongane lan diisi wiji kewuk; gunane nglatih kapinteran etungan.',
+          'Egrang: dolanan nganggo rong lonjor pring dawa mawa pancadan kanggo mlaku; gunane nglatih keseimbangan awak.',
+          'Dolanan nganggo tembang dolanan bebarengan: Jamuran lan Cublak-cublak Suweng.',
+          'Dolanan beregu ing lapangan: Gobag Sodor lan Bentengan.',
+          'Mupangate dolanan tradhisional: nglatih urip rukun, jujur, gotong-royong, lan njaga kasarasan awak.',
         ],
         rulesAndFormulas: [
-          'Basa Krama Alus dienggo bocah enom marang wong tuwa utawa guru.',
-          'Kosakata Krama Inggil wajib: Sirah = Mustaka · Mripat = Paningal · Alis = Imba · Ngombe = Ngunjuk · Lunga = Tindak · Pasar = Peken · Numpak = Nitih.',
-          'Tuladha ukara krama: "Ibu lunga menyang pasar numpak becak" -> "Ibu tindak dhateng peken nitih becak."',
+          'Kelompok dolanan: (1) Tanpa tembang/nganggo alat: Dhakon, Egrang, Bekelan, Engklek. (2) Diiringi tembang: Jamuran, Cublak-cublak Suweng.',
         ],
         thinkingPattern:
-          'Ganti kata kerja dan kata benda satu per satu ke bentuk krama: lunga -> tindak, menyang -> dhateng, pasar -> peken, numpak -> nitih.',
+          'Gatekna ciri pirantine: papan kayu bolong-bolong + kewuk = dhakon; rong lonjor pring dawa + pancadan = egrang; ditembangake bebarengan = jamuran / cublak-cublak suweng.',
       },
       {
         id: 'bj-bab-3',
-        title: 'Pasinaon 3 · Unsur Ukara (J-W-L-K) & Teks Narasi',
+        title: 'Wulangan 3 · Pacelathon & Unggah-Ungguh Basa Krama',
         summary:
-          'Memahami teks palapuran kegiatan harian, memetakan unsur kalimat Jejer-Wasesa-Lesan-Katrangan, serta mengenal struktur dan unsur intrinsik cerita narasi.',
+          'Maragakake pacelathon kanthi polatan (ekspresi) kang trep sarta migunakake basa krama alus lan krama inggil nalika guneman karo wong tuwa utawa guru.',
         keyConcepts: [
-          'Teks palapuran: karangan sing nyritakake kegiyatan padinan nyata (resik-resik omah, sinau, nggarap PR).',
-          'Jejer (J) = pelaku; Wasesa (W) = pakaryan; Lesan (L) = kang dikenani pakaryan; Katrangan (K) = panggonan/wektu.',
-          'Struktur Teks Narasi: Orientasi (pambuka paraga/latar) -> Komplikasi (prakara) -> Resolusi (pangudhare prakara) -> Koda (panutup/amanat).',
+          'Nalika maragakake pacelathon isi kabar bungah/seneng, praupane paraga kudu katon sumringah lan mesem.',
+          'Basa Krama Alus digunakake dening bocah enom marang wong tuwa (bapak, ibu, simbah) utawa wong kang diajeni.',
+          'Tuladha owahan ukara ngoko -> krama: "Ibu lunga menyang pasar numpak becak" dadi "Ibu tindak dhateng peken nitih becak."',
         ],
         rulesAndFormulas: [
-          'Pola K-J-W-L: "Wingi sore (K) + Risma (J) + tuku (W) + roti (L)."',
-          'Unsur Intrinsik Crita: Tema (gagasan pokok), Paraga (tokoh), Alur (rerangkening kadadeyan), Latar (panggonan & wektu), lan Amanat (pesen moral).',
+          'Kosakata Krama Inggil / Krama wajib: Sirah = Mustaka · Mripat = Paningal · Alis = Imba · Ngombe = Ngunjuk · Lunga = Tindak · Menyang = Dhateng · Pasar = Peken · Numpak = Nitih.',
         ],
         thinkingPattern:
-          'Cocokkan pola J-W-L-K secara berurutan dari kiri ke kanan. Untuk teks narasi: awal pengenalan = Orientasi, penyelesaian masalah = Resolusi, pesan penutup = Koda.',
+          'Yen ngowahi ukara ngoko menyang basa krama, gantinen saben tembung kerja lan tembung aran siji mbaka siji (lunga -> tindak, pasar -> peken, numpak -> nitih).',
+      },
+      {
+        id: 'bj-bab-4',
+        title: 'Wulangan 4 · Teks Palapuran, Pola Ukara (J-W-L-K) & Teks Narasi',
+        summary:
+          'Nulis teks palapuran kagiyatan padinan, milah kalungguhan tembung sajrone ukara (Jejer, Wasesa, Lesan, Katrangan), sarta mangerteni struktur lan unsur intrinsik teks narasi.',
+        keyConcepts: [
+          'Teks Palapuran: karangan kang nyritakake asil kagiyatan nyata padinan (ngresiki paturon, nyapu latar, sinau, lan nggarap PR).',
+          'Jejer (J) = paraga kang nindakake pakaryan; Wasesa (W) = tembung kriya/pakaryan; Lesan (L) = kang dikenani pakaryan; Katrangan (K) = nuduhake wektu utawa panggonan.',
+          'Tuladha J-W-K: "Adi (J) tekan (W) ing sekolahan (K. panggonan) jam setengah pitu (K. wektu)." Tuladha K-J-W-L: "Wingi sore (K) Risma (J) tuku (W) roti (L)."',
+          'Struktur Teks Narasi: (1) Orientasi (pambuka paraga, wektu, panggonan), (2) Komplikasi (muncul prakara), (3) Resolusi (pangudhare/cara ngrampungake masalah), (4) Koda (panutup/dudutan/amanat).',
+        ],
+        rulesAndFormulas: [
+          'Unsur Intrinsik Crita Narasi: Tema (gagasan pokok/underaning crita), Paraga (tokoh), Alur (rerangkening kadadeyan urut wektu), Latar (panggonan, wektu, kahanan — dudu kadadeyan), lan Amanat (pesen moral).',
+        ],
+        thinkingPattern:
+          'Pilah ukara saka kiwa menyang tengen: sapa sing tumindak (Jejer), apa pakaryane (Wasesa), apa sing dikenani (Lesan), kapan/ing ngendi (Katrangan). Ing narasi: pambuka = Orientasi, ngrampungake masalah = Resolusi, panutup = Koda.',
       },
     ],
     sources: [
@@ -178,63 +213,81 @@ export const MATERI_INTI_LIST: StudyGuide[] = [
   {
     subjectId: 'btq',
     overview:
-      'Menguasai arah menulis huruf hijaiah, bentuk sambung awal-tengah-akhir, 6 huruf yang tidak bisa disambung ke kiri, harakat & mad, mengurai huruf, serta Surah Al-Fatihah & Al-Ikhlas.',
+      'Modul Muatan Lokal BTQ Kelas 2 SD Semester Ganjil (Kab. Sidoarjo): Kaidah Penulisan & Penyambungan Huruf Hijaiah, Harakat & Mad Thabi’i, Mengurai Kata, serta Surah Al-Fatihah dan Surah Al-Ikhlas.',
     chapters: [
       {
         id: 'btq-bab-1',
-        title: 'Bab 1 · Kaidah Menulis & Menyambung Huruf Hijaiah',
+        title: 'Bab 1 · Kaidah Menulis, Menyambung & Mengurai Huruf Hijaiah',
         summary:
-          'Huruf hijaiah berjumlah 29 huruf dan selalu ditulis dari sebelah kanan ke sebelah kiri. Ada huruf yang berubah bentuk saat disambung, dan ada 6 huruf pemutus.',
+          'Memahami arah menulis Arab dari kanan ke kiri, perubahan bentuk huruf di awal-tengah-akhir, 6 huruf yang tidak bisa disambung ke kiri, serta mengurai dan merangkai kata.',
         keyConcepts: [
-          'Arah menulis tulisan Arab: dari sebelah kanan menuju sebelah kiri.',
-          'Huruf Mim (م) di tengah kata berbentuk kepala bulat bertangkai kanan kiri (ـمـ).',
-          'Huruf Tha’ (ط) dan Zha’ (ظ) bentuk dasarnya tetap utuh tidak berubah meski di awal, tengah, atau akhir.',
-          'Huruf Hamzah (ء) ditulis dalam 4 posisi: berdiri sendiri (ء), di atas Alif (أ/إ), di atas Ya’ tanpa titik (ئـ), dan di atas Wau (ؤ).',
+          'Tulisan Arab/huruf hijaiah selalu ditulis dan dibaca dari sebelah kanan ke sebelah kiri. Dalam buku BTQ/PAI, jumlah huruf hijaiah umumnya 29 (jika Alif dan Hamzah dipisah), 28 (jika disatukan), atau 30 (jika ditambah Lam-Alif لا).',
+          'Huruf Mim (م) di tengah kata berbentuk kepala bulat bertangkai kanan dan kiri (ـمـ). Pada kata سَكَتَ huruf tengahnya Kaf (ك), pada بَقَرَ huruf awalnya Ba’ (بَـ), pada جَحَدَ huruf tengahnya Ha’ kecil (ـحَـ).',
+          'Huruf Tha’ (ط) dan Zha’ (ظ) bentuk pokoknya tetap utuh tidak berubah di awal, tengah, maupun akhir kata (hanya bertambah garis penyambung).',
+          'Huruf Hamzah (ء) ditulis dalam 4 keadaan: berdiri sendiri (ء), di atas atau di bawah Alif (أ / إ), di atas Ya’ tanpa titik (ئـ), dan di atas Wau (ؤ).',
         ],
         rulesAndFormulas: [
-          '6 Huruf Hijaiah yang TIDAK BISA disambung ke huruf sebelah kirinya: Alif (ا), Dal (د), Dzal (ذ), Ra’ (ر), Zai (ز), dan Wau (و).',
-          'Contoh uraian pisah kata: كِتَابٌ -> كِ تَ ا بٌ | أَحْسَنَ -> أَ حْ سَ نَ.',
-          'Contoh merangkai huruf: عَ بْ دُ هُ -> عَبْدُهُ (Dal putus dengan Ha’) | جَ نَّ ةً -> جَنَّةً.',
+          '6 Huruf Pemutus (hanya bisa disambung dari kanan, TIDAK bisa disambung ke huruf sebelah kirinya): Alif (ا), Dal (د), Dzal (ذ), Ra’ (ر), Zai (ز), dan Wau (و).',
+          'Mengurai kata ke huruf lepas: كِتَابٌ -> كِ تَ ا بٌ | أَحْسَنَ -> أَ حْ سَ نَ.',
+          'Merangkai huruf menjadi kata: عَ بْ دُ هُ -> عَبْدُهُ (Dal terputus dari Ha’) | جَ نَّ ةً -> جَنَّةً (Ta’ marbutah di akhir).',
         ],
         thinkingPattern:
-          'Ingat jembatan keledai 6 huruf pemutus: "A-Da-Dza-Ra-Za-Wa" (ا د ذ ر ز و). Setelah bertemu salah satu huruf ini, huruf berikutnya wajib ditulis terpisah di sebelah kirinya.',
+          'Hafalkan 6 huruf pemutus "A-Da-Dza-Ra-Za-Wa" (ا د ذ ر ز و). Jika bertemu salah satunya, huruf di sebelah kirinya wajib ditulis terpisah. Selalu baca dan urai huruf mulai dari sebelah KANAN!',
       },
       {
         id: 'btq-bab-2',
-        title: 'Bab 2 · Harakat, Tanda Baca & Bacaan Panjang (Mad)',
+        title: 'Bab 2 · Harakat, Tanda Baca Sukun-Tasydid & Mad Thabi’i',
         summary:
-          'Mengenal harakat fathah (a), kasrah (i), dammah (u), sukun, tanwin, tasydid, dan mad thabi’i pada lafaz Al-Qur’an.',
+          'Mengenal tanda baca vokal (fathah, kasrah, dammah), tanda mati (sukun), tanda huruf ganda (tasydid), dan bacaan panjang 2 harakat (mad thabi’i).',
         keyConcepts: [
-          'Fathah (garis di atas) = vokal "a"; Kasrah (garis miring di bawah) = vokal "i"; Dammah (seperti wau kecil) = vokal "u".',
-          'Tasydid / Syiddah ( ّ ) dibaca ganda atau ditekan, misalnya وَتَبَّ (wa tabba).',
-          'Sukun ( ْ ) mematikan bunyi huruf, misalnya وَسْوَسِ (waswasi).',
-          'Mad Thabi’i (panjang 2 harakat): Fathah diikuti Alif, Kasrah diikuti Ya’ sukun (مُسْتَقِيْمٌ, أَبَابِيْلَ).',
+          'Fathah ( ـَ ) di atas huruf berbunyi "a"; Kasrah ( ـِ ) di bawah huruf berbunyi "i"; Dammah ( ـُ ) seperti wau kecil di atas huruf berbunyi "u".',
+          'Sukun ( ـْ ) mematikan bunyi huruf, contoh pada Surah An-Nas ayat ke-5: يُوَسْوِسُ (yuwaswisu — sukun pada huruf Sin).',
+          'Tasydid / Syiddah ( ـّ ) berarti huruf dibaca ganda atau ditekan, contoh pada Surah Al-Lahab ayat 1: وَتَبَّ (wa tabba).',
+          'Mad Thabi’i (bacaan panjang 2 harakat): fathah diikuti Alif, kasrah diikuti Ya’ sukun, atau dammah diikuti Wau sukun, contoh: مُسْتَقِيْمٌ (mustaqiimun) dan أَبَابِيْلَ (abaabiila).',
         ],
         rulesAndFormulas: [
-          'Cek pasangan panjang: a + ا = ā | i + يْ = ī | u + وْ = ū.',
-          'Huruf bertasydid artinya ada 2 huruf kembar yang digabung menjadi satu dengan tanda ( ّ ).',
+          'Rumus Mad Thabi’i: Fathah + ا = ā | Kasrah + يْ = ī | Dammah + وْ = ū.',
         ],
         thinkingPattern:
-          'Perhatikan satu per satu huruf dari kanan ke kiri, cek tanda di atas/bawah huruf, dan periksa apakah ada huruf mati (sukun) atau tasydid sebelum memilih lafaz Latin atau Arab yang tepat.',
+          'Teliti harakat setiap huruf satu per satu dari kanan: cek apakah ada Ya’ sukun/Alif yang memanjangkan bunyi, sukun yang mematikan huruf, atau tasydid yang menggandakan bunyi.',
       },
       {
         id: 'btq-bab-3',
-        title: 'Bab 3 · Surah Al-Fatihah & Surah Al-Ikhlas',
+        title: 'Bab 3 · Surah Al-Fatihah',
         summary:
-          'Memahami nama lain, urutan ayat, bacaan, dan kandungan pokok Surah Al-Fatihah (7 ayat) serta Surah Al-Ikhlas (4 ayat).',
+          'Memahami nama lain, jumlah dan urutan ayat, bacaan tartil beserta transliterasi Latin baku Kemenag, serta arti Surah Al-Fatihah.',
         keyConcepts: [
-          'Surah Al-Fatihah = Pembukaan (7 ayat), disebut juga As-Sab’ul Matsani (7 ayat yang dibaca berulang-ulang) dan Ummul Qur’an / Ummul Kitab (induk Al-Qur’an).',
-          'Ayat ke-4 Al-Fatihah: Maaliki yaumid-diin; Ayat ke-5: Iyyaaka na’budu wa iyyaaka nasta’iin (Hanya kepada Engkau kami menyembah dan memohon pertolongan).',
-          'Surah Al-Ikhlas = surah ke-112 di Juz 30 (Juz ‘Amma), golongan Makkiyah, terdiri atas 4 ayat tentang tauhid / keesaan Allah Swt.',
-          'Allaahush-shamad = Allah tempat bergantung dan meminta; Lam yalid wa lam yuulad = Allah tidak beranak dan tidak diperanakkan.',
-          'Orang yang menyekutukan Allah Swt. disebut musyrik dan perbuatannya adalah syirik.',
+          'Al-Fatihah berarti Pembukaan (surah ke-1, golongan Makkiyah, terdiri atas 7 ayat menurut Mushaf Standar Indonesia yang menghitung Basmalah sebagai ayat ke-1).',
+          'Nama lain Surah Al-Fatihah: As-Sab’ul Matsani (tujuh ayat yang dibaca berulang-ulang dalam salat) dan Ummul Qur’an / Ummul Kitab (induk Al-Qur’an).',
+          'Ayat ke-2: Al-hamdu lillaahi rabbil-‘aalamiin (اَلْحَمْدُ لِلّٰهِ رَبِّ الْعٰلَمِيْنَ) = Segala puji bagi Allah, Tuhan seluruh alam.',
+          'Ayat ke-4: Maaliki yaumid-diin (مٰلِكِ يَوْمِ الدِّيْنِ) = Pemilik hari pembalasan.',
+          'Ayat ke-5: Iyyaaka na’budu wa iyyaaka nasta’iin = Hanya kepada Engkaulah kami menyembah dan hanya kepada Engkaulah kami memohon pertolongan.',
+          'Akhir ayat ke-7: غَيْرِ الْمَغْضُوْبِ عَلَيْهِمْ وَلَا الضَّاۤلِّيْنَ dibaca ghairil-maghdhuubi ‘alaihim wa ladh-dhaalliin.',
         ],
         rulesAndFormulas: [
-          'Urutan 7 ayat Al-Fatihah: (1) Bismillah -> (2) Alhamdu lillahi rabbil-‘aalamiin -> (3) Ar-rahmaanir-rahiim -> (4) Maaliki yaumid-diin -> (5) Iyyaaka na’budu -> (6) Ihdinash-shiraathal-mustaqiim -> (7) Shiraathalladziina... wa ladh-dhaalliin.',
+          'Urutan 7 ayat: (1) Bismillaahir-rahmaanir-rahiim -> (2) Al-hamdu lillaahi rabbil-‘aalamiin -> (3) Ar-rahmaanir-rahiim -> (4) Maaliki yaumid-diin -> (5) Iyyaaka na’budu wa iyyaaka nasta’iin -> (6) Ihdinash-shiraathal-mustaqiim -> (7) Shiraathalladziina an’amta ‘alaihim ghairil-maghdhuubi ‘alaihim wa ladh-dhaalliin.',
+        ],
+        thinkingPattern:
+          'Hafalkan awal tiap ayat Al-Fatihah secara berurutan agar tidak tertukar antara ayat ke-2 (Al-hamdu), ayat ke-4 (Maaliki), ayat ke-5 (Iyyaaka na’budu), dan ayat ke-7 (Shiraathalladziina).',
+      },
+      {
+        id: 'btq-bab-4',
+        title: 'Bab 4 · Surah Al-Ikhlas',
+        summary:
+          'Memahami identitas surah, lafaz ayat 1–4, terjemahan, serta pengamalan tauhid dalam Surah Al-Ikhlas.',
+        keyConcepts: [
+          'Surah Al-Ikhlas adalah surah ke-112 di dalam Al-Qur’an, terletak pada Juz 30 (Juz ‘Amma), tergolong surah Makkiyah, dan terdiri atas 4 ayat.',
+          'Pokok kandungan Surah Al-Ikhlas: memurnikan keyakinan akan keesaan Allah Swt. (tauhid).',
+          'Ayat ke-2: اَللّٰهُ الصَّمَدُ (Allaahush-shamad) = Allah tempat bergantung dan meminta segala sesuatu.',
+          'Ayat ke-3: لَمْ يَلِدْ وَلَمْ يُوْلَدْ (Lam yalid wa lam yuulad) = Allah tidak beranak dan tidak pula diperanakkan.',
+          'Ayat ke-4: وَلَمْ يَكُنْ لَّهٗ كُفُوًا اَحَدٌ = Dan tidak ada sesuatu yang setara dengan-Nya.',
+          'Orang yang menyekutukan Allah Swt. disebut musyrik dan perbuatannya disebut syirik. Pelajar muslim berdoa dan beribadah hanya kepada Allah Swt.',
+        ],
+        rulesAndFormulas: [
           'Urutan 4 ayat Al-Ikhlas: (1) Qul huwallaahu ahad -> (2) Allaahush-shamad -> (3) Lam yalid wa lam yuulad -> (4) Wa lam yakun lahuu kufuwan ahad.',
         ],
         thinkingPattern:
-          'Hafalkan kata kunci tiap ayat: ayat 4 Al-Fatihah = Maaliki, ayat 5 = Iyyaaka na’budu. Untuk Al-Ikhlas: ayat 2 = Shamad (tempat bergantung), ayat 3 = tidak beranak & tidak diperanakkan.',
+          'Ingat arti tiap ayat Al-Ikhlas: (1) Maha Esa, (2) Tempat bergantung (Ash-Shamad), (3) Tidak beranak & tidak diperanakkan, (4) Tidak ada yang setara.',
       },
     ],
     sources: [
@@ -263,62 +316,78 @@ export const MATERI_INTI_LIST: StudyGuide[] = [
   {
     subjectId: 'matematika',
     overview:
-      'Menguasai nilai tempat puluhan & satuan, perbandingan (<, >, =), penjumlahan & pengurangan maju-mundur, bangun datar & bangun ruang, posisi benda, serta pola berulang.',
+      'Buku Matematika SD Kelas 2 Kurikulum Merdeka (Kemendikbudristek, Dara Retno Wulan & Rasfaniwaty): Bab 1 Ayo Membilang sampai dengan 50, Bab 2 Penjumlahan dan Pengurangan, Bab 3 Bentuk di Sekitar Kita, dan Bab 4 Posisi Benda dan Pola di Sekitar Kita.',
     chapters: [
       {
         id: 'mtk-bab-1',
-        title: 'Bab 1 · Bilangan, Nilai Tempat, Perbandingan & Urutan',
+        title: 'Bab 1 · Ayo Membilang sampai dengan 50',
         summary:
-          'Membilang benda berkelompok 10-an, menulis nama bilangan, menentukan nilai tempat puluhan dan satuan, serta membandingkan dan mengurutkan bilangan.',
+          'Mengelompokkan benda per sepuluhan, membaca dan menulis lambang serta nama bilangan, menentukan nilai tempat puluhan-satuan, membandingkan, dan mengurutkan bilangan.',
         keyConcepts: [
-          '1 ikatan puluhan = 10 batang. Jadi 3 ikatan puluhan + 7 satuan = 30 + 7 = 37 (tiga puluh tujuh).',
-          'Pada bilangan dua angka (misal 42): angka kiri = puluhan (bernilai 40), angka kanan = satuan (bernilai 2).',
-          'Bentuk penjumlahan panjang: 39 = 3 puluhan + 9 satuan = 30 + 9.',
-          'Simbol perbandingan: > berarti lebih dari (45 > 42), < berarti kurang dari (28 < 34), = sama dengan.',
+          'Membilang berkelompok 10-an: setiap 1 ikatan puluhan bernilai 10. Contoh: 3 ikatan puluhan + 7 satuan = 30 + 7 = 37 (tiga puluh tujuh).',
+          'Membaca lambang bilangan: 46 dibaca empat puluh enam (bukan enam puluh empat).',
+          'Nilai tempat pada bilangan dua angka (misal 42): angka 4 di sebelah kiri menempati tempat puluhan (bernilai 40); angka 2 di kanan menempati tempat satuan (bernilai 2).',
+          'Bentuk penjumlahan panjang nilai tempat: 39 = 3 puluhan + 9 satuan = 30 + 9.',
+          'Simbol perbandingan: ">" berarti lebih dari (45 > 42), "<" berarti kurang dari (28 < 34), dan "=" berarti sama dengan.',
         ],
         rulesAndFormulas: [
-          'Langkah membandingkan 2 bilangan: bandingkan angka PULUHAN lebih dulu; jika sama, baru bandingkan angka SATUAN.',
-          'Urut maju dari 35 = 36, 37, 38 (+1 tiap langkah). Urut dari terbesar = cari puluhan paling besar dulu.',
+          'Cara membandingkan 2 bilangan: bandingkan angka PULUHAN terlebih dahulu; jika puluhannya sama, baru bandingkan angka SATUAN.',
+          'Urut maju dari 35 (+1 tiap langkah): 36, 37, 38. Mengurutkan dari terbesar ke terkecil: pilih angka puluhan terbesar dahulu (41, 39, 27, 23).',
         ],
         thinkingPattern:
-          'Mulut simbol ">" selalu terbuka ke arah bilangan yang lebih besar! Jangan tertukar antara 46 (empat puluh enam) dan 64 (enam puluh empat).',
+          'Mulut tanda ">" selalu terbuka menghadap bilangan yang lebih besar! Cek puluhan terlebih dahulu sebelum satuan.',
       },
       {
         id: 'mtk-bab-2',
-        title: 'Bab 2 · Penjumlahan, Pengurangan & Operasi Campuran',
+        title: 'Bab 2 · Penjumlahan dan Pengurangan',
         summary:
-          'Menghitung penjumlahan dengan cara hitung maju, pasangan bilangan 10 (number bonds), mencari selisih, serta soal cerita penjumlahan dan pengurangan berurutan.',
+          'Menyelesaikan penjumlahan dan pengurangan menggunakan hitung maju, pasangan bilangan 10 (number bonds), mencari selisih, serta soal cerita operasi campuran.',
         keyConcepts: [
-          'Hitung maju dari bilangan terbesar: 12 + 6 = 18.',
-          'Pasangan bilangan 10 (number bonds): 4 berpasangan dengan 6 karena 4 + 6 = 10.',
-          'Mencari salah satu bagian atau selisih = bilangan besar dikurangi bilangan kecil (8 - 5 = 3; 16 - 11 = 5).',
-          'Operasi campuran dikerjakan urut dari kiri: 20 - 11 + 3 = 9 + 3 = 12.',
+          'Hitung maju dari bilangan terbesar: 12 + 6 = 18; 9 + 8 = 17.',
+          'Pasangan bilangan 10 (number bonds): pasangan angka 4 agar jumlahnya 10 adalah 6 (karena 4 + 6 = 10).',
+          'Mencari bagian yang belum diketahui atau selisih/berapa kurangnya: kurangkan bilangan besar dengan bilangan kecil (8 - 5 = 3; 19 - 7 = 12; 16 - 11 = 5).',
+          'Operasi campuran berurutan: kerjakan dari kiri ke kanan sesuai alur cerita (20 - 11 + 3 = 9 + 3 = 12).',
         ],
         rulesAndFormulas: [
-          'Kata kunci TAMBAH (+): membeli lagi, menerima, jumlah seluruhnya.',
-          'Kata kunci KURANG (-): dimakan, diberikan, tersisa, selisih, berapa kurangnya.',
+          'Kata kunci Penjumlahan (+): membeli lagi, menerima tambahan, jumlah seluruhnya.',
+          'Kata kunci Pengurangan (-): diberikan kepada orang lain, dimakan, tersisa, selisih, berapa kurangnya.',
         ],
         thinkingPattern:
-          'Baca soal cerita perlahan dari kalimat pertama sampai akhir, tandai apakah bendanya bertambah (+) atau berkurang (-), lalu hitung langkah demi langkah.',
+          'Baca soal cerita perlahan dari awal sampai akhir, tandai kejadian yang menambah (+) atau mengurangi (-), lalu hitung satu langkah demi satu langkah.',
       },
       {
         id: 'mtk-bab-3',
-        title: 'Bab 3 · Bangun Datar, Bangun Ruang, Posisi & Pola',
+        title: 'Bab 3 · Bentuk di Sekitar Kita (Bangun Datar & Bangun Ruang)',
         summary:
-          'Membedakan segi banyak & lengkung, menggabung/mengurai bangun datar, mengenal ciri bangun ruang (balok, kubus, tabung, kerucut), menentukan arah kanan-kiri, serta pola berulang.',
+          'Mengenal bangun segi banyak dan bentuk lengkung, sifat segitiga dan segi empat, menyusun serta mengurai bangun datar, hingga membedakan bangun datar 2D dan bangun ruang 3D.',
         keyConcepts: [
-          'Segitiga memiliki 3 sisi lurus dan 3 titik sudut. Persegi panjang memiliki 4 sisi (2 pasang sama panjang) & 4 sudut siku-siku.',
-          'Lingkaran (jam dinding bulat) bukan segi banyak karena dibatasi garis lengkung.',
-          'Memotong persegi panjang lewat garis diagonal menghasilkan 2 segitiga siku-siku sama besar.',
-          'Bangun ruang memiliki isi/volume: Balok (kotak pasta gigi), Kubus (dadu, rubik — 6 sisi persegi), Tabung (kaleng susu), Kerucut (topi ulang tahun).',
-          'Menentukan kanan & kiri pada gambar mengikuti tangan kanan dan kiri pembaca.',
+          'Segi banyak adalah bangun datar tertutup yang seluruh sisinya berupa garis lurus (minimal 3 sisi). Segitiga memiliki 3 sisi dan 3 titik sudut; persegi panjang memiliki 4 sisi (2 pasang sama panjang) dan 4 sudut siku-siku.',
+          'Lingkaran (seperti jam dinding bulat) dibatasi garis lengkung sehingga BUKAN bangun segi banyak.',
+          'Menyusun dan mengurai bentuk: 2 segitiga siku-siku sama besar yang digabung pada sisi miringnya membentuk segi empat; memotong persegi panjang lewat garis diagonal menghasilkan 2 segitiga siku-siku sama besar.',
+          'Bangun Datar (2 dimensi) hanya memiliki panjang dan lebar tanpa ruang isi; Bangun Ruang (3 dimensi) memiliki panjang, lebar, tinggi, serta isi/volume.',
+          'Contoh bangun ruang: Balok (kotak pasta gigi), Kubus (dadu, rubik — 6 sisi persegi sama besar), Tabung (kaleng susu — alas & tutup lingkaran, selimut lengkung), Kerucut (topi ulang tahun).',
         ],
         rulesAndFormulas: [
-          'Bangun Datar = punya panjang & lebar (datar). Bangun Ruang = 3 dimensi, punya isi/volume.',
-          'Pola berulang (warna, bentuk, gerak, atau bunyi): temukan kelompok inti yang diulang lalu lanjutkan urutannya!',
+          'Ciri cepat bangun ruang: 6 sisi persegi sama = Kubus · Sisi persegi panjang = Balok · Alas & tutup lingkaran = Tabung · Alas lingkaran & puncak lancip = Kerucut.',
         ],
         thinkingPattern:
-          'Untuk soal pola, lingkari 1 kelompok pola yang berulang (misal: Merah-Kuning-Biru atau Lingkaran-Segitiga-Persegi), lalu tebak posisi yang hilang sesuai urutan kelompok itu.',
+          'Bedakan dulu bendanya datar tipis (2D) atau punya ruang/isi (3D). Pada bangun ruang, amati bentuk alas, tutup, dan ujungnya apakah rata, lingkaran, atau lancip.',
+      },
+      {
+        id: 'mtk-bab-4',
+        title: 'Bab 4 · Posisi Benda dan Pola di Sekitar Kita',
+        summary:
+          'Menentukan letak benda (di atas, di bawah, kanan, kiri) berdasarkan sudut pandang pembaca serta melengkapi pola berulang pada warna, bentuk, gerak, dan bunyi.',
+        keyConcepts: [
+          'Kosakata posisi benda: di atas, di bawah, di depan, di belakang, di sebelah kanan, dan di sebelah kiri.',
+          'Menentukan arah kanan dan kiri pada sebuah gambar mengikuti tangan kanan dan tangan kiri pembaca.',
+          'Jenis pola berulang: pola warna (merah-kuning-biru), pola bangun datar (lingkaran-segitiga-persegi), pola gerakan senam (tepuk tangan-hentak kaki-lompat), dan pola suara/bunyi (prok-prok-duk).',
+        ],
+        rulesAndFormulas: [
+          'Langkah melengkapi pola berulang: temukan satu kelompok inti yang berulang secara teratur, hitung urutan anggotanya (1, 2, 3), lalu isi bagian yang kosong.',
+        ],
+        thinkingPattern:
+          'Lingkari satu kelompok pola yang selalu diulang dari awal, lalu ikuti urutannya untuk menebak bagian yang hilang.',
       },
     ],
     sources: [
@@ -347,63 +416,96 @@ export const MATERI_INTI_LIST: StudyGuide[] = [
   {
     subjectId: 'pai',
     overview:
-      'Memahami Surah An-Nas & Al-Mu’awwidzatain, makharijul huruf, Asmaulhusna (Al-Hafiiz, Al-Waliy, Al-‘Aliim, Al-Khabiir), akhlak terpuji, azan-iqamah, salat fardu 17 rakaat, dan kisah Nabi Nuh as.',
+      'Buku PAI dan Budi Pekerti Kelas 2 SD Kurikulum Merdeka Kemendikbudristek (Semester 1): Bab 1 Ayo Belajar Al-Qur’an, Bab 2 Mari Mengenal Allah Swt., Bab 3 Ayo Berperilaku Terpuji, Bab 4 Alhamdulillah Aku Bisa Salat, dan Bab 5 Kisah Nabi Nuh a.s.',
     chapters: [
       {
         id: 'pai-bab-1',
-        title: 'Bab 1 · Surah An-Nas, Makhraj & Empat Asmaulhusna',
+        title: 'Bab 1 · Ayo Belajar Al-Qur’an (Surah An-Nas & Makharijul Huruf)',
         summary:
-          'Belajar memohon perlindungan kepada Allah melalui Surah An-Nas, melafalkan huruf dari tempat keluarnya (makhraj), dan meneladani 4 Asmaulhusna.',
+          'Memahami pesan pokok Surah An-Nas sebagai doa perlindungan diri, melafalkan huruf sesuai makharijul huruf, serta menyambung huruf hijaiah.',
         keyConcepts: [
-          'Surah An-Nas artinya Manusia (6 ayat, surah ke-114). Bersama Surah Al-Falaq disebut Al-Mu’awwidzatain (dua surah perlindungan).',
-          'Makhraj Asy-Syafatain (kedua bibir): huruf Ba’ (ب) dan Mim (م). Makhraj Al-Halq (tenggorokan): ء، هـ، ع، ح، غ، خ.',
-          'Al-Hafiiz = Maha Memelihara (menjaga kebersihan, merawat tanaman, keteraturan langit-bumi).',
-          'Al-Waliy = Maha Melindungi (berdoa minta keselamatan saat hujan lebat).',
-          'Al-‘Aliim = Maha Mengetahui (jujur tidak menyontek karena yakin Allah mengetahui segala sesuatu).',
-          'Al-Khabiir = Maha Teliti (memeriksa kembali seluruh jawaban ujian dengan cermat).',
+          'Surah An-Nas artinya "manusia", merupakan surah ke-114 (penutup mushaf Al-Qur’an), terdiri atas 6 ayat, dan termasuk surah Makkiyah (turun di Makkah).',
+          'Pesan pokok Surah An-Nas: memohon perlindungan hanya kepada Allah Swt. dari kejahatan bisikan setan yang bersembunyi (Min syarril-waswaasil-khannaas).',
+          'Surah Al-Falaq dan Surah An-Nas disebut Al-Mu’awwidzatain (dua surah perlindungan diri).',
+          'Makharijul huruf (tempat keluarnya bunyi huruf): Ba’ (ب) dan Mim (م) keluar dari dua bibir (Asy-Syafatain); Hamzah (ء), Ha’ besar (هـ), ‘Ain (ع), Ha’ kecil (ح), Ghain (غ), dan Kha’ (خ) keluar dari tenggorokan (Al-Halq).',
+          'Huruf بَ خِ لَ seluruhnya dapat disambung kanan-kiri menjadi بَخِلَ.',
         ],
         rulesAndFormulas: [
-          'Hafalkan 4 arti Asmaulhusna: Al-Hafiiz (Memelihara), Al-Waliy (Melindungi), Al-‘Aliim (Mengetahui), Al-Khabiir (Teliti).',
+          'Ingat makhraj utama: Dua Bibir (Asy-Syafatain) = ب، م، و، ف | Tenggorokan (Al-Halq) = ء، هـ، ع، ح، غ، خ.',
         ],
         thinkingPattern:
-          'Cocokkan kata kunci perilaku pada cerita: merawat tanaman = Memelihara (Al-Hafiiz); tidak menyontek = Mengetahui (Al-‘Aliim); cek ulang soal = Teliti (Al-Khabiir).',
+          'Ucapkan huruf Arabnya sambil merasakan bagian mulut mana yang bergerak: jika dua bibir merapat (Ba’, Mim) maka Asy-Syafatain; jika getaran di tenggorokan maka Al-Halq.',
       },
       {
         id: 'pai-bab-2',
-        title: 'Bab 2 · Akhlak Terpuji, Azan, Iqamah & Salat Fardu',
+        title: 'Bab 2 · Mari Mengenal Allah Swt. (Empat Asmaulhusna)',
         summary:
-          'Membiasakan kasih sayang, empati, tutur kata lembut, dan kejujuran, serta memahami tata cara azan, iqamah, dan salat fardu 5 waktu.',
+          'Memahami arti, bukti kebesaran Allah Swt., dan cara meneladani empat Asmaulhusna: Al-Hafiiz, Al-Waliy, Al-‘Aliim, dan Al-Khabiir.',
         keyConcepts: [
-          'Kasih sayang kepada keluarga (pamit & salam), teman sebaya (bermain rukun), dan empati (menjenguk teman sakit).',
-          'Manfaat jujur (seperti mengembalikan uang temuan): dipercaya orang lain, hati tenang, disayang Allah.',
-          'Azan = panggilan pemberitahuan masuk waktu salat (muazin = yang azan; mustami’ = yang mendengar). Tambahan azan Subuh: Ash-shalatu khairum minan-naum (salat lebih baik daripada tidur).',
-          'Iqamah = tanda salat berjamaah akan segera dimulai.',
-          'Tuma’ninah = diam berhenti sejenak dengan tenang saat rukuk, i’tidal, sujud, dan duduk di antara dua sujud.',
+          'Al-Hafiiz (Allah Maha Memelihara): bukti nyatanya peredaran matahari, bulan, dan bumi tetap teratur tanpa bertabrakan. Diteladani dengan merawat tanaman dan menjaga kebersihan lingkungan.',
+          'Al-Waliy (Allah Maha Melindungi): diteladani dengan berdoa memohon keselamatan kepada Allah Swt. saat menghadapi bahaya atau cuaca buruk.',
+          'Al-‘Aliim (Allah Maha Mengetahui): Allah mengetahui perbuatan tampak maupun tersembunyi. Diteladani dengan tidak menyontek saat ujian meski tidak diawasi guru.',
+          'Al-Khabiir (Allah Maha Teliti): diteladani dengan memeriksa kembali seluruh jawaban ujian secara cermat sebelum dikumpulkan.',
         ],
         rulesAndFormulas: [
-          'Total salat fardu = 17 rakaat sehari semalam: Subuh (2) + Zuhur (4) + Asar (4) + Magrib (3) + Isya (4) = 17.',
-          'Syarat sah muazin: beragama Islam, berakal sehat, mumayiz/balig, dan laki-laki.',
+          'Pasangan arti 4 Asmaulhusna: Al-Hafiiz = Maha Memelihara · Al-Waliy = Maha Melindungi · Al-‘Aliim = Maha Mengetahui · Al-Khabiir = Maha Teliti.',
         ],
         thinkingPattern:
-          'Bedakan Azan (tanda waktu salat sudah tiba) dengan Iqamah (tanda salat segera dimulai). Ingat jumlah rakaat Magrib adalah 3 saat matahari terbenam.',
+          'Hubungkan perilaku tokoh dengan makna Asmaulhusna: merawat alam = Memelihara (Al-Hafiiz); minta keselamatan = Melindungi (Al-Waliy); jujur tak menyontek = Mengetahui (Al-‘Aliim); cek ulang soal = Teliti (Al-Khabiir).',
       },
       {
         id: 'pai-bab-3',
-        title: 'Bab 3 · Keteladanan Kisah Nabi Nuh as.',
+        title: 'Bab 3 · Ayo Berperilaku Terpuji',
         summary:
-          'Mengambil hikmah dari perjuangan dakwah Nabi Nuh as. yang sabar selama 950 tahun serta keteguhan hati sebagai Rasul Ulul Azmi.',
+          'Membiasakan akhlak mulia dalam keluarga dan pergaulan di sekolah: kasih sayang, empati, bertutur kata lembut, dan kejujuran.',
         keyConcepts: [
-          'Nabi Nuh as. putra Lamik adalah rasul pertama yang diutus Allah Swt. mengajak kaum Bani Rasib meninggalkan berhala.',
-          'Nabi Nuh as. mendapat gelar Rasul Ulul Azmi karena kesabaran dan keteguhan hati luar biasa.',
-          'Putra Nabi Nuh as. yang membangkang dan tenggelam bersama kaum kafir bernama Kan’an.',
-          'Membuat bahtera/kapal besar di atas bukit menunjukkan kerja keras dan ketaatan penuh kepada Allah Swt.',
-          'Meneladani kesabaran Nabi Nuh as. di sekolah: tidak mudah marah saat diejek teman.',
+          'Kasih sayang kepada keluarga: berpamitan, mencium tangan, dan mengucap salam dengan ramah kepada ayah dan ibu.',
+          'Kasih sayang kepada teman sebaya: bermain dan belajar rukun tanpa membeda-bedakan suku atau warna kulit.',
+          'Empati: ikut merasakan kesedihan orang lain dan tergerak menolong, seperti menjenguk serta mendoakan teman yang sedang sakit.',
+          'Bertutur kata lembut: berbicara ramah dan santun agar tidak menyinggung perasaan atau menyakiti hati teman.',
+          'Jujur: mengembalikan uang yang ditemukan di halaman sekolah kepada guru piket; manfaatnya dipercaya orang lain, hati tenang, dan disayang Allah Swt.',
         ],
         rulesAndFormulas: [
-          'Kunci keselamatan penumpang bahtera Nabi Nuh as.: beriman dan taat kepada perintah Allah Swt.',
+          'Ciri perilaku terpuji (akhlak mahmudah): menjaga hati sesama, jujur dalam amanah, dan peduli saat teman kesusahan.',
         ],
         thinkingPattern:
-          'Ingat tokoh pentingnya: kaum = Bani Rasib, putra yang ingkar = Kan’an, gelar = Ulul Azmi, sikap utama = sabar & kerja keras.',
+          'Cari kata kunci perbuatan: ikut merasakan sedih & menolong = Empati; mengembalikan barang temuan = Jujur; pamit mencium tangan orang tua = Kasih sayang keluarga.',
+      },
+      {
+        id: 'pai-bab-4',
+        title: 'Bab 4 · Alhamdulillah, Aku Bisa Salat',
+        summary:
+          'Memahami panggilan azan, syarat sah muazin, iqamah, ketentuan salat fardu 17 rakaat, serta gerakan tuma’ninah dalam salat.',
+        keyConcepts: [
+          'Azan adalah seruan pemberitahuan bahwa waktu salat fardu telah tiba. Orang yang azan disebut muazin, dan yang mendengarkan disebut mustami’.',
+          'Syarat sah menjadi muazin: beragama Islam, berakal sehat, mumayiz (sudah dapat membedakan baik dan buruk) atau balig, dan laki-laki.',
+          'Bacaan khusus azan Subuh setelah "Hayya ‘alal-falah": "Ash-shalatu khairum minan-naum" artinya salat itu lebih baik daripada tidur.',
+          'Iqamah dikumandangkan bilal sebagai tanda bahwa salat berjamaah akan segera dimulai.',
+          'Tuma’ninah adalah diam berhenti sejenak dengan tenang dan tertib saat rukuk, i’tidal, sujud, dan duduk di antara dua sujud.',
+        ],
+        rulesAndFormulas: [
+          'Total salat fardu = 17 rakaat sehari semalam: Subuh (2) + Zuhur (4) + Asar (4) + Magrib (3, saat matahari terbenam hingga hilangnya mega merah) + Isya (4) = 17.',
+        ],
+        thinkingPattern:
+          'Bedakan Azan (pemberitahuan waktu salat tiba) dengan Iqamah (tanda salat berjamaah segera dimulai). Ingat Magrib dikerjakan saat matahari terbenam sebanyak 3 rakaat.',
+      },
+      {
+        id: 'pai-bab-5',
+        title: 'Bab 5 · Asyiknya Belajar Kisah Nabi Nuh a.s.',
+        summary:
+          'Meneladani kesabaran, kerja keras, dan keteguhan iman Nabi Nuh a.s. saat berdakwah kepada kaum Bani Rasib dan menghadapi cobaan banjir besar.',
+        keyConcepts: [
+          'Nabi Nuh a.s. putra Lamik adalah rasul pertama yang diutus Allah Swt. ke bumi (nabi pertama adalah Nabi Adam a.s.) untuk mengajak kaum Bani Rasib menyembah Allah Swt.',
+          'Nabi Nuh a.s. mendapat gelar Rasul Ulul Azmi karena keteguhan hati, kesabaran, dan ketabahan luar biasa selama 950 tahun berdakwah.',
+          'Putra kandung Nabi Nuh a.s. yang membangkang, menolak naik kapal, dan tenggelam bersama kaum kafir bernama Kan’an.',
+          'Membuat bahtera/kapal besar di atas bukit menunjukkan sifat kerja keras dan ketaatan penuh kepada perintah Allah Swt.',
+          'Penumpang bahtera selamat dari banjir besar karena mereka beriman dan taat kepada Allah Swt. Di sekolah, siswa meneladani kesabaran Nabi Nuh a.s. dengan tidak mudah marah saat diejek teman.',
+        ],
+        rulesAndFormulas: [
+          'Lima Rasul Ulul Azmi: Nabi Nuh a.s., Nabi Ibrahim a.s., Nabi Musa a.s., Nabi Isa a.s., dan Nabi Muhammad saw.',
+        ],
+        thinkingPattern:
+          'Ingat fakta kunci kisah Nabi Nuh a.s.: Kaum = Bani Rasib, Putra yang ingkar = Kan’an, Gelar = Ulul Azmi, Sikap teladan = sabar & kerja keras.',
       },
     ],
     sources: [
@@ -423,7 +525,7 @@ export const MATERI_INTI_LIST: StudyGuide[] = [
         url: 'https://id.wikipedia.org/wiki/Salat',
       },
       {
-        title: 'Kisah Keteladanan Nabi Nuh as.',
+        title: 'Kisah Keteladanan Nabi Nuh a.s.',
         publisher: 'Wikipedia Bahasa Indonesia',
         url: 'https://id.wikipedia.org/wiki/Nuh',
       },
@@ -432,61 +534,76 @@ export const MATERI_INTI_LIST: StudyGuide[] = [
   {
     subjectId: 'pjok',
     overview:
-      'Membedakan gerak dasar nonlokomotor, lokomotor, dan manipulatif, menjunjung fair play & strategi kolaborasi, serta melatih kecepatan, kelentukan, dan keseimbangan statis-dinamis.',
+      'Buku Panduan Guru PJOK Kelas 2 SD Kurikulum Merdeka (Kemendikbudristek): Gerak Dasar Lokomotor, Gerak Nonlokomotor, Gerak Manipulatif, Fair Play & Kolaborasi Tim, serta Kecepatan, Kelentukan, dan Keseimbangan.',
     chapters: [
       {
         id: 'pjok-bab-1',
-        title: 'Bab 1 · Tiga Gerak Dasar (Nonlokomotor, Lokomotor, Manipulatif)',
+        title: 'Unit 1 · Aktivitas Pola Gerak Dasar Lokomotor',
         summary:
-          'Setiap gerakan olahraga dikelompokkan menjadi tiga gerak dasar berdasarkan ada tidaknya perpindahan tempat dan penggunaan alat/objek.',
+          'Gerak lokomotor adalah gerakan tubuh yang berpindah dari satu tempat ke tempat lain seperti berjalan, berlari, melompat, dan merangkak.',
         keyConcepts: [
-          'Gerak Nonlokomotor = gerakan di tempat TANPA berpindah posisi (mengayun lengan, meliukkan badan, membungkuk, memutar kepala, permainan Patung Ajaib).',
-          'Gerak Lokomotor = gerakan yang BERPINDAH dari satu tempat ke tempat lain (berlari, melompat, merangkak, permainan Petualang Cilik).',
-          'Gerak Manipulatif = gerakan memainkan atau membawa OBJEK/alat seperti bola (melempar bola ke kaleng, menangkap, menendang, memukul bola).',
+          'Ciri utama gerak lokomotor: seluruh tubuh berpindah tempat dari satu titik ke titik lainnya.',
+          'Contoh kegiatan pemanasan/permainan lokomotor: berlari kejar-kejaran di lapangan dan permainan "Petualang Cilik" (berlari melewati rintangan ban bekas, melompati tali rendah, dan merangkak di bawah palang).',
         ],
         rulesAndFormulas: [
-          'Cek 2 pertanyaan cepat: (1) Pindah tempat? -> Lokomotor. (2) Pakai bola/objek? -> Manipulatif. (3) Diam di tempat tanpa objek? -> Nonlokomotor.',
+          'Lokomotor = BERPINDAH tempat (lari, jalan, lompat, merangkak).',
         ],
         thinkingPattern:
-          'Bayangkan kamu sedang melakukan gerakannya: jika kakimu tetap di satu titik saat pemanasan, itu nonlokomotor. Jika pakai bola, itu manipulatif.',
+          'Bayangkan posisi kakinya: jika dari titik A berpindah ke titik B, itu pasti gerak lokomotor!',
       },
       {
         id: 'pjok-bab-2',
-        title: 'Bab 2 · Fair Play, Kolaborasi Tim & Kecepatan',
+        title: 'Unit 2 · Aktivitas Pola Gerak Dasar Nonlokomotor',
         summary:
-          'Menjaga sportivitas saat menang maupun kalah, bekerja sama dalam regu, serta melatih kecepatan gerak dan kecepatan reaksi.',
+          'Gerak nonlokomotor adalah gerakan menggerakkan anggota tubuh atau menahan pose tubuh di tempat tanpa berpindah posisi.',
         keyConcepts: [
-          'Fair play (sportivitas): saat menang tetap rendah hati dan tidak mengejek lawan; saat kalah berlapang dada dan memberi selamat kepada pemenang.',
-          'Strategi kolaborasi: kerja sama kompak antar anggota tim (permainan Menara Gelas, Hadang/Gobak Sodor, Tangkap Ekorku, Bola Tangan, Kasti).',
-          'Kecepatan gerak & reaksi dilatih lewat permainan Batu-Gunting-Kertas (Batu = jari mengepal rapat; Kertas = lima jari terbuka lebar), lompat tali (skipping), dan Hijau Hitam.',
+          'Contoh gerak dasar nonlokomotor saat pemanasan: mengayun kedua lengan, meliukkan badan ke kanan dan ke kiri, membungkukkan badan, dan memutar persendian kepala di tempat.',
+          'Permainan "Patung Ajaib": saat musik/aba-aba berhenti, siswa langsung diam mematung menahan pose dengan seimbang di tempat (melatih kontrol gerak nonlokomotor dan keseimbangan tubuh).',
         ],
         rulesAndFormulas: [
-          'Aturan Batu-Gunting-Kertas: Batu mengalahkan Gunting, Kertas mengalahkan Batu, Gunting mengalahkan Kertas.',
+          'Nonlokomotor = DI TEMPAT tanpa berpindah posisi dan tanpa memainkan objek/alat.',
         ],
         thinkingPattern:
-          'Semua sikap mengejek atau menyalahkan wasit bertentangan dengan fair play. Untuk soal Batu-Gunting-Kertas, perhatikan posisi jari: mengepal = Batu, terbuka semua = Kertas, huruf V = Gunting.',
+          'Kata kuncinya "tidak berpindah tempat" atau "di tempat" (mengayun lengan, meliuk, membungkuk, atau mematung di tempat).',
       },
       {
         id: 'pjok-bab-3',
-        title: 'Bab 3 · Kelentukan (Fleksibilitas) & Keseimbangan',
+        title: 'Unit 3 · Gerak Manipulatif, Fair Play & Kolaborasi Tim',
         summary:
-          'Melatih kelentukan otot agar terhindar dari cedera serta membedakan latihan keseimbangan statis (diam) dan keseimbangan dinamis (bergerak).',
+          'Menguasai gerak dasar manipulatif memakai objek seperti bola serta menanamkan sportivitas (fair play) dan kerja sama regu dalam permainan tradisional maupun olahraga tim.',
         keyConcepts: [
-          'Kelentukan (fleksibilitas) = kemampuan sendi dan otot meregang maksimal agar gerak luwes dan terhindar dari cedera.',
-          'Contoh latihan kelentukan: cium lutut (duduk selonjor), sikap kobra (telungkup angkat dada), sikap kayang (membusur bertumpu tangan dan kaki).',
-          'Keseimbangan Statis = seimbang dalam posisi DIAM (sikap bangau berdiri 1 kaki, sikap pesawat terbang, sikap huruf V duduk angkat kaki).',
-          'Keseimbangan Dinamis = seimbang sambil BERPINDAH TEMPAT (berjalan meniti garis lurus / balok titian, berjalan jinjit membawa buku di kepala).',
+          'Gerak Manipulatif: keterampilan menggerakkan tubuh sambil memainkan atau mengendalikan objek/benda (melempar bola ke susunan kaleng dalam permainan "Bola Kaleng", menangkap bola dalam "Menangkap Sang Pemburu", menendang, dan memukul bola).',
+          'Fair play (sportivitas): saat menang tetap rendah hati dan tidak mengejek lawan; saat kalah berlapang dada dan memberi selamat kepada pemenang.',
+          'Strategi kolaborasi (kerja sama tim): permainan "Menara Gelas", "Hadang / Gobak Sodor" (melatih fair play menaati garis dan kerja sama tim), "Tangkap Ekorku", bola tangan, dan kasti.',
         ],
         rulesAndFormulas: [
-          'Statis = DIAM di tempat. Dinamis = BERGERAK berpindah tempat.',
+          'Tiga gerak dasar olahraga: (1) Nonlokomotor (diam di tempat), (2) Lokomotor (berpindah tempat), (3) Manipulatif (memakai benda/bola).',
         ],
         thinkingPattern:
-          'Lihat kata kerjanya: jika "berdiri diam" atau "duduk membentuk huruf V", itu statis. Jika "berjalan meniti garis" atau "berjalan jinjit", itu dinamis.',
+          'Jika gerakan memakai bola, pemukul, atau sasaran lempar, itu Gerak Manipulatif. Untuk soal sikap, pilih jawaban yang rendah hati, jujur, dan kompak bersama tim.',
+      },
+      {
+        id: 'pjok-bab-4',
+        title: 'Unit 4 · Kebugaran Jasmani (Kecepatan, Kelentukan & Keseimbangan)',
+        summary:
+          'Melatih komponen kebugaran jasmani melalui permainan kecepatan reaksi, peregangan kelentukan otot agar terhindar dari cedera, serta keseimbangan statis dan dinamis.',
+        keyConcepts: [
+          'Kecepatan gerak & reaksi: permainan "Batu-Gunting-Kertas" (Batu = semua jari mengepal rapat; Kertas = lima jari terbuka lebar lurus; Gunting = dua jari huruf V), "Hijau Hitam" (kecepatan reaksi aba-aba dan lari), serta lompat tali/skipping (kecepatan dan kelincahan kaki).',
+          'Kelentukan (fleksibilitas): kemampuan sendi dan otot meregang maksimal agar gerak luwes dan terhindar dari cedera. Contohnya: cium lutut (duduk selonjor lutut lurus), sikap kobra (telungkup mengangkat dada), dan sikap kayang (membusur bertumpu tangan dan kaki).',
+          'Keseimbangan Statis (diam di tempat): sikap bangau (berdiri satu kaki tangan terentang), sikap pesawat terbang (berdiri satu kaki badan membungkuk sejajar lantai), dan sikap huruf V (duduk mengangkat kedua kaki lurus rapat ke atas).',
+          'Keseimbangan Dinamis (sambil berpindah tempat): berjalan lurus meniti garis putih atau balok titian/bangku senam, serta berjalan jinjit lurus membawa buku di kepala.',
+        ],
+        rulesAndFormulas: [
+          'Manfaat olahraga teratur: tubuh sehat, bugar, lincah, dan berkarakter sportif.',
+          'Ingat bedanya: Statis = DIAM seimbang · Dinamis = BERGERAK seimbang.',
+        ],
+        thinkingPattern:
+          'Perhatikan kata kerjanya: duduk/berdiri diam = keseimbangan statis; berjalan meniti/jinjit = keseimbangan dinamis; meregang punggung/paha = kelentukan.',
       },
     ],
     sources: [
       {
-        title: 'Buku PJOK Kelas 2 SD Kurikulum Merdeka',
+        title: 'Buku Panduan Guru PJOK Kelas 2 SD Kurikulum Merdeka',
         publisher: 'Kemendikdasmen RI (SIBI)',
         url: 'https://buku.kemendikdasmen.go.id/',
       },
@@ -505,57 +622,76 @@ export const MATERI_INTI_LIST: StudyGuide[] = [
   {
     subjectId: 'pancasila',
     overview:
-      'Mematuhi aturan di rumah, mengenal perancang & makna bagian Garuda Pancasila, menghubungkan 5 simbol perisai dengan pengamalannya, serta mengenal tokoh perumus dasar negara.',
+      'Buku Pendidikan Pancasila Kelas 2 SD Kurikulum Merdeka (Kemendikbudristek) & Pengayaan Sidoarjo: Bab 1 Aku Patuh Aturan di Keluarga, Bab 2 Garuda Pancasila & Makna Lima Sila, Bab 3 Penerapan Pancasila, serta Sejarah Perumus Dasar Negara.',
     chapters: [
       {
         id: 'pkn-bab-1',
-        title: 'Bab 1 · Aturan di Lingkungan Keluarga',
+        title: 'Bab 1 · Aku Patuh Aturan di Lingkungan Keluarga',
         summary:
-          'Aturan dibuat agar hidup di rumah bersih, tertib, nyaman, dan rukun, serta wajib dipatuhi oleh seluruh anggota keluarga tanpa terkecuali.',
+          'Memahami bahwa aturan rumah berlaku bagi seluruh anggota keluarga dan harus ditaati agar suasana rumah bersih, nyaman, tertib, dan rukun.',
         keyConcepts: [
-          'Aturan pagi & kebersihan: melipat selimut/merapikan tempat tidur, menyapu halaman, mengembalikan mainan ke kotak.',
-          'Aturan sopan santun: berpamitan dan mencium tangan orang tua sebelum ke sekolah, berbicara lemah lembut kepada kakak dan adik.',
-          'Aturan belajar & makan: tidur tepat waktu agar tubuh segar di sekolah, mencuci tangan dan berdoa sebelum makan, makan sambil duduk tenang (tidak berlarian).',
-          'Akibat melanggar aturan: hidup tidak teratur dan muncul perselisihan di rumah.',
+          'Aturan keluarga wajib dipatuhi oleh SELURUH anggota keluarga (ayah, ibu, kakak, dan adik) tanpa terkecuali.',
+          'Aturan kebersihan & kerapian: melipat selimut dan merapikan tempat tidur setiap pagi, bekerja bakti menyapu halaman, serta mengembalikan mainan ke kotak setelah bermain.',
+          'Aturan sopan santun: berpamitan dan mencium tangan orang tua sebelum berangkat sekolah, serta berbicara lemah lembut kepada kakak dan adik.',
+          'Aturan belajar, tidur & makan: tidur tepat waktu agar tubuh segar dan tidak mengantuk di sekolah, mencuci tangan dan berdoa sebelum makan, serta duduk tenang (tidak makan sambil berlari-lari).',
+          'Akibat melanggar aturan keluarga: hidup menjadi tidak teratur dan mudah muncul perselisihan.',
         ],
         rulesAndFormulas: [
-          'Siapa yang wajib menaati aturan keluarga? SELURUH anggota keluarga (ayah, ibu, kakak, dan adik).',
+          'Kunci aturan rumah: patuh aturan -> rumah bersih, aman, tertib, rukun. Melanggar aturan -> kacau dan berselisih.',
         ],
         thinkingPattern:
-          'Cek apakah perilaku membuat rumah tertib & rukun (patuh aturan) atau berantakan & berbahaya (melanggar aturan, seperti makan sambil berlari).',
+          'Cocokkan cerita dengan jenis aturannya: merapikan kamar/halaman = kebersihan; pamit salam = sopan santun kepada orang tua; mencuci tangan/duduk tenang saat makan = aturan makan.',
       },
       {
         id: 'pkn-bab-2',
-        title: 'Bab 2 · Garuda Pancasila & Lima Simbol Sila',
+        title: 'Bab 2 · Lambang Negara Garuda Pancasila & Lima Simbol Sila',
         summary:
-          'Mengenal perancang lambang negara, makna helai bulu hari kemerdekaan, serta arti kelima simbol dalam perisai Garuda Pancasila.',
+          'Mengenal perancang Garuda Pancasila, arti semboyan Bhinneka Tunggal Ika, makna jumlah helai bulu kemerdekaan, dan arti lima simbol di dalam perisai.',
         keyConcepts: [
-          'Perancang lambang Garuda Pancasila (1950): Sultan Hamid II. Semboyan pada pita putih: Bhinneka Tunggal Ika (berbeda-beda tetapi tetap satu jua).',
-          'Perisai melambangkan perjuangan, pertahanan, dan perlindungan diri.',
-          'Jumlah bulu sayap kanan & kiri = 17 helai (tanggal 17); bulu ekor = 8 helai (bulan Agustus ke-8).',
-          'Sila 1 (Bintang) = Ketuhanan Yang Maha Esa; Sila 2 (Rantai Emas) = Kemanusiaan yang Adil dan Beradab; Sila 3 (Pohon Beringin) = Persatuan Indonesia; Sila 4 (Kepala Banteng) = Kerakyatan/Musyawarah; Sila 5 (Padi & Kapas) = Keadilan Sosial (pangan & sandang).',
+          'Perancang lambang negara Garuda Pancasila pada tahun 1950 adalah Sultan Hamid II dari Pontianak (disempurnakan bersama Presiden Ir. Soekarno).',
+          'Semboyan pada pita putih: "Bhinneka Tunggal Ika" (dari Kitab Sutasoma karya Mpu Tantular) artinya berbeda-beda tetapi tetap satu jua.',
+          'Perisai di dada Garuda melambangkan perjuangan, pertahanan, dan perlindungan diri bangsa Indonesia.',
+          'Jumlah bulu Garuda melambangkan Proklamasi 17 Agustus 1945: masing-masing sayap kanan & kiri = 17 helai (tanggal 17); bulu ekor = 8 helai (bulan ke-8 Agustus); pangkal ekor = 19 & leher = 45 (tahun 1945).',
         ],
         rulesAndFormulas: [
-          'Pasangan Pengamalan: Berdoa & hormati ibadah = Sila 1 · Menolong teman jatuh = Sila 2 · Piket kelas bersama = Sila 3 · Musyawarah pilih ketua kelas = Sila 4 · Menabung, hemat, & adil berbagi = Sila 5.',
+          '5 Simbol Sila: (1) Bintang Emas = Ketuhanan Yang Maha Esa · (2) Rantai Emas (persegi & lingkaran saling berkaitan) = Kemanusiaan yang Adil dan Beradab · (3) Pohon Beringin = Persatuan Indonesia · (4) Kepala Banteng (suka berkumpul) = Kerakyatan/Musyawarah · (5) Padi dan Kapas (pangan & sandang) = Keadilan Sosial.',
         ],
         thinkingPattern:
-          'Hafalkan jembatan simbol: 1 Bintang (Tuhan), 2 Rantai (Saling tolong), 3 Beringin (Berteduh/Bersatu), 4 Banteng (Suka berkumpul = Musyawarah), 5 Padi Kapas (Makan & Pakaian = Adil/Hemat).',
+          'Ingat urutan 17-8-1945 pada bulu Garuda (sayap 17, ekor 8, pangkal ekor 19, leher 45) dan pasangkan kelima gambar perisai sesuai urutannya!',
       },
       {
         id: 'pkn-bab-3',
-        title: 'Bab 3 · Tokoh Perumus Dasar Negara & Panitia Sembilan',
+        title: 'Bab 3 · Aku Berperilaku Pancasila di Sekolah dan Rumah',
         summary:
-          'Mengenal para pahlawan pendiri bangsa yang merumuskan dasar negara Pancasila pada sidang BPUPKI (29 Mei – 1 Juni 1945) dan Piagam Jakarta.',
+          'Mengamalkan nilai-nilai setiap sila Pancasila dari sila pertama hingga sila kelima dalam kehidupan sehari-hari anak kelas 2 SD.',
         keyConcepts: [
-          '3 tokoh pengusul rumusan dasar negara di sidang BPUPKI: Moh. Yamin, Soepomo, dan Ir. Soekarno.',
-          'Drs. Mohammad Hatta: Wakil Ketua Panitia Sembilan sekaligus Wakil Presiden RI pertama (khas berkacamata bulat & peci hitam).',
-          'Anggota Panitia Sembilan perumus Piagam Jakarta lainnya antara lain K.H. Wahid Hasyim, Abdul Kahar Muzakir, H. Agus Salim, Mr. A.A. Maramis, Mr. Achmad Soebardjo, dan Abikoesno Tjokrosoejoso.',
+          'Pengamalan Sila ke-1 (Bintang): berdoa sebelum belajar menurut agama masing-masing, serta menghormati dan tidak mengganggu teman berbeda agama yang sedang beribadah.',
+          'Pengamalan Sila ke-2 (Rantai Emas): menolong teman yang terjatuh dan mengantarkannya ke ruang UKS (saling membantu sesama manusia).',
+          'Pengamalan Sila ke-3 (Pohon Beringin): kerja sama dan piket membersihkan kelas secara bersama-sama tanpa membeda-bedakan.',
+          'Pengamalan Sila ke-4 (Kepala Banteng): bermusyawarah dengan tertib untuk memilih ketua kelas dan menyusun jadwal piket harian.',
+          'Pengamalan Sila ke-5 (Padi dan Kapas): hidup hemat dan rajin menabung (bila boros tidak memiliki tabungan masa depan), serta bersikap adil saat berbagi makanan kepada adik dan kakak.',
         ],
         rulesAndFormulas: [
-          'Tanggal lahir istilah Pancasila dalam pidato Ir. Soekarno = 1 Juni 1945 pada sidang BPUPKI.',
+          'Pasangan cepat pengamalan: Doa/ibadah = Sila 1 · Tolong teman jatuh = Sila 2 · Bersatu piket kelas = Sila 3 · Musyawarah = Sila 4 · Hemat/menabung/adil = Sila 5.',
         ],
         thinkingPattern:
-          'Jangan tertukar antara perancang lambang Garuda (Sultan Hamid II, tahun 1950) dengan 3 tokoh pengusul dasar negara di BPUPKI (Moh. Yamin, Soepomo, Ir. Soekarno, tahun 1945).',
+          'Cari kata kunci sikap: agama/doa -> Sila 1; menolong teman -> Sila 2; persatuan/piket bersama -> Sila 3; musyawarah/rapat -> Sila 4; menabung/adil berbagi -> Sila 5.',
+      },
+      {
+        id: 'pkn-bab-4',
+        title: 'Bab 4 · Pengayaan: Tokoh Perumus Dasar Negara & Panitia Sembilan',
+        summary:
+          'Mengenal para tokoh pendiri bangsa dalam sidang BPUPKI (29 Mei–1 Juni 1945) dan anggota Panitia Sembilan perumus Piagam Jakarta.',
+        keyConcepts: [
+          'Tiga tokoh pendiri bangsa yang mengusulkan rumusan dasar negara dalam sidang BPUPKI (29 Mei – 1 Juni 1945): Moh. Yamin, Soepomo, dan Ir. Soekarno.',
+          'Drs. Mohammad Hatta adalah Wakil Ketua Panitia Sembilan sekaligus Wakil Presiden RI pertama (khas berkacamata bulat dan peci hitam).',
+          'Anggota Panitia Sembilan perumus Piagam Jakarta (22 Juni 1945): Ir. Soekarno (Ketua), Drs. Moh. Hatta (Wakil Ketua), Mr. A.A. Maramis, Abikoesno Tjokrosoejoso, Abdul Kahar Muzakir, H. Agus Salim, Mr. Achmad Soebardjo, K.H. Wahid Hasyim, dan Mr. Moh. Yamin.',
+        ],
+        rulesAndFormulas: [
+          'Bedakan tahun & tugasnya: Perumus dasar negara di BPUPKI (1945) = Moh. Yamin, Soepomo, Ir. Soekarno. Perancang lambang Garuda Pancasila (1950) = Sultan Hamid II.',
+        ],
+        thinkingPattern:
+          'Ingat 3 pengusul BPUPKI secara urut: Moh. Yamin (29 Mei), Soepomo (31 Mei), Ir. Soekarno (1 Juni). Untuk Wakil Ketua Panitia Sembilan, ingat Drs. Mohammad Hatta.',
       },
     ],
     sources: [
@@ -575,7 +711,7 @@ export const MATERI_INTI_LIST: StudyGuide[] = [
         url: 'https://id.wikipedia.org/wiki/Pancasila',
       },
       {
-        title: 'Sejarah Sidang BPUPKI & Perumusan Dasar Negara',
+        title: 'Sejarah Sidang BPUPKI & Panitia Sembilan',
         publisher: 'Wikipedia Bahasa Indonesia',
         url: 'https://id.wikipedia.org/wiki/BPUPKI',
       },
@@ -584,66 +720,86 @@ export const MATERI_INTI_LIST: StudyGuide[] = [
   {
     subjectId: 'seni-rupa',
     overview:
-      'Mengenal jenis garis & bidang organis-geometris, pencampuran warna primer-sekunder, karya 2D/3D & fungsi terapan, apresiasi & teknik ATM, serta teknik dussel, kolase, cubit, dan pilin.',
+      'Buku Panduan Guru Seni Rupa Kelas 2 SD Kurikulum Merdeka (Kemendikbudristek): Unit 1 Garis & Bidang di Sekitar Kita, Unit 2 Eksplorasi Warna Primer & Sekunder, Unit 3 Karya 2D/3D, Apresiasi & Alat-Bahan, serta Unit 4 Teknik Dussel, Kolase, Cubit, dan Pilin.',
     chapters: [
       {
         id: 'sr-bab-1',
-        title: 'Bab 1 · Garis, Bidang & Pencampuran Warna',
+        title: 'Unit 1 · Eksplorasi Garis dan Bidang',
         summary:
-          'Membedakan arah garis, menemukan garis dalam huruf alfabet, membedakan bidang geometris dan organis, serta mencampur warna primer menjadi warna sekunder.',
+          'Mengenal arah garis (vertikal, horizontal, diagonal, zig-zag, lengkung), fungsi garis tepi (kontur), serta membedakan bidang organis dan bidang geometris.',
         keyConcepts: [
-          'Garis vertikal = tegak lurus (|) seperti batang pohon; Horizontal = mendatar (—) seperti tepi meja; Diagonal = miring (/).',
-          'Huruf garis zig-zag tajam: N dan Z. Huruf garis lengkung seperti bulan sabit: C dan D.',
-          'Garis paling luar pembatas bentuk benda disebut kontur (outline).',
-          'Bidang organis (bentuk alam bebas): awan, daun pohon, genangan air. Bidang geometris (beraturan): segitiga (atap/pohon cemara), persegi panjang, lingkaran.',
+          'Arah garis: Vertikal = tegak lurus berdiri (|) seperti batang pohon kelapa; Horizontal = mendatar ke samping (—) seperti tepi meja; Diagonal = miring ke samping (/).',
+          'Motif garis pada huruf alfabet: huruf zig-zag patah tajam = N dan Z; huruf bergaris lengkung = C dan D (mudah dikembangkan menjadi gambar bulan sabit).',
+          'Kontur (outline): garis paling luar yang membatasi bentuk suatu objek gambar sehingga wujud benda terlihat jelas.',
+          'Bidang organis (alami, tidak beraturan): bentuk awan, daun pohon, dan genangan air.',
+          'Bidang geometris (beraturan): segitiga (mudah dikembangkan menjadi pohon cemara atau atap), persegi panjang, dan lingkaran.',
         ],
         rulesAndFormulas: [
-          '3 Warna Primer (Pokok): MERAH, KUNING, BIRU. (Putih & Hitam adalah warna NETRAL!).',
-          'Pencampuran Warna Sekunder: Biru + Kuning = HIJAU · Merah + Kuning = ORANYE (Jingga) · Merah + Biru = UNGU.',
+          'Vertikal = tegak (|) · Horizontal = datar (—) · Diagonal = miring (/) · Kontur = garis tepi luar.',
         ],
         thinkingPattern:
-          'Hafalkan segitiga warna: Merah-Kuning-Biru itu Primer. Jika dicampur dua-dua: MK = Oranye, BK = Hijau, MB = Ungu. Putih & hitam bukan primer.',
+          'Cocokkan benda alam bebas (awan, daun) dengan "organis", dan bentuk terukur beraturan (segitiga, persegi) dengan "geometris".',
       },
       {
         id: 'sr-bab-2',
-        title: 'Bab 2 · Karya 2D & 3D, Fungsi Terapan, Imajinasi & Apresiasi',
+        title: 'Unit 2 · Teori Warna (Primer, Sekunder, dan Netral)',
         summary:
-          'Memahami dimensi karya seni, fungsi seni rupa terapan vs murni, cara menggali ide dengan teknik ATM, serta sikap santun saat mengapresiasi karya teman.',
+          'Memahami pembagian warna pokok (primer), hasil pencampuran dua warna primer menjadi warna sekunder, serta kedudukan warna netral hitam dan putih.',
         keyConcepts: [
-          'Karya 2 Dimensi (gambar/poster): datar, punya panjang & lebar, hanya dilihat dari arah depan.',
-          'Seni Rupa Terapan: memiliki keindahan sekaligus fungsi pakai sehari-hari (piring keramik, tas anyaman, kursi ukir).',
-          'Apresiasi seni rupa: mengamati, menikmati, menghargai, dan memberi komentar sopan serta memuji kelebihan karya teman.',
-          'Teknik ATM untuk menggali ide: Amati, Tiru, lalu Modifikasi menjadi karya baru. Imajinasi tiap anak berbeda karena pengalaman dan daya khayal berbeda.',
+          'Warna Primer (warna pokok yang tidak dihasilkan dari campuran warna lain): Merah, Kuning, dan Biru.',
+          'Warna Sekunder (hasil campuran dua warna primer sama banyak):',
+          '  1. Biru + Kuning = Hijau',
+          '  2. Merah + Kuning = Oranye (Jingga)',
+          '  3. Merah + Biru = Ungu',
+          'Putih dan hitam BUKAN warna primer, melainkan termasuk warna netral (akromatik).',
         ],
         rulesAndFormulas: [
-          'Alat berkarya (tidak habis dipakai): pensil grafit (mudah dihapus), penghapus, kuas, gunting, penggaris.',
-          'Pewarna kering (tanpa air): pensil warna, krayon, pastel minyak. Pewarna basah: cat air, cat poster, tinta bak.',
+          'Rumus campuran warna: B + K = Hijau · M + K = Oranye · M + B = Ungu.',
         ],
         thinkingPattern:
-          'Bedakan "Alat" (tidak habis seperti gunting/kuas) dan "Bahan" (habis dipakai seperti kertas/cat). Karya 2D hanya dilihat dari depan.',
+          'Ingat 3 warna primer "Me-Ku-Bi" (Merah, Kuning, Biru). Putih dan hitam selalu diingat sebagai warna netral!',
       },
       {
         id: 'sr-bab-3',
-        title: 'Bab 3 · Bahan Lunak & Teknik Berkarya (Dussel, Kolase, Cubit, Pilin)',
+        title: 'Unit 3 · Karya 2D & 3D, Apresiasi, Ide ATM, Alat & Pewarna',
         summary:
-          'Mengenal bahan lunak alami dan buatan serta teknik menggambar dan membentuk karya dua dimensi maupun tiga dimensi.',
+          'Membedakan karya dua dimensi dan seni rupa terapan, menggali ide dengan teknik ATM, memberi apresiasi santun, serta mengenal alat berkarya dan jenis pewarna.',
         keyConcepts: [
-          'Playdough buatan sendiri memakai minyak goreng agar lentur dan menolak air (tidak lengket). Bahan lunak alami dari alam: tanah liat.',
-          'Teknik Dussel (gosok): menggosokkan arsiran pensil/krayon dengan jari, kapas, atau penghapus untuk efek gelap terang & tekstur halus (sama prinsipnya dengan menggambar pada kaca berdebu).',
-          'Teknik Kolase: menempelkan berbagai bahan berbeda jenis (biji-bijian, daun kering, kapas, kain perca) pada pola gambar.',
-          'Teknik Pijat / Cubit (pinching): menekan & menjepit tanah liat memakai ibu jari dan jari telunjuk.',
-          'Teknik Pilin (coiling): memelintir tanah liat memanjang menyerupai tali untuk menambah tinggi atau hiasan wadah.',
+          'Karya 2 dimensi (lukisan, poster, gambar kupu-kupu di kertas): berbentuk datar, hanya memiliki panjang dan lebar, dan hanya dapat dilihat dari arah depan.',
+          'Seni Rupa Terapan: karya seni yang indah sekaligus memiliki fungsi pakai sehari-hari (piring keramik, tas anyaman, kursi ukir).',
+          'Tujuan utama berkarya seni rupa: sarana mengekspresikan diri, perasaan, pikiran, dan imajinasi. Tiap orang berimajinasi berbeda saat melihat awan karena pengalaman dan daya khayalnya berbeda.',
+          'Apresiasi seni rupa: kegiatan mengamati, menikmati, menghargai, dan menilai karya seni dengan memberi komentar yang sopan dan memuji kelebihan karya teman.',
+          'Teknik ATM (Amati, Tiru, Modifikasi): cara mudah menggali ide baru dari karya yang sudah ada.',
         ],
         rulesAndFormulas: [
-          'Kolase = bahan BERBEDA jenis ditempel. Mozaik = kepingan bahan SEJENIS.',
+          'Alat berkarya (tidak habis dipakai): pensil grafit (mudah dihapus), penghapus, kuas, gunting, penggaris. Bahan (habis dipakai): kertas, lem, cat, tanah liat.',
+          'Pewarna Kering (padat tanpa air): pensil warna, krayon, pastel minyak. Pewarna Basah: cat air, cat poster, tinta bak, cat akrilik.',
         ],
         thinkingPattern:
-          'Cocokkan kata kerjanya: menggosok untuk gelap-terang = dussel; menempel aneka bahan = kolase; menjepit dengan ibu jari-telunjuk = cubit/pinching; memelintir seperti tali = pilin/coiling.',
+          'Bedakan Alat (tahan lama seperti gunting & pensil) vs Bahan (habis dipakai). Untuk teknik ATM: Amati -> Tiru -> Modifikasi menjadi karya baru!',
+      },
+      {
+        id: 'sr-bab-4',
+        title: 'Unit 4 · Bahan Lunak & Teknik Berkarya (Dussel, Kolase, Cubit, Pilin)',
+        summary:
+          'Mengenal bahan lunak alami dan buatan (playdough), teknik menggosok/menghapus arsiran, kolase campuran bahan, serta teknik membentuk karya 3D dari tanah liat.',
+        keyConcepts: [
+          'Adonan playdough buatan sendiri memakai tepung terigu, garam, air, pewarna makanan, dan minyak goreng (berfungsi membuat adonan lentur dan menolak air agar tidak mudah lengket).',
+          'Bahan lunak alami yang berasal langsung dari alam: tanah liat.',
+          'Teknik Dussel (gosok): menggosokkan goresan pensil atau krayon memakai jari, kapas, tisu, atau gulungan kertas untuk menghasilkan efek gelap-terang atau bayangan yang halus.',
+          'Menggambar dengan ujung penghapus di atas arsiran pensil bekerja dengan cara menghapus sebagian lapisan arsir agar muncul area terang—sama seperti menggambar memakai jari di atas kaca jendela yang berdebu.',
+          'Teknik Kolase: menempelkan berbagai bahan berbeda jenis (biji-bijian, daun kering, kapas, kain perca) pada satu pola gambar. (Mozaik memakai kepingan bahan yang sejenis).',
+        ],
+        rulesAndFormulas: [
+          'Teknik membentuk tanah liat/plastisin 3D: (1) Teknik Pijat / Cubit (pinching) = menekan & menjepit memakai ibu jari dan jari telunjuk; (2) Teknik Pilin (coiling) = memelintir tanah liat memanjang menyerupai tali untuk menambah tinggi wadah.',
+        ],
+        thinkingPattern:
+          'Cocokkan kata kerja tekniknya: gosok bayangan halus = dussel; hapus sebagian lapisan = penghapus/kaca berdebu; tempel aneka bahan berbeda = kolase; jepit ibu jari-telunjuk = cubit (pinching); pelintir seperti tali = pilin (coiling).',
       },
     ],
     sources: [
       {
-        title: 'Buku Panduan Seni Rupa Kelas 2 SD Kurikulum Merdeka',
+        title: 'Buku Panduan Guru Seni Rupa Kelas 2 SD Kurikulum Merdeka',
         publisher: 'Kemendikdasmen RI (SIBI)',
         url: 'https://buku.kemendikdasmen.go.id/',
       },
