@@ -131,13 +131,15 @@ import path from "path";
 var PERMANENT_APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzIV4lJi6OodT5ZOEVpc0bUr0Bh0Nsw2cAasjNevqOJmPJdc_yD4uypU50zlUwH-dYpWw/exec";
 var PERMANENT_SPREADSHEET_ID = "1_bzdAZWkCIYzxh-3Hmp2n4RTBdjBLunUxz4C67d5C5U";
 var PERMANENT_SPREADSHEET_URL = "https://docs.google.com/spreadsheets/d/1_bzdAZWkCIYzxh-3Hmp2n4RTBdjBLunUxz4C67d5C5U/edit";
+var DEFAULT_DRIVE_FOLDER_URL = "https://drive.google.com/drive/my-drive";
 var DEFAULT_STORE = {
   results: [],
   drafts: {},
   config: {
     spreadsheetId: PERMANENT_SPREADSHEET_ID,
     spreadsheetUrl: PERMANENT_SPREADSHEET_URL,
-    appsScriptUrlOverride: PERMANENT_APPS_SCRIPT_URL
+    appsScriptUrlOverride: PERMANENT_APPS_SCRIPT_URL,
+    rootFolderUrl: DEFAULT_DRIVE_FOLDER_URL
   }
 };
 var PRIMARY_DIR = path.resolve(process.cwd(), "data");
@@ -156,7 +158,8 @@ function safeParseStore(raw) {
         ...cfg,
         spreadsheetId: cfg.spreadsheetId || PERMANENT_SPREADSHEET_ID,
         spreadsheetUrl: cfg.spreadsheetUrl || PERMANENT_SPREADSHEET_URL,
-        appsScriptUrlOverride: cfg.appsScriptUrlOverride || PERMANENT_APPS_SCRIPT_URL
+        appsScriptUrlOverride: cfg.appsScriptUrlOverride || PERMANENT_APPS_SCRIPT_URL,
+        rootFolderUrl: cfg.rootFolderUrl || DEFAULT_DRIVE_FOLDER_URL
       }
     };
   } catch {
@@ -166,7 +169,8 @@ function safeParseStore(raw) {
       config: {
         spreadsheetId: PERMANENT_SPREADSHEET_ID,
         spreadsheetUrl: PERMANENT_SPREADSHEET_URL,
-        appsScriptUrlOverride: PERMANENT_APPS_SCRIPT_URL
+        appsScriptUrlOverride: PERMANENT_APPS_SCRIPT_URL,
+        rootFolderUrl: DEFAULT_DRIVE_FOLDER_URL
       }
     };
   }
@@ -223,7 +227,8 @@ function readStore() {
     config: {
       spreadsheetId: PERMANENT_SPREADSHEET_ID,
       spreadsheetUrl: PERMANENT_SPREADSHEET_URL,
-      appsScriptUrlOverride: PERMANENT_APPS_SCRIPT_URL
+      appsScriptUrlOverride: PERMANENT_APPS_SCRIPT_URL,
+      rootFolderUrl: DEFAULT_DRIVE_FOLDER_URL
     }
   };
 }
@@ -266,6 +271,10 @@ function getEffectiveSpreadsheetId() {
 function getEffectiveSpreadsheetUrl() {
   const store = readStore();
   return (store.config.spreadsheetUrl || "").trim() || PERMANENT_DEFAULT_SPREADSHEET_URL;
+}
+function getEffectiveDriveFolderUrl() {
+  const store = readStore();
+  return (store.config.rootFolderUrl || "").trim() || DEFAULT_DRIVE_FOLDER_URL;
 }
 function validateAppsScriptUrl(rawUrl) {
   const trimmed = rawUrl.trim();
@@ -391,6 +400,13 @@ async function sendResultToAppsScript(result) {
       if (!res.ok || json.ok === false) {
         return { ok: false, error: json.error || `HTTP ${res.status}` };
       }
+      if (json.rootFolderUrl && typeof json.rootFolderUrl === "string") {
+        const store = readStore();
+        if (store.config.rootFolderUrl !== json.rootFolderUrl) {
+          store.config.rootFolderUrl = json.rootFolderUrl;
+          writeStore(store);
+        }
+      }
       return { ok: true };
     } catch {
       return res.ok ? { ok: true } : { ok: false, error: `HTTP ${res.status}` };
@@ -401,26 +417,27 @@ async function sendResultToAppsScript(result) {
   }
 }
 var GOOGLE_APPS_SCRIPT_TEMPLATE = `/**
- * Google Apps Script Web App \u2014 MauPintar SAS Kelas 2 (24 Jam Auto-Sync)
- * Fitur: LockService anti-duplikat per ID Sesi + Format 15 Kolom Otomatis
+ * Google Apps Script Web App \u2014 MauPintar SAS Kelas 2 (Drive Folders & Sheets Auto-Sync 24 Jam)
  *
- * PANDUAN AKTIVASI 24 JAM TANPA GURU HARUS LOGIN:
- * 1. Buat Spreadsheet Google baru (atau buka yang sudah ada).
- * 2. Klik menu 'Ekstensi' (Extensions) > 'Apps Script'.
- * 3. Hapus seluruh kode bawaan, lalu tempel (Paste) seluruh kode ini.
- * 4. Klik ikon 'Simpan' (ikon disket).
- * 5. Klik tombol biru 'Terapkan' (Deploy) di pojok kanan atas > 'Deployment baru' (New deployment).
- * 6. Klik ikon gerigi di sebelah 'Pilih jenis' > pilih 'Aplikasi Web' (Web app).
- * 7. Konfigurasi penting:
- *    - Deskripsi: MauPintar 24 Jam
- *    - Jalankan sebagai (Execute as): Saya (Me - email akun Google guru)
- *    - Siapa yang memiliki akses (Who has access): Siapa saja (Anyone)  <-- WAJIB PILIH 'SIAPA SAJA'
- * 8. Klik 'Terapkan' (Deploy) lalu berikan izin akses Google (Akses Lanjutan > Buka projek).
- * 9. Salin 'URL Aplikasi Web' (yang berakhiran /exec).
- * 10. Tempel URL tersebut ke kolom APPS_SCRIPT_URL di Panel Guru MauPintar lalu klik 'Simpan URL' & 'Uji Koneksi'.
- * SELESAI! Nilai siswa akan masuk otomatis ke spreadsheet 24 jam nonstop tanpa guru harus membuka web ataupun login.
+ * FITUR OTOMATIS:
+ * 1. Membuat Folder Utama di Google Drive Guru: "MauPintar - SAS Kelas 2"
+ * 2. Membuat Subfolder Otomatis per Mata Pelajaran (8 Mapel: Agama Islam, Pancasila, B. Indonesia, Matematika, PJOK, Seni Rupa, B. Inggris, B. Jawa)
+ * 3. Di dalam setiap folder mapel:
+ *    a. Spreadsheet Rekap Nilai ("Rekap Nilai - [Nama Mapel]") dengan 15 kolom, otomatis diurutkan sesuai ABJAD NAMA SISWA (A-Z)
+ *    b. Lembar Catatan Hasil Ujian & Pengawas Kejujuran Lengkap per Siswa (".txt")
+ * 4. Di folder utama:
+ *    - Master Spreadsheet "00_Master_Rekap_Semua_Mapel"
+ * 5. Bekerja 24 jam nonstop tanpa guru harus membuka web ataupun login!
+ *
+ * PANDUAN MEMPERBARUI KODE APPS SCRIPT:
+ * 1. Buka Google Apps Script Anda (script.google.com).
+ * 2. Ganti seluruh isi kode dengan kode ini, lalu klik Simpan (ikon disket).
+ * 3. Klik tombol biru 'Terapkan' (Deploy) di pojok kanan atas > 'Kelola deployment' (Manage deployments).
+ * 4. Klik ikon pensil (Edit) > pada dropdown Versi pilih 'Versi baru' (New version).
+ * 5. Klik 'Terapkan' (Deploy). Selesai! URL script tetap sama dan langsung otomatis membuat folder di Drive Anda.
  */
-const SHEET_NAME = 'Rekap Nilai';
+
+const ROOT_FOLDER_NAME = 'MauPintar - SAS Kelas 2';
 const HEADERS = [
   'Waktu Kirim',
   'Nama Siswa',
@@ -439,36 +456,146 @@ const HEADERS = [
   'ID Sesi'
 ];
 
-function getOrInitSheet_() {
-  const ss = SpreadsheetApp.getActiveSpreadsheet();
-  let sheet = ss.getSheetByName(SHEET_NAME);
+function getOrCreateRootFolder_() {
+  const folders = DriveApp.getFoldersByName(ROOT_FOLDER_NAME);
+  if (folders.hasNext()) {
+    return folders.next();
+  }
+  return DriveApp.createFolder(ROOT_FOLDER_NAME);
+}
+
+function getOrCreateMapelFolder_(rootFolder, subjectName) {
+  const safeName = (subjectName || 'Umum').trim();
+  const folders = rootFolder.getFoldersByName(safeName);
+  if (folders.hasNext()) {
+    return folders.next();
+  }
+  return rootFolder.createFolder(safeName);
+}
+
+function getOrCreateMapelSheet_(mapelFolder, subjectName) {
+  const safeName = (subjectName || 'Umum').trim();
+  const title = 'Rekap Nilai - ' + safeName;
+  const files = mapelFolder.getFilesByName(title);
+  let ss;
+  if (files.hasNext()) {
+    ss = SpreadsheetApp.open(files.next());
+  } else {
+    ss = SpreadsheetApp.create(title);
+    const driveFile = DriveApp.getFileById(ss.getId());
+    driveFile.moveTo(mapelFolder);
+  }
+  let sheet = ss.getSheetByName('Rekap Nilai');
   if (!sheet) {
-    sheet = ss.getSheets()[0] || ss.insertSheet(SHEET_NAME);
-    sheet.setName(SHEET_NAME);
+    sheet = ss.getSheets()[0] || ss.insertSheet('Rekap Nilai');
+    sheet.setName('Rekap Nilai');
   }
   if (sheet.getLastRow() === 0) {
     sheet.appendRow(HEADERS);
     sheet.getRange(1, 1, 1, HEADERS.length).setFontWeight('bold');
+    sheet.getRange(1, 1, 1, HEADERS.length).setBackground('#D4EDDA');
   }
-  return sheet;
+  return { ss: ss, sheet: sheet };
+}
+
+function getOrCreateMasterSheet_(rootFolder) {
+  const title = '00_Master_Rekap_Semua_Mapel';
+  const files = rootFolder.getFilesByName(title);
+  let ss;
+  if (files.hasNext()) {
+    ss = SpreadsheetApp.open(files.next());
+  } else {
+    ss = SpreadsheetApp.create(title);
+    const driveFile = DriveApp.getFileById(ss.getId());
+    driveFile.moveTo(rootFolder);
+  }
+  let sheet = ss.getSheetByName('Semua Mapel');
+  if (!sheet) {
+    sheet = ss.getSheets()[0] || ss.insertSheet('Semua Mapel');
+    sheet.setName('Semua Mapel');
+  }
+  if (sheet.getLastRow() === 0) {
+    sheet.appendRow(HEADERS);
+    sheet.getRange(1, 1, 1, HEADERS.length).setFontWeight('bold');
+    sheet.getRange(1, 1, 1, HEADERS.length).setBackground('#CCE5FF');
+  }
+  return { ss: ss, sheet: sheet };
+}
+
+function saveStudentDetailReport_(mapelFolder, record, row) {
+  const studentName = String(record.studentName || row[1] || 'Siswa').trim();
+  const className = String(record.className || row[2] || '').trim();
+  const score = String(record.score !== undefined ? record.score : row[5]);
+  const cheatStatus = String(record.cheatStatus || row[13] || 'Jujur Penuh');
+  const fileName = '[' + (className || 'Kelas 2') + '] ' + studentName + ' - Nilai ' + score + ' (' + cheatStatus + ').txt';
+
+  const reportText = [
+    '================================================================================',
+    'LEMBAR CATATAN HASIL UJIAN SISWA \u2014 BIMBINGAN BELAJAR MAUPINTAR KELAS 2',
+    '================================================================================',
+    'Nama Lengkap Siswa : ' + studentName,
+    'Kelas              : ' + (className || '-'),
+    'Mata Pelajaran     : ' + (record.subjectName || row[3]),
+    'Mode Ujian         : ' + (row[4] === 'latihan' ? 'Latihan Cepat (10 Soal)' : 'Simulasi Penuh (30 Soal)'),
+    'Waktu Selesai      : ' + (record.submittedAt || row[0]),
+    'Nilai Akhir        : ' + score + ' / 100',
+    'Status KKM 75      : ' + (row[6] || (Number(score) >= 75 ? 'Tuntas KKM 75' : 'Belum Tuntas (<75)')),
+    'ID Sesi Ujian      : ' + (record.sessionId || row[14]),
+    '',
+    '--------------------------------------------------------------------------------',
+    '1. RINGKASAN JAWABAN SISWA',
+    '--------------------------------------------------------------------------------',
+    'Total Soal         : ' + (record.totalQuestions || 30) + ' butir',
+    'Jawaban Benar      : ' + (record.correctCount || 0) + ' butir',
+    'Daftar Nomor Benar : ' + (Array.isArray(record.correctQuestionNumbers) ? record.correctQuestionNumbers.join(', ') : (row[7] || '-')),
+    'Daftar Nomor Salah : ' + (Array.isArray(record.wrongQuestionNumbers) ? record.wrongQuestionNumbers.join(', ') : (row[8] || '-')),
+    '',
+    '--------------------------------------------------------------------------------',
+    '2. CATATAN PENGAWAS KEJURUAN / AI DETECTOR LAYAR',
+    '--------------------------------------------------------------------------------',
+    'Status Kejujuran   : ' + cheatStatus,
+    'Total Pelanggaran  : ' + (record.totalCheats || row[9] || 0) + ' kali',
+    '- Keluar Tab / App : ' + (record.cheats?.tabBlur || row[10] || 0) + ' kali',
+    '- Split-Screen/Full: ' + (record.cheats?.screenResize || row[11] || 0) + ' kali',
+    '- Salin/Tempel/Key : ' + (record.cheats?.shortcutCopy || row[12] || 0) + ' kali',
+    '',
+    'Catatan Pengawas:',
+    'Data terekam otomatis oleh sistem anti-kecurangan MauPintar selama ujian berlangsung.',
+    '================================================================================'
+  ].join('\\n');
+
+  const existingFiles = mapelFolder.getFilesByName(fileName);
+  if (existingFiles.hasNext()) {
+    const existingFile = existingFiles.next();
+    existingFile.setContent(reportText);
+    return existingFile;
+  }
+  return mapelFolder.createFile(fileName, reportText, MimeType.PLAIN_TEXT);
 }
 
 function doGet() {
-  const sheet = getOrInitSheet_();
-  return ContentService.createTextOutput(
-    JSON.stringify({
-      ok: true,
-      service: 'MauPintar SAS Kelas 2 Apps Script',
-      totalRows: Math.max(0, sheet.getLastRow() - 1),
-      timestamp: new Date().toISOString()
-    })
-  ).setMimeType(ContentService.MimeType.JSON);
+  try {
+    const rootFolder = getOrCreateRootFolder_();
+    return ContentService.createTextOutput(
+      JSON.stringify({
+        ok: true,
+        service: 'MauPintar SAS Kelas 2 Drive & Sheets Sync',
+        rootFolderName: rootFolder.getName(),
+        rootFolderUrl: rootFolder.getUrl(),
+        timestamp: new Date().toISOString()
+      })
+    ).setMimeType(ContentService.MimeType.JSON);
+  } catch (err) {
+    return ContentService.createTextOutput(
+      JSON.stringify({ ok: false, error: String(err) })
+    ).setMimeType(ContentService.MimeType.JSON);
+  }
 }
 
 function doPost(e) {
   const lock = LockService.getScriptLock();
   try {
-    lock.waitLock(10000);
+    lock.waitLock(12000);
   } catch (lockErr) {
     return ContentService.createTextOutput(
       JSON.stringify({ ok: false, error: 'Server sibuk (lock timeout), silakan coba lagi.' })
@@ -493,6 +620,7 @@ function doPost(e) {
     }
 
     const row = payload.row;
+    const record = payload.record || {};
     const sessionId = String(payload.sessionId || (Array.isArray(row) ? row[14] : '') || '').trim();
     if (!Array.isArray(row) || row.length < 15 || !sessionId) {
       return ContentService.createTextOutput(
@@ -500,20 +628,65 @@ function doPost(e) {
       ).setMimeType(ContentService.MimeType.JSON);
     }
 
-    const sheet = getOrInitSheet_();
-    const lastRow = sheet.getLastRow();
+    const subjectName = String(record.subjectName || row[3] || 'Umum').trim();
+
+    // 1. Folder Utama & Subfolder Mapel
+    const rootFolder = getOrCreateRootFolder_();
+    const mapelFolder = getOrCreateMapelFolder_(rootFolder, subjectName);
+
+    // 2. Spreadsheet Mapel
+    const mapelObj = getOrCreateMapelSheet_(mapelFolder, subjectName);
+    const mapelSheet = mapelObj.sheet;
+    const lastRow = mapelSheet.getLastRow();
+
+    let duplicate = false;
     if (lastRow > 1) {
-      const existingIds = sheet.getRange(2, 15, lastRow - 1, 1).getValues().flat().map(String);
+      const existingIds = mapelSheet.getRange(2, 15, lastRow - 1, 1).getValues().flat().map(String);
       if (existingIds.indexOf(sessionId) !== -1) {
-        return ContentService.createTextOutput(
-          JSON.stringify({ ok: true, duplicate: true, sessionId: sessionId })
-        ).setMimeType(ContentService.MimeType.JSON);
+        duplicate = true;
       }
     }
 
-    sheet.appendRow(row);
+    if (!duplicate) {
+      mapelSheet.appendRow(row);
+      // Urutkan siswa berdasarkan Nama Siswa (Kolom 2 / B, A-Z)
+      const newLastRow = mapelSheet.getLastRow();
+      if (newLastRow > 2) {
+        mapelSheet.getRange(2, 1, newLastRow - 1, HEADERS.length).sort({ column: 2, ascending: true });
+      }
+    }
+
+    // 3. Simpan Catatan Hasil Ujian Siswa (.txt) di dalam folder mapel
+    const studentFile = saveStudentDetailReport_(mapelFolder, record, row);
+
+    // 4. Update juga Master Spreadsheet di Folder Utama
+    try {
+      const masterObj = getOrCreateMasterSheet_(rootFolder);
+      const masterSheet = masterObj.sheet;
+      const masterLastRow = masterSheet.getLastRow();
+      let masterDup = false;
+      if (masterLastRow > 1) {
+        const masterIds = masterSheet.getRange(2, 15, masterLastRow - 1, 1).getValues().flat().map(String);
+        if (masterIds.indexOf(sessionId) !== -1) masterDup = true;
+      }
+      if (!masterDup) {
+        masterSheet.appendRow(row);
+      }
+    } catch (ignoreMaster) {}
+
     return ContentService.createTextOutput(
-      JSON.stringify({ ok: true, appended: true, sessionId: sessionId })
+      JSON.stringify({
+        ok: true,
+        appended: !duplicate,
+        duplicate: duplicate,
+        sessionId: sessionId,
+        rootFolderName: rootFolder.getName(),
+        rootFolderUrl: rootFolder.getUrl(),
+        mapelFolderName: mapelFolder.getName(),
+        mapelFolderUrl: mapelFolder.getUrl(),
+        studentFileName: studentFile.getName(),
+        studentFileUrl: studentFile.getUrl()
+      })
     ).setMimeType(ContentService.MimeType.JSON);
   } catch (err) {
     return ContentService.createTextOutput(
@@ -746,6 +919,7 @@ function createApp() {
     const effectiveUrl = getEffectiveAppsScriptUrl();
     const spreadsheetId = getEffectiveSpreadsheetId();
     const spreadsheetUrl = getEffectiveSpreadsheetUrl();
+    const driveFolderUrl = getEffectiveDriveFolderUrl();
     res.json({
       ok: true,
       results: store.results,
@@ -754,6 +928,7 @@ function createApp() {
         hasEnvAppsScriptUrl: envUrl.length > 0,
         spreadsheetId,
         spreadsheetUrl,
+        driveFolderUrl,
         appsScriptTemplate: GOOGLE_APPS_SCRIPT_TEMPLATE
       }
     });

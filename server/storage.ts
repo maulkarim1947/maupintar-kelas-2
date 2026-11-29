@@ -7,6 +7,7 @@ export interface StoreConfig {
   teacherPasscodeHash?: string;
   spreadsheetId?: string;
   spreadsheetUrl?: string;
+  rootFolderUrl?: string;
 }
 
 export interface StoreData {
@@ -21,6 +22,8 @@ export const PERMANENT_SPREADSHEET_ID =
   '1_bzdAZWkCIYzxh-3Hmp2n4RTBdjBLunUxz4C67d5C5U';
 export const PERMANENT_SPREADSHEET_URL =
   'https://docs.google.com/spreadsheets/d/1_bzdAZWkCIYzxh-3Hmp2n4RTBdjBLunUxz4C67d5C5U/edit';
+export const DEFAULT_DRIVE_FOLDER_URL =
+  'https://drive.google.com/drive/my-drive';
 
 const DEFAULT_STORE: StoreData = {
   results: [],
@@ -29,6 +32,7 @@ const DEFAULT_STORE: StoreData = {
     spreadsheetId: PERMANENT_SPREADSHEET_ID,
     spreadsheetUrl: PERMANENT_SPREADSHEET_URL,
     appsScriptUrlOverride: PERMANENT_APPS_SCRIPT_URL,
+    rootFolderUrl: DEFAULT_DRIVE_FOLDER_URL,
   },
 };
 
@@ -51,6 +55,7 @@ function safeParseStore(raw: string): StoreData {
         spreadsheetId: cfg.spreadsheetId || PERMANENT_SPREADSHEET_ID,
         spreadsheetUrl: cfg.spreadsheetUrl || PERMANENT_SPREADSHEET_URL,
         appsScriptUrlOverride: cfg.appsScriptUrlOverride || PERMANENT_APPS_SCRIPT_URL,
+        rootFolderUrl: cfg.rootFolderUrl || DEFAULT_DRIVE_FOLDER_URL,
       },
     };
   } catch {
@@ -61,6 +66,7 @@ function safeParseStore(raw: string): StoreData {
         spreadsheetId: PERMANENT_SPREADSHEET_ID,
         spreadsheetUrl: PERMANENT_SPREADSHEET_URL,
         appsScriptUrlOverride: PERMANENT_APPS_SCRIPT_URL,
+        rootFolderUrl: DEFAULT_DRIVE_FOLDER_URL,
       },
     };
   }
@@ -124,6 +130,7 @@ export function readStore(): StoreData {
       spreadsheetId: PERMANENT_SPREADSHEET_ID,
       spreadsheetUrl: PERMANENT_SPREADSHEET_URL,
       appsScriptUrlOverride: PERMANENT_APPS_SCRIPT_URL,
+      rootFolderUrl: DEFAULT_DRIVE_FOLDER_URL,
     },
   };
 }

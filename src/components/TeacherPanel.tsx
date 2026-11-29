@@ -75,6 +75,7 @@ export const TeacherPanel: React.FC = () => {
   const [sheetInfo, setSheetInfo] = useState<SpreadsheetInfo | null>(null);
   const [savedSpreadsheetId, setSavedSpreadsheetId] = useState('');
   const [savedSpreadsheetUrl, setSavedSpreadsheetUrl] = useState('');
+  const [driveFolderUrl, setDriveFolderUrl] = useState('');
   const [googleBusy, setGoogleBusy] = useState(false);
   const [googleStatusMsg, setGoogleStatusMsg] = useState<{ ok: boolean; text: string } | null>(
     null
@@ -142,6 +143,7 @@ export const TeacherPanel: React.FC = () => {
           hasEnvAppsScriptUrl?: boolean;
           spreadsheetId?: string;
           spreadsheetUrl?: string;
+          driveFolderUrl?: string;
           appsScriptTemplate?: string;
         };
       };
@@ -152,11 +154,13 @@ export const TeacherPanel: React.FC = () => {
         const defaultSpreadsheetId = '1_bzdAZWkCIYzxh-3Hmp2n4RTBdjBLunUxz4C67d5C5U';
         const defaultSpreadsheetUrl =
           'https://docs.google.com/spreadsheets/d/1_bzdAZWkCIYzxh-3Hmp2n4RTBdjBLunUxz4C67d5C5U/edit';
+        const defaultDriveFolderUrl = 'https://drive.google.com/drive/my-drive';
 
         setAppsScriptUrl(data.settings.appsScriptUrl || defaultAppsScriptUrl);
         setHasEnvAppsScriptUrl(Boolean(data.settings.hasEnvAppsScriptUrl));
         setSavedSpreadsheetId(data.settings.spreadsheetId || defaultSpreadsheetId);
         setSavedSpreadsheetUrl(data.settings.spreadsheetUrl || defaultSpreadsheetUrl);
+        setDriveFolderUrl(data.settings.driveFolderUrl || defaultDriveFolderUrl);
         setAppsScriptTemplate(data.settings.appsScriptTemplate || '');
       }
     } catch {
@@ -727,17 +731,17 @@ export const TeacherPanel: React.FC = () => {
             <div>
               <div className="flex flex-wrap items-center gap-2">
                 <span className="font-pixel text-xs bg-[#14532D] text-white px-2.5 py-1 uppercase tracking-wider">
-                  Status 24 Jam: Terhubung Aktif
+                  Status 24 Jam: Folder Drive Aktif
                 </span>
                 <span className="text-xs font-bold text-[#14532D] bg-white/90 border border-[#1F9D55] px-2 py-0.5">
-                  Tersimpan Permanen di Server
+                  Tersimpan di Google Drive Anda
                 </span>
               </div>
               <h2 className="font-pixel text-base sm:text-lg text-[#14532D] mt-1.5">
-                Google Spreadsheet Rekap Nilai Terkoneksi 24 Jam Nonstop
+                Folder Google Drive "MauPintar - SAS Kelas 2" &amp; Rekap Per Mapel (A-Z)
               </h2>
               <p className="text-xs sm:text-sm text-[#2D332B] mt-1 leading-relaxed max-w-3xl">
-                Pengaturan koneksi Google Spreadsheet dan Apps Script ini sudah <strong>tersimpan permanen di server MauPintar</strong>. Anda <strong>tidak perlu login Google lagi</strong> di perangkat mana pun (HP atau laptop lain). Walaupun Anda sedang offline atau web ini ditutup, semua nilai ujian siswa otomatis masuk langsung ke Google Spreadsheet ini secara realtime 24 jam nonstop.
+                Sistem otomatis membuat dan menulis ke folder Google Drive Anda <strong>"MauPintar - SAS Kelas 2"</strong>. Setiap siswa menyelesaikan latihan/simulasi dari perangkat mana pun, file langsung masuk ke subfolder mapel masing-masing—tersusun rapi berurutan abjad nama anak (A–Z), lengkap dengan spreadsheet 15 kolom dan file teks catatan jawaban &amp; kecurangan per anak. <strong>Tanpa perlu login Google atau setup ulang di HP/laptop lain!</strong>
               </p>
             </div>
           </div>
@@ -745,33 +749,32 @@ export const TeacherPanel: React.FC = () => {
           {/* Quick Actions */}
           <div className="flex flex-wrap items-center gap-2.5 shrink-0">
             <a
-              href={savedSpreadsheetUrl || 'https://docs.google.com/spreadsheets/d/1_bzdAZWkCIYzxh-3Hmp2n4RTBdjBLunUxz4C67d5C5U/edit'}
+              href={driveFolderUrl || 'https://drive.google.com/drive/my-drive'}
               target="_blank"
               rel="noopener noreferrer"
               className="mc-btn mc-btn-emerald px-4 py-2.5 text-xs sm:text-sm shadow-sm"
             >
-              <span>Buka Google Spreadsheet</span>
+              <span>Buka Folder Drive</span>
               <ExternalLink className="w-4 h-4 ml-1.5" />
             </a>
-            <button
-              type="button"
-              disabled={appsBusy}
-              onClick={handleTestAppsScript}
+            <a
+              href={savedSpreadsheetUrl || 'https://docs.google.com/spreadsheets/d/1_bzdAZWkCIYzxh-3Hmp2n4RTBdjBLunUxz4C67d5C5U/edit'}
+              target="_blank"
+              rel="noopener noreferrer"
               className="mc-btn mc-btn-diamond px-3.5 py-2.5 text-xs sm:text-sm"
-              title="Ping Google Apps Script untuk memeriksa responsivitas server"
             >
-              <Wrench className="w-4 h-4" />
-              <span>{appsBusy ? 'Menguji...' : 'Uji Status Script'}</span>
-            </button>
+              <span>Buka Spreadsheet</span>
+              <ExternalLink className="w-3.5 h-3.5 ml-1" />
+            </a>
             <button
               type="button"
               disabled={testRowBusy}
               onClick={handleSendTestRow}
               className="mc-btn mc-btn-oak px-3.5 py-2.5 text-xs sm:text-sm"
-              title="Kirim 1 baris nilai uji coba untuk melihat hasil langsung di Spreadsheet"
+              title="Kirim 1 baris uji coba untuk memeriksa penulisan otomatis ke Drive"
             >
               <CloudUpload className="w-4 h-4" />
-              <span>{testRowBusy ? 'Mengirim...' : 'Tes Tulis Baris Baru'}</span>
+              <span>{testRowBusy ? 'Mengirim...' : 'Tes Tulis ke Drive'}</span>
             </button>
           </div>
         </div>
@@ -780,25 +783,25 @@ export const TeacherPanel: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-3 pt-3 border-t-2 border-[#1F9D55]/30 text-xs">
           <div className="bg-white/85 p-3 border border-[#1F9D55]/40 space-y-1">
             <p className="font-extrabold text-[#14532D] flex items-center gap-1.5">
-              <span>Tautan File Google Spreadsheet Guru</span>
+              <span>Struktur Folder Drive Guru</span>
             </p>
-            <p className="font-mono text-[11px] text-[#4A5248] truncate select-all">
-              {savedSpreadsheetUrl || 'https://docs.google.com/spreadsheets/d/1_bzdAZWkCIYzxh-3Hmp2n4RTBdjBLunUxz4C67d5C5U/edit'}
+            <p className="font-mono text-[11px] text-[#4A5248]">
+              📁 MauPintar - SAS Kelas 2 &gt; 📁 [Nama Mapel] &gt; 📊 Rekap &amp; 📝 [.txt Siswa]
             </p>
             <p className="text-[11px] text-[#14532D]">
-              ID: <code className="font-bold">{savedSpreadsheetId || '1_bzdAZWkCIYzxh-3Hmp2n4RTBdjBLunUxz4C67d5C5U'}</code>
+              Pengurutan: <span className="font-bold">Otomatis Abjad Nama Siswa (A – Z)</span>
             </p>
           </div>
 
           <div className="bg-white/85 p-3 border border-[#1F9D55]/40 space-y-1">
             <p className="font-extrabold text-[#14532D] flex items-center gap-1.5">
-              <span>Endpoint Apps Script Web App (Aktif)</span>
+              <span>Status Koneksi 24 Jam</span>
             </p>
             <p className="font-mono text-[11px] text-[#4A5248] truncate select-all">
-              {appsScriptUrl || 'https://script.google.com/macros/s/AKfycbzIV4lJi6OodT5ZOEVpc0bUr0Bh0Nsw2cAasjNevqOJmPJdc_yD4uypU50zlUwH-dYpWw/exec'}
+              {appsScriptUrl || 'https://script.google.com/macros/s/.../exec'}
             </p>
             <p className="text-[11px] text-[#14532D]">
-              Mode: <span className="font-bold text-[#14532D]">Otomatis 24 Jam (LockService Anti-Duplikat Aktif)</span>
+              Mode: <span className="font-bold text-[#14532D]">Aktif 24 Jam Tanpa Login Guru di Perangkat Lain</span>
             </p>
           </div>
         </div>

@@ -44,6 +44,73 @@ function getCheatStatus(total: number): CheatStatus {
   return 'Pelanggaran Fokus';
 }
 
+const TableVisualizer: React.FC<{ prompt: string }> = ({ prompt }) => {
+  const lower = prompt.toLowerCase();
+  if (lower.includes('tabel') && (lower.includes('keluarga david') || lower.includes('piket'))) {
+    return (
+      <div className="my-4 overflow-x-auto border-3 border-[#2D332B] bg-[#FAF7F0] p-3 shadow-sm">
+        <div className="flex items-center gap-2 mb-2 pb-2 border-b-2 border-[#D6D2C8]">
+          <span className="w-3 h-3 bg-[#1F9D55] inline-block border border-[#14532D]"></span>
+          <p className="font-pixel text-xs text-[#14532D] uppercase tracking-wider">
+            Ilustrasi Tabel: Jadwal Tugas Piket Keluarga David
+          </p>
+        </div>
+        <table className="w-full text-left border-collapse text-xs sm:text-sm">
+          <thead>
+            <tr className="bg-[#3B4239] text-white">
+              <th className="p-2 border border-[#2D332B] font-extrabold">Nama Anggota Keluarga</th>
+              <th className="p-2 border border-[#2D332B] font-extrabold">Hari Sabtu</th>
+              <th className="p-2 border border-[#2D332B] font-extrabold">Hari Minggu</th>
+            </tr>
+          </thead>
+          <tbody className="divide-y divide-[#E5DEC9]">
+            <tr className="bg-white">
+              <td className="p-2 border border-[#D6D2C8] font-bold text-[#1E241E]">Ayah</td>
+              <td className="p-2 border border-[#D6D2C8] text-[#4A5248]">Menyapu halaman</td>
+              <td className="p-2 border border-[#D6D2C8] text-[#4A5248]">Membersihkan kaca</td>
+            </tr>
+            <tr className="bg-[#FAF7F0]">
+              <td className="p-2 border border-[#D6D2C8] font-bold text-[#1E241E]">Ibu</td>
+              <td className="p-2 border border-[#D6D2C8] text-[#4A5248]">Memasak sarapan</td>
+              <td className="p-2 border border-[#D6D2C8] text-[#4A5248]">Mencuci pakaian</td>
+            </tr>
+            <tr className="bg-[#ECFDF5]">
+              <td className="p-2 border border-[#1F9D55] font-bold text-[#14532D]">David (Sesuai Soal)</td>
+              <td className="p-2 border border-[#1F9D55] text-[#14532D]">Merapikan kamar</td>
+              <td className="p-2 border border-[#1F9D55] font-extrabold text-[#14532D] bg-[#D1FAE5]">
+                Menyiram bunga 🌿
+              </td>
+            </tr>
+            <tr className="bg-white">
+              <td className="p-2 border border-[#D6D2C8] font-bold text-[#1E241E]">Adik</td>
+              <td className="p-2 border border-[#D6D2C8] text-[#4A5248]">Merapikan mainan</td>
+              <td className="p-2 border border-[#D6D2C8] text-[#4A5248]">Memberi makan ikan</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    );
+  }
+
+  if (lower.includes('tabel') || lower.includes('daftar') || lower.includes('jadwal')) {
+    return (
+      <div className="my-4 overflow-x-auto border-3 border-[#2D332B] bg-[#FAF7F0] p-3 shadow-sm">
+        <div className="flex items-center gap-2 mb-2 pb-2 border-b-2 border-[#D6D2C8]">
+          <span className="w-3 h-3 bg-[#0284C7] inline-block border border-[#074366]"></span>
+          <p className="font-pixel text-xs text-[#074366] uppercase tracking-wider">
+            Ilustrasi Tabel / Data Soal
+          </p>
+        </div>
+        <div className="p-3 bg-white border-2 border-[#D6D2C8] text-xs sm:text-sm text-[#1E241E] leading-relaxed font-semibold">
+          {prompt}
+        </div>
+      </div>
+    );
+  }
+
+  return null;
+};
+
 export const ExamArena: React.FC<ExamArenaProps> = ({
   draft,
   subject,
@@ -507,6 +574,8 @@ export const ExamArena: React.FC<ExamArenaProps> = ({
           <p className="text-base sm:text-lg font-semibold text-[#1E241E] leading-relaxed">
             {currentQ.prompt}
           </p>
+
+          <TableVisualizer prompt={currentQ.prompt} />
 
           <div className="space-y-3">
             {currentQ.options.map((opt) => {

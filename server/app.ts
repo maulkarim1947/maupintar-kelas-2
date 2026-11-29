@@ -3,6 +3,7 @@ import { SUBJECT_MAP } from '../src/content/subjects.ts';
 import type { CheatStatus, ExamDraft, ExamResultRecord, SubjectId } from '../src/types.ts';
 import {
   getEffectiveAppsScriptUrl,
+  getEffectiveDriveFolderUrl,
   getEffectiveSpreadsheetId,
   getEffectiveSpreadsheetUrl,
   GOOGLE_APPS_SCRIPT_TEMPLATE,
@@ -216,6 +217,7 @@ export function createApp() {
     const effectiveUrl = getEffectiveAppsScriptUrl();
     const spreadsheetId = getEffectiveSpreadsheetId();
     const spreadsheetUrl = getEffectiveSpreadsheetUrl();
+    const driveFolderUrl = getEffectiveDriveFolderUrl();
     res.json({
       ok: true,
       results: store.results,
@@ -224,6 +226,7 @@ export function createApp() {
         hasEnvAppsScriptUrl: envUrl.length > 0,
         spreadsheetId,
         spreadsheetUrl,
+        driveFolderUrl,
         appsScriptTemplate: GOOGLE_APPS_SCRIPT_TEMPLATE,
       },
     });
