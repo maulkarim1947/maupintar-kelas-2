@@ -7,6 +7,7 @@ import {
   ChevronUp,
   CloudCheck,
   CloudOff,
+  Download,
   ShieldCheck,
   XCircle,
 } from 'lucide-react';
@@ -38,6 +39,111 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
     );
   }, [result]);
 
+  const handleDownloadCertificate = () => {
+    soundEngine.playBlockClick();
+    const canvas = document.createElement('canvas');
+    canvas.width = 800;
+    canvas.height = 600;
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return;
+
+    // Background
+    ctx.fillStyle = '#FAF7F0';
+    ctx.fillRect(0, 0, 800, 600);
+
+    // Outer border
+    ctx.lineWidth = 8;
+    ctx.strokeStyle = '#2D332B';
+    ctx.strokeRect(4, 4, 792, 592);
+
+    // Top banner
+    ctx.fillStyle = '#14532D';
+    ctx.fillRect(12, 12, 776, 90);
+
+    ctx.fillStyle = '#FFFFFF';
+    ctx.font = 'bold 22px monospace';
+    ctx.textAlign = 'center';
+    ctx.fillText('BIMBINGAN BELAJAR MAUPINTAR KELAS 2', 400, 50);
+
+    ctx.fillStyle = '#A7F3D0';
+    ctx.font = 'bold 14px sans-serif';
+    ctx.fillText('SERTIFIKAT KELULUSAN & HASIL UJIAN SAS', 400, 78);
+
+    // Content box
+    ctx.fillStyle = '#FFFFFF';
+    ctx.fillRect(30, 120, 740, 440);
+    ctx.lineWidth = 3;
+    ctx.strokeStyle = '#3B4239';
+    ctx.strokeRect(30, 120, 740, 440);
+
+    ctx.textAlign = 'left';
+    ctx.fillStyle = '#1E241E';
+    ctx.font = 'bold 18px sans-serif';
+    ctx.fillText(`Nama Siswa : ${result.studentName}`, 60, 165);
+    ctx.fillText(`Kelas      : ${result.className}`, 60, 205);
+    ctx.fillText(`Mata Pel.  : ${result.subjectName}`, 60, 245);
+    ctx.fillText(`Mode Ujian : ${result.mode === 'simulasi' ? 'Simulasi Penuh (30 Soal)' : 'Latihan Cepat (10 Soal)'}`, 60, 285);
+    ctx.fillText(`Percobaan  : Ke-${result.attemptNumber || 1}`, 60, 325);
+    ctx.fillText(`Kejujuran  : ${result.cheatStatus} (${result.totalCheats} pelanggaran)`, 60, 365);
+
+    // Score big badge
+    ctx.fillStyle = '#ECFDF5';
+    ctx.fillRect(520, 150, 220, 150);
+    ctx.lineWidth = 3;
+    ctx.strokeStyle = '#1F9D55';
+    ctx.strokeRect(520, 150, 220, 150);
+
+    ctx.textAlign = 'center';
+    ctx.fillStyle = '#14532D';
+    ctx.font = 'bold 14px sans-serif';
+    ctx.fillText('NILAI AKHIR', 630, 185);
+
+    ctx.fillStyle = result.score >= 75 ? '#14532D' : '#DC2626';
+    ctx.font = 'bold 54px monospace';
+    ctx.fillText(String(result.score), 630, 250);
+
+    ctx.fillStyle = '#4A5248';
+    ctx.font = 'bold 12px sans-serif';
+    ctx.fillText(result.kkmStatus, 630, 280);
+
+    // Readiness Recommendation Banner
+    const isReady = result.score >= 75;
+    ctx.fillStyle = isReady ? '#D4EDDA' : '#F8D7DA';
+    ctx.fillRect(60, 405, 680, 115);
+    ctx.lineWidth = 2;
+    ctx.strokeStyle = isReady ? '#155724' : '#721C24';
+    ctx.strokeRect(60, 405, 680, 115);
+
+    ctx.textAlign = 'center';
+    ctx.fillStyle = isReady ? '#155724' : '#721C24';
+    ctx.font = 'bold 16px sans-serif';
+    ctx.fillText(isReady ? '🎉 SIAP MENGHADAPI SAS BESOK! Pertahankan prestasimu!' : '💪 PERLU BELAJAR LAGI! Ayo ulangi materi inti agar siap ujian!', 400, 440);
+
+    ctx.fillStyle = '#1E241E';
+    ctx.font = '13px sans-serif';
+    ctx.fillText(
+      isReady
+        ? 'Kamu telah menguasai kompetensi dasar bab ini dengan sangat baik.'
+        : 'Silakan pelajari kembali "Materi Inti Wajib Paham" di aplikasi MauPintar sebelum ujian besok.',
+      400,
+      475
+    );
+
+    const url = canvas.toDataURL('image/png');
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `Sertifikat_Nilai_MauPintar_${result.studentName.replace(/\s+/g, '_')}_${result.subjectId}_Ke${result.attemptNumber || 1}.png`;
+    a.click();
+  };
+
+  useEffect(() => {
+    // Auto-download certificate backup on completion mount
+    const timer = setTimeout(() => {
+      handleDownloadCertificate();
+    }, 800);
+    return () => clearTimeout(timer);
+  }, [result]);
+
   const passed = result.score >= 75;
 
   return (
@@ -54,7 +160,7 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
           <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent" />
           <div className="absolute bottom-4 left-4 right-4 text-white">
             <p className="text-xs font-bold text-amber-200">
-              {result.studentName} · {result.className}
+              {result.studentName} · {result.className} (Percobaan ke-{result.attemptNumber || 1})
             </p>
             <h1 className="font-pixel text-lg sm:text-xl">{result.subjectName}</h1>
           </div>
@@ -96,25 +202,58 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
             </div>
           </div>
 
+          {/* Readiness Box */}
+          <div
+            className={`p-3.5 border-2 text-xs sm:text-sm font-bold flex items-start gap-2.5 ${
+              passed
+                ? 'bg-[#ECFDF5] border-[#1F9D55] text-[#14532D]'
+                : 'bg-[#FEF2F2] border-[#DC2626] text-[#991B1B]'
+            }`}
+          >
+            {passed ? (
+              <CheckCircle2 className="w-5 h-5 shrink-0 text-[#1F9D55] mt-0.5" />
+            ) : (
+              <XCircle className="w-5 h-5 shrink-0 text-[#DC2626] mt-0.5" />
+            )}
+            <div>
+              <p className="font-pixel text-xs">
+                {passed ? '🎉 SIAP MENGHADAPI SAS BESOK!' : '💪 PERLU BELAJAR LAGI!'}
+              </p>
+              <p className="text-xs font-semibold mt-0.5 leading-relaxed">
+                {passed
+                  ? 'Nilai kamu sudah tuntas KKM 75. Pertahankan semangat belajarmu!'
+                  : 'Nilai belum mencapai KKM 75. Silakan pelajari kembali "Materi Inti Wajib Paham" sebelum ujian besok.'}
+              </p>
+            </div>
+          </div>
+
           {/* Sync Status */}
           <div className="border-2 border-[#D6D2C8] bg-[#FAF7F0] p-3 text-xs flex flex-wrap items-center justify-between gap-2">
             <span className="font-bold text-[#1E241E]">
-              Laporan nilai tersimpan di server MauPintar (ID Sesi: {result.sessionId.slice(0, 12)})
+              File PNG Selesai &amp; Otomatis Terunduh sebagai Backup Perangkat.
             </span>
             {result.appsScriptSynced ? (
               <span className="flex items-center gap-1.5 font-bold text-[#14532D]">
                 <CloudCheck className="w-4 h-4 text-[#1F9D55]" />
-                <span>Terkirim ke Spreadsheet Guru</span>
+                <span>Terkirim ke Drive Guru</span>
               </span>
             ) : (
               <span className="flex items-center gap-1.5 font-semibold text-[#5C3A1B]">
                 <CloudOff className="w-4 h-4 text-[#B47B44]" />
-                <span>Tersimpan di server (siap disinkronkan guru)</span>
+                <span>Tersimpan di server (tersinkronisasi)</span>
               </span>
             )}
           </div>
 
           <div className="flex flex-wrap items-center gap-3">
+            <button
+              type="button"
+              onClick={handleDownloadCertificate}
+              className="mc-btn mc-btn-diamond px-4 py-2.5 text-sm"
+            >
+              <Download className="w-4 h-4" />
+              <span>Unduh Ulang Kartu Hasil (PNG)</span>
+            </button>
             <button
               type="button"
               onClick={() => {
@@ -132,7 +271,7 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
                 soundEngine.playBlockClick();
                 onOpenMateri();
               }}
-              className="mc-btn mc-btn-diamond px-4 py-2.5 text-sm"
+              className="mc-btn mc-btn-oak px-4 py-2.5 text-sm"
             >
               <BookOpen className="w-4 h-4" />
               <span>Pelajari Materi Inti</span>

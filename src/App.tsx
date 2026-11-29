@@ -158,16 +158,25 @@ export default function App() {
     result: ExamResultRecord,
     finalDraft: ExamDraft
   ): Promise<ExamResultRecord> => {
-    let savedResult = result;
+    const attemptKey = `maupintar_attempt_${result.studentName.trim().toLowerCase()}_${result.subjectId}`;
+    const prevAttempts = Number(localStorage.getItem(attemptKey) || '0');
+    const attemptNumber = prevAttempts + 1;
+    try {
+      localStorage.setItem(attemptKey, String(attemptNumber));
+    } catch {}
+
+    const enrichedResult = { ...result, attemptNumber };
+
+    let savedResult = enrichedResult;
     try {
       const res = await fetch('/api/results', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(result),
+        body: JSON.stringify(enrichedResult),
       });
       if (res.ok) {
         const data = (await res.json()) as { result?: ExamResultRecord };
-        if (data.result) savedResult = data.result;
+        if (data.result) savedResult = { ...data.result, attemptNumber };
       }
     } catch {
       // Keep local result object even if network hiccup

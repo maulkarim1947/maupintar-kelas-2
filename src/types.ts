@@ -133,6 +133,7 @@ export interface ExamResultRecord {
   totalCheats: number;
   cheats: CheatBreakdown;
   cheatStatus: CheatStatus;
+  attemptNumber?: number;
   appsScriptSynced?: boolean;
   appsScriptError?: string;
   sheetsSynced?: boolean;
