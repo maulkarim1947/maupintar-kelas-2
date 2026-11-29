@@ -1,5 +1,6 @@
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import {
+  BookOpen,
   CheckCircle2,
   ChevronDown,
   ChevronUp,
@@ -18,6 +19,7 @@ import {
 } from 'lucide-react';
 import type { User } from 'firebase/auth';
 import { SUBJECTS } from '../content/subjects.ts';
+import { ALL_QUESTIONS } from '../content/bankSoal.ts';
 import {
   resultToSheetRow,
   SHEETS_HEADERS_15,
@@ -83,6 +85,8 @@ export const TeacherPanel: React.FC = () => {
   const [confirmModal, setConfirmModal] = useState<PendingConfirmAction | null>(null);
   const [testRowBusy, setTestRowBusy] = useState(false);
   const [showAdvancedSettings, setShowAdvancedSettings] = useState(false);
+  const [showExplanationBank, setShowExplanationBank] = useState(false);
+  const [teacherSubjectFilter, setTeacherSubjectFilter] = useState<SubjectId>('bahasa-indonesia');
 
   // Analytics Filters & Table State
   const [searchText, setSearchText] = useState('');
@@ -1194,6 +1198,93 @@ export const TeacherPanel: React.FC = () => {
                 })}
               </tbody>
             </table>
+          </div>
+        )}
+      </div>
+
+      {/* Teacher Question Explanation Bank Card */}
+      <div className="mc-card bg-white p-5 space-y-4">
+        <button
+          type="button"
+          onClick={() => {
+            soundEngine.playBlockClick();
+            setShowExplanationBank((v) => !v);
+          }}
+          className="w-full flex items-center justify-between text-left cursor-pointer group"
+        >
+          <div className="flex items-center gap-3">
+            <div className="w-10 h-10 bg-[#FAF7F0] border-2 border-[#2D332B] flex items-center justify-center shrink-0 group-hover:bg-[#EAE7DF]">
+              <BookOpen className="w-5 h-5 text-[#0284C7]" />
+            </div>
+            <div>
+              <h2 className="font-pixel text-sm sm:text-base text-[#1E241E]">
+                Bank Pembahasan &amp; Kunci Soal Lengkap per Mapel (Panel Guru)
+              </h2>
+              <p className="text-xs text-[#4A5248] mt-0.5">
+                {showExplanationBank
+                  ? 'Klik untuk menutup bank pembahasan soal.'
+                  : 'Klik untuk melihat pemetaan lengkap soal, kunci jawaban, dan pembahasan rinci untuk setiap mata pelajaran.'}
+              </p>
+            </div>
+          </div>
+          <div className="p-2 bg-[#FAF7F0] border-2 border-[#2D332B] shrink-0">
+            {showExplanationBank ? (
+              <ChevronUp className="w-5 h-5 text-[#1E241E]" />
+            ) : (
+              <ChevronDown className="w-5 h-5 text-[#1E241E]" />
+            )}
+          </div>
+        </button>
+
+        {showExplanationBank && (
+          <div className="pt-4 border-t-2 border-[#E5DEC9] space-y-4">
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="text-xs font-bold text-[#1E241E]">Pilih Mata Pelajaran:</span>
+              <select
+                value={teacherSubjectFilter}
+                onChange={(e) => setTeacherSubjectFilter(e.target.value as SubjectId)}
+                className="px-3 py-1.5 text-xs bg-[#FAF7F0] border-2 border-[#3B4239] font-bold text-[#1E241E]"
+              >
+                {SUBJECTS.map((s) => (
+                  <option key={s.id} value={s.id}>
+                    {s.name}
+                  </option>
+                ))}
+              </select>
+            </div>
+
+            <div className="space-y-3 max-h-[600px] overflow-y-auto pr-2">
+              {ALL_QUESTIONS.filter((q) => q.subjectId === teacherSubjectFilter).map((q) => {
+                const correctText = q.options[q.correctIndex] || '';
+                return (
+                  <div key={q.id} className="p-4 bg-[#FAF7F0] border-2 border-[#D6D2C8] space-y-2">
+                    <div className="flex items-center justify-between text-xs">
+                      <span className="font-pixel text-[#0284C7]">Soal No. {q.number}</span>
+                      <span className="font-bold text-[#14532D] bg-[#ECFDF5] px-2 py-0.5 border border-[#1F9D55]">
+                        Kunci: {q.correctIndex === 0 ? 'A' : q.correctIndex === 1 ? 'B' : q.correctIndex === 2 ? 'C' : 'D'}. {correctText}
+                      </span>
+                    </div>
+                    <p className="text-sm font-semibold text-[#1E241E] leading-relaxed">
+                      {q.prompt}
+                    </p>
+                    <div className="text-xs space-y-1 pl-3 border-l-3 border-[#0284C7]">
+                      <p className="font-bold text-[#4A5248]">Pilihan Jawaban:</p>
+                      <ul className="list-disc pl-4 space-y-0.5 text-[#1E241E]">
+                        {q.options.map((opt, idx) => (
+                          <li key={idx} className={idx === q.correctIndex ? 'font-bold text-[#14532D]' : ''}>
+                            {idx === 0 ? 'A' : idx === 1 ? 'B' : idx === 2 ? 'C' : 'D'}. {opt}
+                          </li>
+                        ))}
+                      </ul>
+                      <p className="pt-1 text-[#1E241E]">
+                        <span className="font-extrabold text-[#074366]">Pembahasan Rinci: </span>
+                        {q.explanation}
+                      </p>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
           </div>
         )}
       </div>
