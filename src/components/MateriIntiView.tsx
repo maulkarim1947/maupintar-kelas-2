@@ -1,8 +1,27 @@
-import React, { useEffect } from 'react';
-import { BookOpen, ExternalLink, Lightbulb, Play, Volume2 } from 'lucide-react';
-import { MATERI_INTI_MAP } from '../content/materiInti.ts';
+import React, { useEffect, useState } from 'react';
+import {
+  BookOpen,
+  CheckCircle2,
+  Download,
+  ExternalLink,
+  FileDown,
+  FileText,
+  Lightbulb,
+  Play,
+  Printer,
+  Sparkles,
+  Volume2,
+  X,
+} from 'lucide-react';
+import { MATERI_INTI_LIST, MATERI_INTI_MAP } from '../content/materiInti.ts';
 import { SUBJECTS, SUBJECT_MAP } from '../content/subjects.ts';
 import type { SubjectId } from '../types.ts';
+import {
+  downloadCompletePrintModule,
+  downloadSingleSubjectPrintModule,
+  printModuleDirectly,
+  SUBJECT_SAS_MAPPING,
+} from '../utils/printModuleGenerator.ts';
 import { soundEngine } from '../utils/soundAndSpeech.ts';
 
 interface MateriIntiViewProps {
@@ -16,18 +35,28 @@ export const MateriIntiView: React.FC<MateriIntiViewProps> = ({
   onSelectSubject,
   onPracticeSubject,
 }) => {
+  const [showPrintModal, setShowPrintModal] = useState(false);
+  const [downloadNotice, setDownloadNotice] = useState<string | null>(null);
+
   const subject = SUBJECT_MAP[selectedSubjectId] || SUBJECTS[0];
   const guide = MATERI_INTI_MAP[subject.id];
+  const sasMapping = SUBJECT_SAS_MAPPING[subject.id];
 
   useEffect(() => {
     soundEngine.setCurrentContext(
-      `Materi Inti Wajib Paham mata pelajaran ${subject.name}. ${guide.overview}`,
+      `Materi Inti Wajib Paham mata pelajaran ${subject.name}. ${guide.overview}. Tersedia menu print out dokumen materi siap cetak maksimal dua halaman per mapel.`,
       subject.speechLang,
       false
     );
   }, [subject.id, subject.name, subject.speechLang, guide.overview]);
 
-  const speakChapter = (chapterTitle: string, summary: string, keys: string[], rules: string[], tip: string) => {
+  const speakChapter = (
+    chapterTitle: string,
+    summary: string,
+    keys: string[],
+    rules: string[],
+    tip: string
+  ) => {
     soundEngine.playBlockClick();
     const fullText = [
       chapterTitle,
@@ -39,34 +68,102 @@ export const MateriIntiView: React.FC<MateriIntiViewProps> = ({
     soundEngine.speak(fullText, subject.speechLang);
   };
 
+  const handleDownloadAll = () => {
+    soundEngine.playBlockClick();
+    downloadCompletePrintModule(MATERI_INTI_LIST, SUBJECTS);
+    setDownloadNotice(
+      '✅ 1 File Modul Lengkap (8 Mapel, Maks 2 Halaman per Mapel) berhasil diunduh!'
+    );
+    setTimeout(() => setDownloadNotice(null), 4000);
+  };
+
+  const handleDownloadSingle = () => {
+    soundEngine.playBlockClick();
+    downloadSingleSubjectPrintModule(guide, subject);
+    setDownloadNotice(
+      `✅ Modul 2 Halaman untuk ${subject.name} berhasil diunduh!`
+    );
+    setTimeout(() => setDownloadNotice(null), 4000);
+  };
+
+  const handleDirectPrintAll = () => {
+    soundEngine.playBlockClick();
+    printModuleDirectly(MATERI_INTI_LIST, SUBJECTS);
+  };
+
+  const handleDirectPrintSingle = () => {
+    soundEngine.playBlockClick();
+    printModuleDirectly(MATERI_INTI_LIST, SUBJECTS, subject.id);
+  };
+
   return (
     <div className="max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-6">
-      {/* Header + Subject Tabs */}
-      <div className="mc-card bg-white p-5 sm:p-6 space-y-4">
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-          <div>
-            <p className="text-xs font-bold text-[#074366]">
-              Rangkuman Soal SAS &amp; Kurikulum Merdeka Kemendikdasmen
-            </p>
-            <h1 className="font-pixel text-xl sm:text-2xl text-[#1E241E]">
-              Materi Inti Wajib Paham
-            </h1>
+      {/* Toast Notification */}
+      {downloadNotice && (
+        <div className="bg-[#ECFDF5] border-3 border-[#1F9D55] p-3 text-xs sm:text-sm font-bold text-[#14532D] flex items-center justify-between shadow-md animate-fade-in">
+          <div className="flex items-center gap-2">
+            <CheckCircle2 className="w-5 h-5 text-[#1F9D55] shrink-0" />
+            <span>{downloadNotice}</span>
           </div>
-
           <button
             type="button"
-            onClick={() => {
-              soundEngine.playBlockClick();
-              onPracticeSubject(subject.id);
-            }}
-            className="mc-btn mc-btn-emerald px-4 py-2.5 text-sm shrink-0"
+            onClick={() => setDownloadNotice(null)}
+            className="text-[#14532D] hover:opacity-75"
           >
-            <Play className="w-4 h-4" />
-            <span>Uji Pemahaman {subject.shortName}</span>
+            <X className="w-4 h-4" />
           </button>
         </div>
+      )}
 
-        {/* 8-Subject Selector */}
+      {/* Header + Actions */}
+      <div className="mc-card bg-white p-5 sm:p-6 space-y-4">
+        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <div>
+            <div className="flex items-center gap-2 mb-1">
+              <span className="font-pixel text-xs bg-[#D1FAE5] text-[#065F46] px-2 py-0.5 border border-[#10B981]">
+                Kurikulum Merdeka Kemendikbudristek
+              </span>
+              <span className="text-xs font-bold text-[#4A5248]">
+                Fase A · Kelas 2 SD Sidoarjo
+              </span>
+            </div>
+            <h1 className="font-pixel text-xl sm:text-2xl text-[#1E241E]">
+              Materi Inti Wajib Paham &amp; Modul Cetak SAS
+            </h1>
+            <p className="text-xs sm:text-sm text-[#4A5248] mt-0.5">
+              Rangkuman standar tinggi dari buku paket resmi Kemendikbud, modul pendamping guru, dan terintegrasi penuh dengan 30 butir soal ujian.
+            </p>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-2.5">
+            <button
+              type="button"
+              onClick={() => {
+                soundEngine.playBlockClick();
+                setShowPrintModal(true);
+              }}
+              className="mc-btn mc-btn-diamond px-4 py-2.5 text-xs sm:text-sm flex items-center gap-2 shrink-0"
+              title="Print Out Modul Materi (1 File Terdownload)"
+            >
+              <Printer className="w-4 h-4 text-white" />
+              <span>Print Out Materi (1 File)</span>
+            </button>
+
+            <button
+              type="button"
+              onClick={() => {
+                soundEngine.playBlockClick();
+                onPracticeSubject(subject.id);
+              }}
+              className="mc-btn mc-btn-emerald px-4 py-2.5 text-xs sm:text-sm flex items-center gap-2 shrink-0"
+            >
+              <Play className="w-4 h-4" />
+              <span>Uji Pemahaman 30 Soal</span>
+            </button>
+          </div>
+        </div>
+
+        {/* 8-Subject Selector Tabs */}
         <div className="flex flex-wrap gap-2 pt-2 border-t-2 border-[#E5DEC9]">
           {SUBJECTS.map((s) => {
             const active = s.id === subject.id;
@@ -89,29 +186,155 @@ export const MateriIntiView: React.FC<MateriIntiViewProps> = ({
         </div>
       </div>
 
-      {/* Subject Overview */}
+      {/* Subject Overview Card */}
       <div className="mc-card-oak p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div className="space-y-1">
-          <h2 className="font-pixel text-base sm:text-lg text-[#1E241E]">{subject.name}</h2>
-          <p className="text-sm sm:text-base text-[#4A3219] leading-relaxed">{guide.overview}</p>
+          <div className="flex items-center gap-2">
+            <h2 className="font-pixel text-base sm:text-lg text-[#1E241E]">{subject.name}</h2>
+            {sasMapping && (
+              <span className="text-[11px] font-bold bg-[#FAF7F0] text-[#14532D] px-2 py-0.5 border border-[#3B4239]">
+                {sasMapping.curriculumCode}
+              </span>
+            )}
+          </div>
+          <p className="text-sm text-[#4A3219] leading-relaxed">{guide.overview}</p>
+          {sasMapping && (
+            <p className="text-xs text-[#5C3A1B] font-semibold pt-1">
+              <strong>Capaian Pembelajaran:</strong> {sasMapping.targetCompetency}
+            </p>
+          )}
         </div>
-        <button
-          type="button"
-          onClick={() => {
-            soundEngine.playBlockClick();
-            soundEngine.speak(
-              `Ringkasan ${subject.name}. ${guide.overview}`,
-              subject.speechLang
-            );
-          }}
-          className="mc-btn mc-btn-oak px-4 py-2.5 text-xs sm:text-sm shrink-0"
-        >
-          <Volume2 className="w-4 h-4" />
-          <span>Bacakan Ringkasan</span>
-        </button>
+
+        <div className="flex items-center gap-2 shrink-0">
+          <button
+            type="button"
+            onClick={handleDownloadSingle}
+            className="mc-btn mc-btn-stone px-3 py-2 text-xs flex items-center gap-1.5"
+            title="Unduh 2 Halaman Mapel Ini Saja"
+          >
+            <Download className="w-3.5 h-3.5" />
+            <span>Unduh (2 Hal)</span>
+          </button>
+          <button
+            type="button"
+            onClick={() => {
+              soundEngine.playBlockClick();
+              soundEngine.speak(
+                `Ringkasan materi ${subject.name}. ${guide.overview}`,
+                subject.speechLang
+              );
+            }}
+            className="mc-btn mc-btn-oak px-3 py-2 text-xs flex items-center gap-1.5"
+          >
+            <Volume2 className="w-3.5 h-3.5" />
+            <span>Bacakan Ringkasan</span>
+          </button>
+        </div>
       </div>
 
-      {/* Chapters */}
+      {/* Structured SAS 30-Question Integration & Cheat-Sheet Section */}
+      {sasMapping && (
+        <div className="mc-card bg-white p-5 sm:p-6 space-y-4 border-3 border-[#2D332B]">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b-2 border-[#D6D2C8] pb-3">
+            <div className="flex items-center gap-2.5">
+              <FileText className="w-5 h-5 text-[#14532D] shrink-0" />
+              <div>
+                <h3 className="font-pixel text-sm sm:text-base text-[#1E241E]">
+                  PEMETAAN LENGKAP &amp; INTEGRASI 30 SOAL SAS ({subject.name})
+                </h3>
+                <p className="text-xs text-[#4A5248]">
+                  Tabel rangkuman konsep baku untuk mempermudah siswa mengerjakan 30 butir soal simulasi SAS di sekolah.
+                </p>
+              </div>
+            </div>
+
+            <div className="flex items-center gap-2">
+              <button
+                type="button"
+                onClick={handleDirectPrintSingle}
+                className="mc-btn mc-btn-emerald px-3 py-1.5 text-xs flex items-center gap-1"
+              >
+                <Printer className="w-3.5 h-3.5" />
+                <span>Cetak 2 Halaman Mapel Ini</span>
+              </button>
+            </div>
+          </div>
+
+          {/* Table 1: Soal No. 1-15 */}
+          <div className="space-y-2">
+            <div className="flex items-center gap-2 text-xs font-bold text-[#14532D]">
+              <span>📋</span>
+              <h4>{sasMapping.page1TableTitle}</h4>
+            </div>
+            <div className="overflow-x-auto border-2 border-[#2D332B]">
+              <table className="w-full text-left text-xs border-collapse">
+                <thead>
+                  <tr className="bg-[#2D332B] text-white">
+                    <th className="p-2.5 w-[14%] font-bold">{sasMapping.page1Headers[0]}</th>
+                    <th className="p-2.5 w-[28%] font-bold">{sasMapping.page1Headers[1]}</th>
+                    <th className="p-2.5 font-bold">{sasMapping.page1Headers[2]}</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-[#E5DEC9]">
+                  {sasMapping.page1Rows.map((r, i) => (
+                    <tr key={i} className={i % 2 === 0 ? 'bg-[#FFFFFF]' : 'bg-[#FAF7F0]'}>
+                      <td className="p-2 font-bold text-[#14532D] align-top text-center">{r[0]}</td>
+                      <td className="p-2 font-bold text-[#1E241E] align-top">{r[1]}</td>
+                      <td className="p-2 text-[#2D332B] leading-relaxed align-top">{r[2]}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          {/* Table 2: Soal No. 16-30 */}
+          <div className="space-y-2 pt-2">
+            <div className="flex items-center gap-2 text-xs font-bold text-[#0284C7]">
+              <span>📋</span>
+              <h4>{sasMapping.page2TableTitle}</h4>
+            </div>
+            <div className="overflow-x-auto border-2 border-[#2D332B]">
+              <table className="w-full text-left text-xs border-collapse">
+                <thead>
+                  <tr className="bg-[#1E293B] text-white">
+                    <th className="p-2.5 w-[14%] font-bold">{sasMapping.page2Headers[0]}</th>
+                    <th className="p-2.5 w-[28%] font-bold">{sasMapping.page2Headers[1]}</th>
+                    <th className="p-2.5 font-bold">{sasMapping.page2Headers[2]}</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-[#E5DEC9]">
+                  {sasMapping.page2Rows.map((r, i) => (
+                    <tr key={i} className={i % 2 === 0 ? 'bg-[#FFFFFF]' : 'bg-[#F0F9FF]'}>
+                      <td className="p-2 font-bold text-[#0284C7] align-top text-center">{r[0]}</td>
+                      <td className="p-2 font-bold text-[#1E241E] align-top">{r[1]}</td>
+                      <td className="p-2 text-[#2D332B] leading-relaxed align-top">{r[2]}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          {/* Quick Thinking Tips (Pola Pikir Cepat) */}
+          <div className="bg-[#FFFBEB] border-2 border-[#F59E0B] p-4 space-y-2">
+            <div className="flex items-center gap-2 text-xs font-extrabold text-[#92400E]">
+              <Sparkles className="w-4 h-4 text-[#D97706]" />
+              <span>POLA CARA BERPIKIR CEPAT &amp; TRIK LOLOS SAS NILAI 100:</span>
+            </div>
+            <ul className="space-y-1.5 text-xs text-[#78350F] leading-relaxed">
+              {sasMapping.essentialMnemonics.map((m, idx) => (
+                <li key={idx} className="flex items-start gap-1.5">
+                  <span className="font-bold text-[#D97706]">•</span>
+                  <span>{m}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      )}
+
+      {/* Chapters Detailed Study Guides */}
       <div className="space-y-5">
         {guide.chapters.map((chap) => (
           <section key={chap.id} className="mc-card bg-white overflow-hidden">
@@ -180,14 +403,13 @@ export const MateriIntiView: React.FC<MateriIntiViewProps> = ({
         ))}
       </div>
 
-      {/* Verified HTTP 200 Official Web Sources */}
+      {/* Verified Official Web Sources & Textbook Citations */}
       <div className="mc-card bg-white p-5 sm:p-6 space-y-3">
         <h3 className="font-pixel text-sm sm:text-base text-[#1E241E]">
-          Sumber Artikel Web Resmi &amp; Rujukan Aktif
+          Sumber Referensi Resmi Kemendikbudristek &amp; Modul Pendamping
         </h3>
         <p className="text-xs sm:text-sm text-[#4A5248]">
-          Tautan pembelajaran Kurikulum Merdeka Kemendikdasmen, Kemenag RI, dan ensiklopedia aktif
-          untuk pendalaman materi {subject.name}:
+          Buku teks utama Kurikulum Merdeka Kemendikdasmen RI, modul ajar guru Sidoarjo, dan ensiklopedia aktif terpercaya:
         </p>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
           {guide.sources.map((src) => (
@@ -207,6 +429,104 @@ export const MateriIntiView: React.FC<MateriIntiViewProps> = ({
           ))}
         </div>
       </div>
+
+      {/* Print Out Modal Dialog */}
+      {showPrintModal && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-xs">
+          <div className="mc-card bg-[#FAF7F0] border-4 border-[#2D332B] max-w-xl w-full p-6 space-y-5 animate-scale-up shadow-2xl">
+            <div className="flex items-start justify-between gap-3 border-b-3 border-[#2D332B] pb-3">
+              <div className="flex items-center gap-2.5">
+                <div className="p-2 bg-[#14532D] text-white rounded">
+                  <Printer className="w-5 h-5" />
+                </div>
+                <div>
+                  <h3 className="font-pixel text-base sm:text-lg text-[#1E241E]">
+                    PRINT OUT MODUL MATERI SAS (1 FILE)
+                  </h3>
+                  <p className="text-xs text-[#4A5248]">
+                    Format Resmi A4 · Maksimal 2 Halaman per Mata Pelajaran
+                  </p>
+                </div>
+              </div>
+              <button
+                type="button"
+                onClick={() => setShowPrintModal(false)}
+                className="mc-btn mc-btn-stone p-1.5 text-xs"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            </div>
+
+            <div className="text-xs sm:text-sm text-[#1E241E] space-y-2 bg-white p-4 border-2 border-[#D6D2C8]">
+              <p className="font-bold text-[#14532D]">
+                💡 Standar Kualitas Tinggi Dokumen Cetak MauPintar:
+              </p>
+              <ul className="list-disc pl-5 space-y-1 text-xs text-[#4A5248] leading-relaxed">
+                <li>
+                  <strong>1 File Siap Cetak:</strong> Memuat materi seluruh 8 mata pelajaran lengkap dengan tabel pemetaan 30 butir soal SAS.
+                </li>
+                <li>
+                  <strong>Maksimal 2 Halaman per Mapel:</strong> Didesain presisi (A4 portrait) agar hemat kertas, padat, dan bebas tercecer (Total 16 halaman untuk 8 mapel).
+                </li>
+                <li>
+                  <strong>Sesuai Buku Resmi Kemendikbud:</strong> Mengacu pada buku teks Kurikulum Merdeka dan modul pendamping guru Kabupaten Sidoarjo.
+                </li>
+                <li>
+                  <strong>Mudah Disimpan &amp; Dicetak:</strong> File dapat dibuka offline di HP/laptop dan langsung dicetak ke kertas atau disimpan sebagai PDF.
+                </li>
+              </ul>
+            </div>
+
+            <div className="space-y-2.5">
+              <button
+                type="button"
+                onClick={() => {
+                  handleDownloadAll();
+                  setShowPrintModal(false);
+                }}
+                className="mc-btn mc-btn-emerald w-full py-3 px-4 text-xs sm:text-sm flex items-center justify-center gap-2 font-bold"
+              >
+                <FileDown className="w-5 h-5" />
+                <span>Unduh 1 File Lengkap (Semua 8 Mapel · 16 Hal)</span>
+              </button>
+
+              <button
+                type="button"
+                onClick={() => {
+                  handleDirectPrintAll();
+                  setShowPrintModal(false);
+                }}
+                className="mc-btn mc-btn-diamond w-full py-2.5 px-4 text-xs sm:text-sm flex items-center justify-center gap-2"
+              >
+                <Printer className="w-4 h-4" />
+                <span>Cetak / Simpan PDF Langsung (Semua Mapel)</span>
+              </button>
+
+              <div className="flex gap-2 pt-1">
+                <button
+                  type="button"
+                  onClick={() => {
+                    handleDownloadSingle();
+                    setShowPrintModal(false);
+                  }}
+                  className="mc-btn mc-btn-oak flex-1 py-2 px-3 text-xs flex items-center justify-center gap-1.5"
+                >
+                  <Download className="w-3.5 h-3.5" />
+                  <span>Unduh {subject.shortName} Saja (2 Hal)</span>
+                </button>
+
+                <button
+                  type="button"
+                  onClick={() => setShowPrintModal(false)}
+                  className="mc-btn mc-btn-stone px-4 py-2 text-xs"
+                >
+                  Batal
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 };

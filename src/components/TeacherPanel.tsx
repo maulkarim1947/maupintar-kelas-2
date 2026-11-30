@@ -12,6 +12,7 @@ import {
   Filter,
   KeyRound,
   LogOut,
+  Printer,
   RefreshCw,
   Server,
   ShieldAlert,
@@ -20,6 +21,8 @@ import {
 import type { User } from 'firebase/auth';
 import { SUBJECTS } from '../content/subjects.ts';
 import { ALL_QUESTIONS } from '../content/bankSoal.ts';
+import { MATERI_INTI_LIST } from '../content/materiInti.ts';
+import { downloadCompletePrintModule } from '../utils/printModuleGenerator.ts';
 import {
   resultToSheetRow,
   SHEETS_HEADERS_15,
@@ -710,6 +713,18 @@ export const TeacherPanel: React.FC = () => {
           >
             <Download className="w-4 h-4" />
             <span>Ekspor CSV (15 Kolom)</span>
+          </button>
+          <button
+            type="button"
+            onClick={() => {
+              soundEngine.playBlockClick();
+              downloadCompletePrintModule(MATERI_INTI_LIST, SUBJECTS);
+            }}
+            className="mc-btn mc-btn-emerald px-3.5 py-2 text-xs sm:text-sm flex items-center gap-1.5"
+            title="Unduh 1 File Modul Cetak Siswa (Semua 8 Mapel, Maks 2 Hal/Mapel)"
+          >
+            <Printer className="w-4 h-4" />
+            <span>Unduh Modul Cetak Siswa</span>
           </button>
           <button
             type="button"

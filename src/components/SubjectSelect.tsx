@@ -1,6 +1,8 @@
 import React, { useEffect, useState } from 'react';
-import { BookOpen, Clock, Play, RotateCcw, UserCog, Zap } from 'lucide-react';
+import { BookOpen, CheckCircle2, Clock, Download, Play, Printer, RotateCcw, UserCog, Zap } from 'lucide-react';
 import { SUBJECTS } from '../content/subjects.ts';
+import { MATERI_INTI_LIST } from '../content/materiInti.ts';
+import { downloadCompletePrintModule } from '../utils/printModuleGenerator.ts';
 import type { BlockAccent, ExamDraft, ExamMode, StudentProfile, SubjectId } from '../types.ts';
 import { soundEngine } from '../utils/soundAndSpeech.ts';
 
@@ -149,6 +151,36 @@ export const SubjectSelect: React.FC<SubjectSelectProps> = ({
           </div>
         </div>
       )}
+
+      {/* Quick Preparation & Printable Study Module Banner */}
+      <div className="mc-card bg-[#EFF6FF] border-3 border-[#0284C7] p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div className="flex items-center gap-2.5">
+          <BookOpen className="w-5 h-5 text-[#0284C7] shrink-0" />
+          <div>
+            <p className="font-pixel text-xs sm:text-sm text-[#074366]">
+              PERSIAPKAN DIRI SEBELUM SIMULASI SAS
+            </p>
+            <p className="text-xs text-[#2D332B] mt-0.5">
+              Tersedia rangkuman materi standar Kemendikbud &amp; modul siap cetak A4 (maksimal 2 halaman per mapel).
+            </p>
+          </div>
+        </div>
+
+        <div className="flex items-center gap-2 shrink-0">
+          <button
+            type="button"
+            onClick={() => {
+              soundEngine.playBlockClick();
+              downloadCompletePrintModule(MATERI_INTI_LIST, SUBJECTS);
+            }}
+            className="mc-btn mc-btn-diamond px-3 py-1.5 text-xs flex items-center gap-1.5"
+            title="Unduh 1 File Modul Cetak Lengkap 8 Mapel (16 Halaman)"
+          >
+            <Printer className="w-3.5 h-3.5" />
+            <span>Unduh Modul Cetak (1 File)</span>
+          </button>
+        </div>
+      </div>
 
       {/* 8 Subject Grid */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
