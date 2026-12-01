@@ -4,7 +4,7 @@ import type { StudyGuide, SubjectId, SubjectMeta } from '../types.ts';
  * High-Precision Print Module Generator for Bimbingan Belajar MauPintar
  * Generates an official, publication-grade, self-contained printable document
  * Strictly laid out to MAXIMUM 2 PAGES PER SUBJECT (A4 Portrait).
- * Total for 8 subjects = 16 pages.
+ * Total for 10 subjects = 20 pages.
  */
 
 // Helper to escape HTML safely
@@ -45,10 +45,10 @@ export const SUBJECT_SAS_MAPPING: Record<
     page1Headers: ['No. Soal SAS', 'Materi & Konsep Baku', 'Kaidah / Ciri Penting Menurut Kemendikbud & KBBI'],
     page1Rows: [
       ['Soal 1–4', 'Mimik Wajah & Mengenal Perasaan', 'Senang: senyum melengkung & mata berbinar. Malu: menunduk & pipi memerah. Terkejut: mata membelalak & mulut terbuka bulat.'],
-      ['Soal 2', 'Makna Mengalah (KBBI)', 'Mengaku kalah atau sengaja tidak mempertahankan keinginan agar tidak bertengkar demi menjaga kerukunan keluarga.'],
+      ['Soal 2', 'Teks "Mimi Marah" & Mengalah (KBBI)', 'Mengaku kalah atau sengaja tidak mempertahankan keinginan agar tidak bertengkar demi kerukunan bersama.'],
       ['Soal 5', 'Karya Sastra Puisi Anak', 'Karangan tersusun atas bait-bait indah berirama, dibaca dengan intonasi dan mimik yang sesuai isi puisi.'],
       ['Soal 6–8', 'EYD V: Huruf Kapital & Tanda Baca', 'Kapital untuk awal kalimat, nama diri orang (Wulan), hari (Senin), dan kota (Sidoarjo). Tanda koma (,) sebelum kata "dan" pada perincian > 2 benda.'],
-      ['Soal 9–10', 'Posisi Membaca Sehat', 'Duduk tegak, pencahayaan cukup terang, jarak buku ke mata minimal 30 cm agar mata tidak lelah dan tulang punggung sehat.'],
+      ['Soal 9–10', 'Teks "Kacamata Kadek" & Jarak Baca', 'Taati saran dokter memakai kacamata; duduk tegak, cahaya cukup terang, jarak buku ke mata minimal 30 cm.'],
       ['Soal 11–12', 'Aturan 20-20-20 & Pengertian Gawai', 'Tiap 20 menit menatap gawai, istirahatkan mata melihat objek 20 kaki (6 meter) selama 20 detik. Gawai = peranti elektronik praktis (ponsel, laptop, tablet).'],
       ['Soal 13', 'Membaca Grafik Batang Tegak', 'Tinggi batang = jumlah data. Selisih = data tertinggi dikurangi data terendah (Jeruk 12 - Pisang 5 = 7 siswa).'],
       ['Soal 14–15', 'Analisis Pola Kalimat S-P-O-K', 'Subjek (Pelaku: Wulan), Predikat (Kata kerja: memakan), Objek (Sasaran: pepaya manis), Keterangan Tempat (di teras), Waktu (pada pagi hari).'],
@@ -60,9 +60,10 @@ export const SUBJECT_SAS_MAPPING: Record<
       ['Soal 19–20', 'Lampu Lalu Lintas & Kalimat Larangan', 'Lampu kendaraan merah = kendaraan berhenti total, pejalan kaki aman melangkah. Kalimat larangan diawali "Jangan" / "Dilarang" diakhiri tanda seru (!).'],
       ['Soal 21–23', 'Kata Depan "di" vs Awalan "di-"', 'Dipisah jika penunjuk tempat (di lemari, di sekolah, di teras). Digabung jika kata kerja pasif (disimpan, dimakan, dibantu, dipilin).'],
       ['Soal 24–25', 'Silsilah Keluarga Inti & Besar', 'Keluarga inti: ayah, ibu, anak (anak tertua = sulung, anak termuda = bungsu). Keluarga besar: keluarga inti + kakek, nenek, paman, bibi.'],
-      ['Soal 26–27', 'Budaya Noken Khas Papua', 'Tas rajut tradisional Papua dari serat kulit kayu pohon genemo (melinjo), dipilin dengan tangan, disangkutkan di dahi/kepala.'],
-      ['Soal 28–29', 'Mengubah Kalimat Aktif ke Pasif', 'Tukar posisi Objek ke depan menjadi Subjek. Predikat "me-" diubah menjadi "di-". Contoh: Mama memilin serat -> Serat dipilin oleh Mama.'],
-      ['Soal 30', 'Membaca Tabel Jadwal Piket', 'Temukan pertemuan baris mendatar (nama anggota keluarga) dan kolom tegak (hari/tugas) untuk menemukan tugas yang tepat.'],
+      ['Soal 26–27', 'Teks "Noken Kebanggaan Kami"', 'Alex memakai noken kuning buatan mendiang neneknya. Tas rajut Papua dari serat kulit kayu pohon genemo, dipilin tangan, disangkutkan di kepala/dahi.'],
+      ['Soal 28', 'Membaca Tabel Jadwal Piket', 'Temukan pertemuan baris mendatar (nama anggota keluarga) dan kolom tegak (hari/tugas) untuk menemukan tugas yang tepat.'],
+      ['Soal 29', 'Mengubah Kalimat Aktif ke Pasif', 'Tukar posisi Objek ke depan menjadi Subjek. Predikat "me-" diubah menjadi "di-". Contoh: Mama memilin serat -> Serat dipilin oleh Mama.'],
+      ['Soal 30', 'Membedakan Fakta dan Opini', 'Fakta = kenyataan terbukti nyata ("Noken dibuat dari kulit kayu"). Opini = pendapat subyektif pribadi ("Menurut Alex noken itu sangat bagus").'],
     ],
     essentialMnemonics: [
       'TRIK KATA "DI": Jika bisa diganti dengan "ke" atau "dari" (di sekolah -> ke sekolah), tulis DIPISAH! Jika kata kerja (dipakai), tulis DIGABUNG!',
@@ -90,10 +91,11 @@ export const SUBJECT_SAS_MAPPING: Record<
     page2Rows: [
       ['Soal 16–18', 'Dolanan Tradhisional & Pirantine', 'Dhakon: papan kayu bolong + wiji kewuk (latih etungan). Egrang: pring dawa mawa pancadan (latih keseimbangan).'],
       ['Soal 19–20', 'Dolanan mawa Tembang & Regu', 'Tembang dolanan: Jamuran lan Cublak-cublak Suweng. Dolanan beregu ing lapangan: Gobag Sodor lan Bentengan.'],
-      ['Soal 21–25', 'Unggah-Ungguh Basa Krama Alus', 'Mangan -> Dhahar. Turu -> Sare. Ngombe -> Ngunjuk. Lunga -> Tindak. Mulih -> Kondur. Lara -> Gerah. Tuku -> Mundhut. Krungu -> Mireng.'],
+      ['Soal 21', 'Aran Anak Kewan (Sato Kewan)', 'Sapi -> Pedhet. Wedhus -> Cempe. Pitik -> Kuthuk. Bebek -> Meri. Jaran -> Belo. Asu -> Kirik. Gajah -> Bledug.'],
+      ['Soal 22–25', 'Unggah-Ungguh Basa Krama Alus', 'Mangan -> Dhahar. Turu -> Sare. Ngombe -> Ngunjuk. Lunga -> Tindak. Mulih -> Kondur. Lara -> Gerah. Tuku -> Mundhut.'],
       ['Soal 26–27', 'Basa Krama Tumrap Wong Tuwa', 'Nalika matur marang bapak, ibu, utawa guru kudu nggunakake Basa Krama Alus minangka tandha pakurmatan.'],
-      ['Soal 28–29', 'Unsur Ukara J-W-L-K', 'Jejer (Pelaku/S), Wasesa (Pagawean/P), Lesan (Barang kang kena pagawean/O), Katrangan (Papan/Wektu/K).'],
-      ['Soal 30', 'Teks Narasi & Nilai Budi Pekerti', 'Dolanan tradhisional nglatih urip guyub rukun, jujur, sportip, lan njaga kasarasan awak bebarengan.'],
+      ['Soal 28', 'Jinis Dongeng: Fabel', 'Dongeng kang paragane sato kewan nanging bisa tata guneman lan nduweni watek kaya manungsa (tuladha: Kancil lan Baya).'],
+      ['Soal 29–30', 'Unsur Ukara J-W-L-K & Amanat', 'Jejer (Pelaku/S), Wasesa (Pagawean/P), Lesan (O), Katrangan (K). Amanat = pesen moral becik kang diandharake pangripta.'],
     ],
     essentialMnemonics: [
       'TRIK SWARA "A": Yen unine kaya /o/ (sapa, sega, desa) = JEJEG. Yen unine rata /a/ (bapak, anak) = MIRING.',
@@ -113,12 +115,14 @@ export const SUBJECT_SAS_MAPPING: Record<
       ['Soal 4–7', '6 Huruf Pemutus (Hanya Sambung Kanan)', 'Huruf yang TIDAK BISA disambung ke huruf kirinya: Alif (ا), Dal (د), Dzal (ذ), Ra (ر), Zai (ز), Wau (و). Diserap: A-Da-Dza-Ra-Za-Wa.'],
       ['Soal 8–10', 'Bentuk Huruf di Awal, Tengah, Akhir', 'Huruf Mim di tengah (ـمـ), Kaf di tengah (ـكـ), Ba di awal (بـ), Ha kecil di tengah (ـحـ). Huruf Tha (ط) dan Zha (ظ) bentuknya tetap utuh.'],
       ['Soal 11–12', 'Bentuk Penulisan Hamzah (ء)', 'Ditulis sendiri (ء), di atas/bawah Alif (أ / إ), di atas Ya tanpa titik (ئـ), atau di atas Wau (ؤ).'],
-      ['Soal 13–15', 'Mengurai & Merangkai Kata', 'Mengurai: كِتَابٌ -> كِ + تَ + ا + بٌ. Merangkai: عَ + بْ + دُ + هُ -> عَبْدُهُ (huruf Dal terputus dari Ha).'],
+      ['Soal 13–14', 'Mengurai Kata Arab ke Huruf Lepas', 'Mengurai: كِتَابٌ -> كِ + تَ + ا + بٌ (4 huruf) | أَحْسَنَ -> أَ + حْ + سَ + نَ (4 huruf lepas).'],
+      ['Soal 15', 'Tanda Baca Harakat Tanwin', 'Fathatain (ـً) = -an (كِتَابًا). Kasratain (ـٍ) = -in (كِتَابٍ). Dammatain (ـٌ) = -un (كِتَابٌ). Menghasilkan bunyi vokal diakhiri "-n".'],
     ],
-    page2TableTitle: 'Tabel Tanda Baca, Surah Al-Fatihah & Surah Al-Ikhlas (Bab 2–4)',
-    page2Headers: ['No. Soal SAS', 'Surah & Tanda Baca', 'Transliterasi Baku Kemenag RI & Makna Tauhid'],
+    page2TableTitle: 'Tabel Angka Arab, Rangkaian Kata & Surah Al-Qur’an (Bab 2–4)',
+    page2Headers: ['No. Soal SAS', 'Topik SAS BTQ', 'Transliterasi Baku Kemenag RI, Kaidah & Makna Tauhid'],
     page2Rows: [
-      ['Soal 16–17', 'Harakat, Sukun & Tasydid', 'Fathah (ـَ a), Kasrah (ـِ i), Dammah (ـُ u). Sukun (ـْ) tanda mati: يُوَسْوِسُ. Tasydid (ـّ) dobel/tekan: وَتَبَّ.'],
+      ['Soal 16', 'Mengenal Angka Arab Dasar (١–١٠)', '١=1, ٢=2, ٣=3, ٤=4, ٥=5, ٦=6, ٧=7, ٨=8, ٩=9, ١٠=10. Angka ٣ = 3 dan ٧ = 7.'],
+      ['Soal 17', 'Merangkai Huruf Arab Menjadi Kata', 'Merangkai: عَ + بْ + دُ + هُ -> عَبْدُهُ (Dal putus dari Ha) | جَ + نَّ + ةً -> جَنَّةً.'],
       ['Soal 18–19', 'Mad Thabi’i (Panjang 2 Harakat)', 'Fathah + Alif (ـَ ا), Kasrah + Ya sukun (ـِ يْ), Dammah + Wau sukun (ـُ وْ). Contoh: مُسْتَقِيْمٌ dan أَبَابِيْلَ.'],
       ['Soal 20–22', 'Identitas Surah Al-Fatihah', 'Surah ke-1, Makkiyah, 7 ayat (Basmalah = ayat 1). Nama lain: Ummul Qur’an (Induk Al-Qur’an) & As-Sab’ul Matsani (7 ayat berulang dalam salat).'],
       ['Soal 23–25', 'Ayat & Arti Surah Al-Fatihah', 'Ayat 2: Segala puji bagi Allah, Tuhan seluruh alam. Ayat 4: Maaliki yaumid-diin = Pemilik hari pembalasan. Ayat 5: Iyyaaka na’budu... = Hanya kepada-Mu kami menyembah & mohon tolong.'],
@@ -144,7 +148,8 @@ export const SUBJECT_SAS_MAPPING: Record<
       ['Soal 6–8', 'Nilai Tempat Puluhan & Satuan', 'Pada bilangan 42: angka 4 menempati puluhan (nilai 40); angka 2 menempati satuan (nilai 2). Bentuk panjang: 39 = 3 puluhan + 9 satuan = 30 + 9.'],
       ['Soal 9–10', 'Membandingkan Bilangan (>, <, =)', 'Bandingkan angka puluhan terlebih dahulu. Jika sama, bandingkan satuan. Contoh: 45 > 42 (karena 5 > 2); 28 < 34 (karena 2 < 3).'],
       ['Soal 11–12', 'Mengurutkan Bilangan', 'Urut maju (+1 tiap langkah): 35, 36, 37, 38. Urut dari terbesar: pilih puluhan terbesar dulu (41, 39, 27, 23).'],
-      ['Soal 13–15', 'Penjumlahan & Pasangan 10', 'Hitung maju dari bilangan terbesar: 12 + 6 = 18; 9 + 8 = 17. Pasangan bilangan 10 (number bonds): 4 pasangannya 6 karena 4 + 6 = 10.'],
+      ['Soal 13–14', 'Penjumlahan & Pasangan 10', 'Hitung maju dari bilangan terbesar: 12 + 6 = 18; 9 + 8 = 17. Pasangan bilangan 10 (number bonds): 4 pasangannya 6 karena 4 + 6 = 10.'],
+      ['Soal 15', 'Operasi Bersusun Puluhan-Satuan', 'Sejajarkan satuan lurus satuan dan puluhan lurus puluhan, hitung mulai dari digit satuan paling kanan (24 + 15 = 39 poin).'],
     ],
     page2TableTitle: 'Tabel Bangun Datar, Bangun Ruang, Posisi & Pola (Bab 2–4)',
     page2Headers: ['No. Soal SAS', 'Geometri & Aljabar Pola', 'Sifat Bangun, Ciri Ruang 3D & Langkah Pola Berulang'],
@@ -201,7 +206,7 @@ export const SUBJECT_SAS_MAPPING: Record<
     page1TableTitle: 'Tabel Pola Tiga Gerak Dasar: Lokomotor, Nonlokomotor & Manipulatif (Unit 1–3)',
     page1Headers: ['No. Soal SAS', 'Klasifikasi Pola Gerak', 'Definisi, Ciri Khas & Contoh Nyata dalam Pembelajaran PJOK'],
     page1Rows: [
-      ['Soal 1–5', 'Gerak Lokomotor (Berpindah Tempat)', 'Gerakan seluruh tubuh berpindah dari titik A ke titik B: berjalan, berlari cepat, melompat (tumpuan 1 kaki), meloncat (tumpuan 2 kaki), merangkak bawah rintangan.'],
+      ['Soal 1–5', 'Gerak Lokomotor (Berpindah Tempat)', 'Melompat = tumpuan 1 KAKI; Meloncat = tumpuan 2 KAKI bersama-sama. Berjalan jinjit, lari cepat & zig-zag, merangkak di bawah palang rintangan.'],
       ['Soal 6–10', 'Gerak Nonlokomotor (Di Tempat)', 'Gerakan anggota tubuh tanpa berpindah posisi: mengayun lengan pemanasan, meliukkan badan ke kanan-kiri, membungkuk, memutar kepala, sikap patung seimbang.'],
       ['Soal 11–15', 'Gerak Manipulatif (Memakai Alat/Bola)', 'Keterampilan memainkan atau mengendalikan benda/objek: melempar bola sasaran kaleng, menangkap bola melambung, menendang bola ke gawang, memukul bola kasti.'],
     ],
@@ -231,7 +236,7 @@ export const SUBJECT_SAS_MAPPING: Record<
     page1Rows: [
       ['Soal 1–4', 'Aturan di Lingkungan Keluarga', 'Aturan rumah berlaku bagi SELURUH anggota keluarga (ayah, ibu, kakak, adik). Merapikan tempat tidur, melipat selimut, merapikan mainan setelah dipakai.'],
       ['Soal 5–6', 'Sopan Santun & Aturan Makan/Tidur', 'Berpamitan & mencium tangan orang tua sebelum berangkat sekolah. Cuci tangan, berdoa & duduk tenang saat makan. Tidur tepat waktu agar tidak terlambat.'],
-      ['Soal 7–8', 'Akibat Melanggar Aturan Rumah', 'Suasana rumah menjadi berantakan, hidup tidak tertib, dan mudah memicu pertengkaran antaranggota keluarga.'],
+      ['Soal 7–8', 'Aturan Rumah & Tata Tertib Sekolah', 'Di rumah: merapikan mainan sendiri setelah bermain. Di sekolah: tertib belajar di kelas, memperhatikan penjelasan guru, dan mengangkat tangan sebelum bertanya.'],
       ['Soal 9–10', 'Perancang Lambang Garuda Pancasila', 'Dirancang tahun 1950 oleh Sultan Hamid II dari Pontianak, disempurnakan oleh Presiden Ir. Soekarno. Kepala Garuda menoleh ke kanan (kebaikan).'],
       ['Soal 11–12', 'Semboyan Bhinneka Tunggal Ika', 'Tertulis pada pita putih yang dicengkeram kaki Garuda (dari Kitab Sutasoma karya Mpu Tantular): Berbeda-beda tetapi tetap satu jua.'],
       ['Soal 13–15', 'Makna Bulu Garuda (17 Agustus 1945)', 'Masing-masing sayap = 17 helai (tanggal kemerdekaan); Ekor = 8 helai (bulan Agustus); Pangkal ekor = 19 helai & Leher = 45 helai (tahun 1945).'],
@@ -284,6 +289,68 @@ export const SUBJECT_SAS_MAPPING: Record<
       'TRIK DUSSEL vs KOLASE: DUSSEL = Gosok arsir jadi halus · KOLASE = Tempel aneka bahan berbeda tekstur.',
     ],
     officialBookSource: 'Buku Panduan Guru Seni Rupa Kelas 2 SD Kurikulum Merdeka (Kemendikbudristek RI).',
+  },
+
+  'bahasa-inggris': {
+    curriculumCode: 'ENG-K2-SAS1',
+    targetCompetency: 'Elemen Menyimak-Berbicara & Membaca-Memirsa My Next Words Grade 2 (Fase A)',
+    page1TableTitle: 'Tabel Kosakata Buah, Pola Do/Does & Benda Kelas (Unit 1–3 · Soal 1–15)',
+    page1Headers: ['No. Soal SAS', 'Materi & Unit My Next Words', 'Kosakata Baku, Pola Kalimat & Kunci Jawaban Tepat'],
+    page1Rows: [
+      ['Soal 1–3', 'Unit 1: Fruits & "I like ..."', 'Banana (pisang), orange (jeruk), snakefruit (salak), watermelon (semangka), strawberry (stroberi). "I like banana." = menyatakan kesukaan.'],
+      ['Soal 4–5', 'Unit 1: Asking "Do you like...?"', 'Tanya: "Do you like an apple, Made?" Jawab Ya: "Yes, I do." Jawab Tidak: "No, I don’t. I like mango." (don’t = do not).'],
+      ['Soal 6–8', 'Unit 2: He/She Likes (+ -s)', 'Subjek tunggal orang ketiga memakai akhiran -s: "My father likes watermelon." / "She likes grapes and pears."'],
+      ['Soal 9–10', 'Unit 2: Does / Doesn’t Like', 'Negatif: "My brother doesn’t like durian." Tanya Does: Grandfather -> "Yes, he does." Grandmother -> "No, she doesn’t."'],
+      ['Soal 11–13', 'Unit 3: Classroom & There is/are', 'Ruler (penggaris), eraser (penghapus), sharpener (rautan), whiteboard. 1 benda = "There is"; >1 benda = "There are four rulers".'],
+      ['Soal 14–15', 'Unit 3: Reading Classroom Text', 'Cupboard (lemari), bookshelf (rak buku), twelve chairs (12 kursi), six tables (6 meja), map on the wall (peta di dinding).'],
+    ],
+    page2TableTitle: 'Tabel Angka 11–20, Prepositions & My Family (Unit 4–6 · Soal 16–30)',
+    page2Headers: ['No. Soal SAS', 'Topik Grammar & Bacaan', 'Aturan Penggunaan & Makna Kosakata Buku Paket'],
+    page2Rows: [
+      ['Soal 16–18', 'Unit 4: Numbers 11–20', '11 eleven, 12 twelve, 13 thirteen, 14 fourteen, 15 fifteen, 16 sixteen, 17 seventeen, 18 eighteen, 19 nineteen, 20 twenty.'],
+      ['Soal 19–20', 'Unit 4: Counting & "How many"', 'Eleven (11) + nine (9) = twenty (20). Menanyakan jumlah benda dapat dihitung memakai kata tanya "How many ... are there?".'],
+      ['Soal 21–23', 'Unit 5: Prepositions of Place', 'Under = di bawah (under the chair); On = di atas meja (on the study table); In = di dalam; Beside = Next to = di samping.'],
+      ['Soal 24–25', 'Unit 5: In vs On (Bag & Wall)', 'Di dalam tas = "in the bag". Menempel di permukaan dinding kelas = "on the wall" (put the map on the wall).'],
+      ['Soal 26–27', 'Unit 6: Aisyah’s Family Text', 'Father Mr. Ahmad = teacher (guru). Mother Mrs. Fatimah = housewife (ibu rumah tangga). Sister Cici = smart (pintar) and cute (lucu).'],
+      ['Soal 28–30', 'Unit 6: Pronouns & Greetings', 'Laki-laki: He / His. Perempuan: She / Her ("Her name is Mrs. Maria"). Pukul 07.00 pagi menyapa guru: "Good morning, Ma’am".'],
+    ],
+    essentialMnemonics: [
+      'TRIK DO vs DOES: I / You -> Do / Don’t (like). He / She / Father / Mother -> Does / Doesn’t (likes + s pada kalimat positif!).',
+      'TRIK THERE IS vs ARE: Satu benda (a/one) = There IS. Banyak benda (twelve/seventeen + s) = There ARE.',
+      'TRIK LETAK BENDA: IN = di dalam wadah · ON = menempel permukaan/dinding · UNDER = di kolong · BESIDE = next to (di sebelah).',
+    ],
+    officialBookSource: 'Buku Siswa Bahasa Inggris "My Next Words Grade 2" SD/MI (Kemendikbudristek RI).',
+  },
+
+  'seni-musik': {
+    curriculumCode: 'SM-K2-SAS1',
+    targetCompetency: 'Mengalami, Menciptakan, Merefleksikan & Berpikir Artistik Musik (Fase A)',
+    page1TableTitle: 'Tabel Sumber Bunyi, Unsur Nada & Pola Birama Musik (Unit 1 & 2 · Soal 1–15)',
+    page1Headers: ['No. Soal SAS', 'Unsur Musik & Ritme', 'Definisi Baku, Eksperimen Kelas & Ciri Khas Suara'],
+    page1Rows: [
+      ['Soal 1–3', 'Bunyi Alam vs Bunyi Buatan', 'Alam: angin, gemericik air, ombak, guntur, kicau burung. Buatan: peluit polisi, klakson, bel listrik, tepuk tangan.'],
+      ['Soal 4', 'Warna Bunyi (Timbre)', 'Ciri khas pembeda kualitas suara tiap orang (Wulan vs David) atau antaralat musik walau menyanyikan nada yang sama.'],
+      ['Soal 5–6', 'Body Percussion & Media Bekas', 'Musik tubuh: tepuk tangan, hentak kaki, jentik jari. Botol plastik diisi beras/jagung lalu digoyang menirukan alat musik marakas.'],
+      ['Soal 7–8', 'Eksperimen Gelas Air & Nada', 'Gelas berisi SEDIKIT air bergetar paling cepat sehingga nadanya paling TINGGI. Nada = getaran teratur; Desah = tak teratur.'],
+      ['Soal 9–10', 'Pitch (Tinggi Nada) & Dinamika', 'Suara kucing nyaring = nada tinggi; suara sapi berat = nada rendah. Dinamika = keras dan lembutnya bunyi/suara dalam lagu.'],
+      ['Soal 11–15', 'Ketukan, Tempo & Birama', 'Ketukan (beat) = detak ajeg konstan. Tempo = cepat lambat lagu. Birama: 2/4 (2 ketuk), 3/4 (3 ketuk: Burung Kakatua), 4/4 (4 ketuk: Balonku).'],
+    ],
+    page2TableTitle: 'Tabel Alat Musik, Notasi Angka & Ansambel Lagu (Unit 3 & 4 · Soal 16–30)',
+    page2Headers: ['No. Soal SAS', 'Instrumen, Notasi & Lagu', 'Klasifikasi Alat, Tangga Nada & Apresiasi Pertunjukan'],
+    page2Rows: [
+      ['Soal 16', 'Melanjutkan Pola Irama', 'Satu kelompok inti berulang (PROK-prok-DUK): setelah selesai 1 putaran DUK, ulang kembali dari awal (PROK-prok).'],
+      ['Soal 17–20', 'Alat Musik Ritmis vs Melodis', 'Ritmis (ketukan): kendang, rebana, marakas (digoyang), triangle (dipukul). Melodis (bernada): pianika, rekorder, angklung (bambu Jabar).'],
+      ['Soal 21–22', 'Notasi Angka 1–7 & Tanda Titik', 'Urutan: 1(do) 2(re) 3(mi) 4(fa) 5(sol) 6(la) 7(si). Not 1-3-5 = do-mi-sol. Titik di kanan not ("5 .") memanjangkan nada.'],
+      ['Soal 23–24', 'Pencipta Lagu Wajib & Anak', 'W.R. Supratman = Indonesia Raya (sikap tegak). Ibu Sud = Tik-Tik Bunyi Hujan & Naik-Naik ke Puncak Gunung (pemandangan cemara).'],
+      ['Soal 25', 'Lagu Daerah Jawa Timur', 'Lagu daerah Jawa Timur: "Rek Ayo Rek" (Surabaya) & "Tanduk Majeng" (Madura). Apuse = Papua; Soleram = Riau.'],
+      ['Soal 27–30', 'Ansambel, Artikulasi & Apresiasi', 'Ansambel = main musik berkelompok dengan kompak & saling mendengar. Artikulasi = kejelasan vokal a-i-u-e-o. Apresiasi = tepuk tangan & pujian sopan.'],
+    ],
+    essentialMnemonics: [
+      'TRIK GELAS AIR: Air SEDIKIT = getar cepat = Nada TINGGI · Air PENUH = Nada RENDAH.',
+      'TRIK BIRAMA: 2/4 = 1-2 · 3/4 = 1-2-3 (Burung Kakatua) · 4/4 = 1-2-3-4 (Indonesia Raya & Balonku).',
+      'TRIK ALAT MUSIK: Bisa main lagu do-re-mi = MELODIS (Pianika, Rekorder, Angklung). Pengatur ketukan = RITMIS (Marakas, Kendang, Triangle).',
+    ],
+    officialBookSource: 'Buku Panduan Guru Seni Musik Kelas 2 SD Kurikulum Merdeka (Kemendikbudristek RI).',
   },
 };
 
@@ -536,7 +603,7 @@ export function generateFullPrintModuleHtml(
 
   const title = singleSubjectId
     ? `Modul_Materi_SAS_${singleSubjectId.toUpperCase()}_Kelas2_SD_MauPintar`
-    : `Buku_Modul_Lengkap_Materi_SAS_8Mapel_Kelas2_SD_MauPintar`;
+    : `Buku_Modul_Lengkap_Materi_SAS_${filteredGuides.length}Mapel_Kelas2_SD_MauPintar`;
 
   return `<!DOCTYPE html>
 <html lang="id">
@@ -1023,7 +1090,7 @@ export function downloadCompletePrintModule(
   const htmlContent = generateFullPrintModuleHtml(guides, subjects);
   const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
   const filename =
-    customFilename || 'Buku_Modul_Lengkap_Materi_SAS_8Mapel_Kelas2_SD_MauPintar.html';
+    customFilename || `Buku_Modul_Lengkap_Materi_SAS_${guides.length}Mapel_Kelas2_SD_MauPintar.html`;
 
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');

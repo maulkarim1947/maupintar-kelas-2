@@ -28,6 +28,7 @@ import {
   shareCertificateToDevice,
 } from '../utils/certificateGenerator.ts';
 import { soundEngine } from '../utils/soundAndSpeech.ts';
+import { QuestionVisuals } from './QuestionVisuals.tsx';
 
 interface ExamResultViewProps {
   result: ExamResultRecord;
@@ -572,9 +573,11 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
                     )}
                   </div>
 
-                  <p className="text-sm sm:text-base text-[#1E241E] font-medium leading-relaxed">
+                  <p className="text-sm sm:text-base text-[#1E241E] font-medium leading-relaxed whitespace-pre-line">
                     {q.prompt}
                   </p>
+
+                  <QuestionVisuals prompt={q.prompt} table={q.table} compact />
 
                   <div className="text-xs sm:text-sm space-y-1 bg-[#FAF7F0] p-3 border-2 border-[#D6D2C8]">
                     <p>

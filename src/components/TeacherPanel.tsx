@@ -42,6 +42,7 @@ import {
   type SpreadsheetInfo,
 } from '../utils/googleWorkspace.ts';
 import { soundEngine } from '../utils/soundAndSpeech.ts';
+import { QuestionVisuals } from './QuestionVisuals.tsx';
 
 const TEACHER_AVATAR = '/src/assets/images/minecraft_teacher_avatar_1795923552511.jpg';
 
@@ -721,7 +722,7 @@ export const TeacherPanel: React.FC = () => {
               downloadCompletePrintModule(MATERI_INTI_LIST, SUBJECTS);
             }}
             className="mc-btn mc-btn-emerald px-3.5 py-2 text-xs sm:text-sm flex items-center gap-1.5"
-            title="Unduh 1 File Modul Cetak Siswa (Semua 8 Mapel, Maks 2 Hal/Mapel)"
+            title={`Unduh 1 File Modul Cetak Siswa (Semua ${SUBJECTS.length} Mapel, Maks 2 Hal/Mapel)`}
           >
             <Printer className="w-4 h-4" />
             <span>Unduh Modul Cetak Siswa</span>
@@ -870,7 +871,7 @@ export const TeacherPanel: React.FC = () => {
             onChange={(e) => setSubjectFilter(e.target.value as 'all' | SubjectId)}
             className="w-full px-3 py-2 text-sm bg-white border-2 border-[#3B4239]"
           >
-            <option value="all">Semua 8 Mapel</option>
+            <option value="all">Semua {SUBJECTS.length} Mapel</option>
             {SUBJECTS.map((s) => (
               <option key={s.id} value={s.id}>
                 {s.name}
@@ -1279,9 +1280,10 @@ export const TeacherPanel: React.FC = () => {
                         Kunci: {q.correctIndex === 0 ? 'A' : q.correctIndex === 1 ? 'B' : q.correctIndex === 2 ? 'C' : 'D'}. {correctText}
                       </span>
                     </div>
-                    <p className="text-sm font-semibold text-[#1E241E] leading-relaxed">
+                    <p className="text-sm font-semibold text-[#1E241E] leading-relaxed whitespace-pre-line">
                       {q.prompt}
                     </p>
+                    <QuestionVisuals prompt={q.prompt} table={q.table} compact />
                     <div className="text-xs space-y-1 pl-3 border-l-3 border-[#0284C7]">
                       <p className="font-bold text-[#4A5248]">Pilihan Jawaban:</p>
                       <ul className="list-disc pl-4 space-y-0.5 text-[#1E241E]">

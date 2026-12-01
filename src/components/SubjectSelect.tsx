@@ -58,7 +58,7 @@ export const SubjectSelect: React.FC<SubjectSelectProps> = ({
             Halo, {student.name}!
           </h1>
           <p className="text-sm text-[#4A5248] mt-1">
-            Pilih mode ujian lalu klik salah satu dari 8 mata pelajaran SAS Ganjil Kelas 2.
+            Pilih mode ujian lalu klik salah satu dari {SUBJECTS.length} mata pelajaran SAS Ganjil Kelas 2.
           </p>
         </div>
 
@@ -174,7 +174,7 @@ export const SubjectSelect: React.FC<SubjectSelectProps> = ({
               downloadCompletePrintModule(MATERI_INTI_LIST, SUBJECTS);
             }}
             className="mc-btn mc-btn-diamond px-3 py-1.5 text-xs flex items-center gap-1.5"
-            title="Unduh 1 File Modul Cetak Lengkap 8 Mapel (16 Halaman)"
+            title={`Unduh 1 File Modul Cetak Lengkap ${SUBJECTS.length} Mapel (${SUBJECTS.length * 2} Halaman)`}
           >
             <Printer className="w-3.5 h-3.5" />
             <span>Unduh Modul Cetak (1 File)</span>
@@ -182,14 +182,14 @@ export const SubjectSelect: React.FC<SubjectSelectProps> = ({
         </div>
       </div>
 
-      {/* 8 Subject Grid */}
+      {/* Subject Grid */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
         {SUBJECTS.map((subj, idx) => (
           <div key={subj.id} className="mc-card flex flex-col justify-between overflow-hidden">
             <div>
               <div className={`px-4 py-3 border-b-3 ${ACCENT_STYLES[subj.accent]}`}>
                 <p className="text-xs font-bold opacity-90">
-                  Mapel 0{idx + 1} · {subj.questionCount} Bank Soal
+                  Mapel {String(idx + 1).padStart(2, '0')} · {subj.questionCount} Bank Soal
                 </p>
                 <h3 className="font-pixel text-base leading-snug mt-0.5">{subj.name}</h3>
               </div>

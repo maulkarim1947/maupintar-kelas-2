@@ -20,11 +20,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pai",
     "prompt": "Nama Surah An-Nas diambil dari kata terakhir pada ayat pertama hingga ayat keenam surah tersebut. Secara bahasa Arab, kata \"An-Nas\" memiliki arti ....",
     "options": [
-      "manusia yang diciptakan oleh Allah Swt.",
       "waktu subuh yang terang benderang",
+      "manusia yang diciptakan oleh Allah Swt.",
       "nikmat yang banyak diberikan Allah"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Secara bahasa, An-Nas berarti manusia."
   },
   {
@@ -33,11 +33,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pai",
     "prompt": "Perhatikan bacaan ayat keempat dari Surah An-Nas berikut: \"Min syarril-waswaasil-khannaas\". Ayat tersebut mengajarkan agar kita berlindung kepada Allah Swt. dari kejahatan bisikan setan yang selalu ....",
     "options": [
-      "bersembunyi dan membisikkan kejahatan ke dada",
       "mengajak manusia berbuat kebaikan dan sedekah",
-      "mengingatkan manusia untuk segera menunaikan salat"
+      "mengingatkan manusia untuk segera menunaikan salat",
+      "bersembunyi dan membisikkan kejahatan ke dada"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Ayat ke-4 Surah An-Nas berbunyi 'Min syarril-waswaasil-khannaas', yang artinya dari kejahatan (bisikan) setan yang bersembunyi."
   },
   {
@@ -59,11 +59,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pai",
     "prompt": "Ketika membaca Al-Qur'an setiap hari, seorang muslim harus memperhatikan makharijul huruf agar pelafalan setiap huruf tepat dan tidak mengubah arti ayat. Jika kita mengucapkan huruf Ba' (ب) dan huruf Mim (م), tempat keluarnya bunyi kedua huruf tersebut berasal dari ....",
     "options": [
-      "merapatkan kedua bibir (Asy-Syafatain) dengan jelas",
       "pangkal tenggorokan (Al-Halq) bagian paling bawah",
+      "merapatkan kedua bibir (Asy-Syafatain) dengan jelas",
       "ujung lidah yang menyentuh gigi seri atas"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Makhraj huruf Ba' (ب) dan Mim (م) adalah Asy-Syafatain (dua bibir)."
   },
   {
@@ -72,11 +72,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pai",
     "prompt": "Dalam ilmu makharijul huruf, huruf-huruf seperti Hamzah (ء), Ha' besar (هـ), 'Ain (ع), dan Ha' kecil (ح) tempat keluarnya bunyi berasal dari saluran ....",
     "options": [
-      "tenggorokan (Al-Halq) dengan pelafalan yang jelas",
       "rongga mulut (Al-Jauf) untuk bacaan panjang",
-      "pangkal hidung (Al-Khaisyum) untuk bacaan dengung"
+      "pangkal hidung (Al-Khaisyum) untuk bacaan dengung",
+      "tenggorokan (Al-Halq) dengan pelafalan yang jelas"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Enam huruf hijaiah (ء، هـ، ع، ح، غ، خ) memiliki makhraj di tenggorokan (Al-Halq)."
   },
   {
@@ -98,11 +98,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pai",
     "prompt": "Allah Swt. memiliki 99 nama yang baik dan indah yang disebut Asmaulhusna. Salah satu Asmaulhusna adalah Al-Hafiiz yang artinya Allah Maha Memelihara seluruh alam semesta. Sikap siswa kelas dua yang meneladani Asmaulhusna Al-Hafiiz dalam kehidupan sehari-hari adalah ....",
     "options": [
-      "menyiram tanaman dan menjaga kebersihan lingkungan sekolah",
       "membiarkan sampah berserakan di dalam ruang kelas",
+      "menyiram tanaman dan menjaga kebersihan lingkungan sekolah",
       "mencoret-coret tembok pagar sekolah dengan cat semprot"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Al-Hafiiz artinya Maha Memelihara, diteladani dengan menyiram tanaman dan menjaga kebersihan."
   },
   {
@@ -111,11 +111,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pai",
     "prompt": "Bukti nyata bahwa Allah Swt. memiliki sifat Al-Hafiiz (Maha Memelihara) di alam semesta ini dapat kita saksikan melalui keteraturan ciptaan-Nya, yaitu ....",
     "options": [
-      "matahari, bulan, dan bumi beredar teratur tanpa bertabrakan",
-      "manusia dapat menciptakan gunung dan lautan",
-      "tumbuhan hidup subur tanpa air dan cahaya"
+      "manusia dapat menciptakan gunung tinggi dan lautan",
+      "tumbuhan dapat hidup subur tanpa air serta cahaya",
+      "matahari, bulan, dan bumi beredar teratur di orbit"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Peredaran matahari, bulan, dan bumi yang teratur tanpa bertabrakan membuktikan Allah Al-Hafiiz (Maha Memelihara alam semesta)."
   },
   {
@@ -135,14 +135,44 @@ export const QUESTIONS_PART_2: Question[] = [
     "id": "pai-11",
     "number": 11,
     "subjectId": "pai",
-    "prompt": "Saat mengikuti ulangan harian di kelas, Zaki tidak menyontek meskipun Ibu Guru sedang keluar ruangan sebentar. Zaki yakin bahwa Allah Swt. selalu melihat dan mengetahui segala perbuatan manusia baik yang tampak maupun tersembunyi. Keyakinan Zaki tersebut sesuai dengan Asmaulhusna ....",
+    "prompt": "Perhatikan tabel empat Asmaulhusna yang dipelajari pada Bab 2 PAI Kelas 2 berikut ini! Saat ulangan harian, Zaki tidak menyontek meskipun guru keluar ruangan sebentar karena yakin Allah Swt. mengetahui segala perbuatan yang tampak maupun tersembunyi. Asmaulhusna yang tepat untuk mengisi kolom kosong pada tabel adalah ....",
     "options": [
-      "Al-'Aliim yang artinya Allah Maha Mengetahui",
       "Al-Hafiiz yang artinya Allah Maha Memelihara",
+      "Al-'Aliim yang artinya Allah Maha Mengetahui",
       "Al-Waliy yang artinya Allah Maha Melindungi"
     ],
-    "correctIndex": 0,
-    "explanation": "Al-'Aliim artinya Allah Maha Mengetahui segala sesuatu yang tampak maupun tersembunyi."
+    "correctIndex": 1,
+    "explanation": "Al-'Aliim artinya Allah Maha Mengetahui segala sesuatu yang tampak maupun tersembunyi.",
+    "table": {
+      "title": "Tabel Empat Asmaulhusna & Cara Meneladaninya (Kemendikbud Bab 2)",
+      "headers": [
+        "Asmaulhusna",
+        "Arti Bahasa Indonesia",
+        "Contoh Sikap Teladan Siswa"
+      ],
+      "rows": [
+        [
+          "Al-Hafiiz",
+          "Maha Memelihara",
+          "Menyiram tanaman dan menjaga kebersihan"
+        ],
+        [
+          "Al-Waliy",
+          "Maha Melindungi",
+          "Berdoa memohon perlindungan saat hujan lebat"
+        ],
+        [
+          "??? (Baris 3)",
+          "Maha Mengetahui",
+          "Jujur tidak menyontek saat ujian di kelas"
+        ],
+        [
+          "Al-Khabiir",
+          "Maha Teliti",
+          "Memeriksa kembali semua jawaban sebelum kumpul"
+        ]
+      ]
+    }
   },
   {
     "id": "pai-12",
@@ -150,11 +180,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pai",
     "prompt": "Sebelum mengumpulkan lembar jawaban ujian kepada guru, Aisyah memeriksa kembali seluruh jawaban soal dari nomor satu hingga selesai agar tidak ada yang terlewat. Sikap cermat dan teliti yang dilakukan Aisyah tersebut merupakan bentuk meneladani Asmaulhusna ....",
     "options": [
-      "Al-Khabiir yang artinya Allah Maha Teliti",
       "Al-Waliy yang artinya Allah Maha Melindungi",
-      "Al-Hafiiz yang artinya Allah Maha Memelihara"
+      "Al-Hafiiz yang artinya Allah Maha Memelihara",
+      "Al-Khabiir yang artinya Allah Maha Teliti"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Al-Khabiir artinya Allah Maha Teliti, diteladani dengan memeriksa jawaban ujian secara teliti."
   },
   {
@@ -176,11 +206,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pai",
     "prompt": "Di dalam kelas dua terdapat teman yang berbeda suku daerah dan warna kulit. Meskipun berbeda, Rina tetap bermain dan belajar bersama dengan rukun tanpa membeda-bedakan. Sikap Rina tersebut merupakan wujud kasih sayang kepada ....",
     "options": [
-      "teman sebaya di lingkungan sekolah dasar",
       "hewan peliharaan yang ada di rumah",
+      "teman sebaya di lingkungan sekolah dasar",
       "tanaman bunga yang tumbuh di taman"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Bermain rukun tanpa membeda-bedakan wujud kasih sayang kepada teman sebaya."
   },
   {
@@ -189,11 +219,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pai",
     "prompt": "Hasan mendengar kabar bahwa teman sebangkunya sudah dua hari tidak masuk sekolah karena sakit demam. Hasan merasa sedih dan mengajak teman-temannya menjenguk serta mendoakan kesembuhannya. Perilaku Hasan yang ikut merasakan kesedihan orang lain dan tergerak menolong disebut sikap ....",
     "options": [
-      "empati yang tulus kepada sesama manusia",
       "sombong karena merasa tubuhnya paling sehat",
-      "serakah karena ingin mendapat pujian guru"
+      "serakah karena ingin mendapat pujian guru",
+      "empati yang tulus kepada sesama manusia"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Empati adalah ikut merasakan kesedihan orang lain dan tergerak menolong."
   },
   {
@@ -215,11 +245,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pai",
     "prompt": "Salman menemukan sebuah uang kertas sepuluh ribu rupiah terjatuh di halaman masjid sekolah. Tanpa ragu, Salman segera menyerahkan uang tersebut kepada guru piket untuk diumumkan kepada pemiliknya. Manfaat utama yang diperoleh Salman dari sikap jujur tersebut adalah ....",
     "options": [
-      "dipercaya oleh orang lain dan disayang Allah",
       "dijauhi oleh semua teman di ruang kelas",
+      "dipercaya oleh orang lain dan disayang Allah",
       "mendapat teguran keras dari bapak ibu guru"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Manfaat sikap jujur adalah dipercaya orang lain, hati tenang, dan disayang Allah."
   },
   {
@@ -228,11 +258,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pai",
     "prompt": "Setiap tiba waktu salat fardu lima waktu, muazin mengumandangkan seruan azan dari menara masjid dengan suara merdu. Seruan azan tersebut dikumandangkan sebanyak lima kali dalam sehari semalam dengan tujuan utama untuk ....",
     "options": [
-      "memberitahukan bahwa waktu salat fardu telah tiba",
       "menandakan bahwa ibadah salat berjamaah telah selesai",
-      "mengajak warga berkumpul untuk kerja bakti kampung"
+      "mengajak warga berkumpul untuk kerja bakti kampung",
+      "memberitahukan bahwa waktu salat fardu telah tiba"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Azan adalah panggilan pemberitahuan bahwa waktu salat fardu telah masuk."
   },
   {
@@ -254,11 +284,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pai",
     "prompt": "Pada saat mengumandangkan azan Subuh di pagi hari, terdapat tambahan bacaan khusus setelah lafaz \"Hayya 'alal-falah\", yaitu \"Ash-shalatu khairum minan-naum\". Arti dari bacaan khusus azan Subuh tersebut adalah ....",
     "options": [
-      "salat itu lebih baik daripada tidur",
       "marilah kita menuju kemenangan yang besar",
+      "salat itu lebih baik daripada tidur",
       "tidak ada Tuhan selain Allah Swt."
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Ash-shalatu khairum minan-naum artinya salat itu lebih baik daripada tidur."
   },
   {
@@ -267,11 +297,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pai",
     "prompt": "Setelah selesai mengumandangkan azan dan jemaah telah bersiap merapikan saf di dalam masjid, bilal kemudian mengumandangkan seruan iqamah. Perbedaan mendasar antara bacaan azan dan iqamah dalam pelaksanaan salat berjamaah adalah ....",
     "options": [
-      "iqamah menjadi tanda salat akan segera dimulai",
       "iqamah menjadi tanda waktu puasa telah berakhir",
-      "iqamah dikumandangkan setelah salam salat selesai dilaksanakan"
+      "iqamah dikumandangkan setelah salam selesai",
+      "iqamah menjadi tanda salat akan segera dimulai"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Iqamah dikumandangkan sebagai tanda salat berjamaah akan segera dimulai."
   },
   {
@@ -293,25 +323,60 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pai",
     "prompt": "Dalam melaksanakan salat fardu lima waktu, setiap muslim wajib melakukan rukun salat dengan tuma'ninah saat rukuk, i'tidal, sujud, dan duduk di antara dua sujud. Pengertian dari tuma'ninah dalam gerakan salat adalah ....",
     "options": [
+      "bergerak cepat agar salat lekas selesai semua",
       "diam berhenti sejenak dengan tenang dan tertib",
-      "bergerak cepat agar salat lekas selesai dikerjakan",
-      "menoleh ke kanan dan ke kiri saat rukuk"
+      "menoleh ke kanan dan ke kiri saat sedang rukuk"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Tuma'ninah adalah diam berhenti sejenak dengan tenang pada setiap gerakan rukun salat."
   },
   {
     "id": "pai-24",
     "number": 24,
     "subjectId": "pai",
-    "prompt": "Ibadah salat fardu lima waktu yang dikerjakan pada waktu matahari terbenam di ufuk barat hingga hilangnya mega merah dan berjumlah tiga rakaat adalah salat ....",
+    "prompt": "Perhatikan tabel jadwal salat fardu lima waktu sehari semalam (total 17 rakaat) berikut ini! Ibadah salat fardu yang dikerjakan pada waktu matahari terbenam di ufuk barat hingga hilangnya mega merah dan berjumlah 3 rakaat pada kolom kosong tabel adalah ....",
     "options": [
-      "salat Magrib sebanyak tiga rakaat wajib",
       "salat Subuh sebanyak dua rakaat wajib",
-      "salat Asar sebanyak empat rakaat wajib"
+      "salat Asar sebanyak empat rakaat wajib",
+      "salat Magrib sebanyak tiga rakaat wajib"
     ],
-    "correctIndex": 0,
-    "explanation": "Salat Magrib dikerjakan saat matahari terbenam dan berjumlah 3 rakaat."
+    "correctIndex": 2,
+    "explanation": "Salat Magrib dikerjakan saat matahari terbenam dan berjumlah 3 rakaat.",
+    "table": {
+      "title": "Tabel Waktu & Jumlah Rakaat Lima Salat Fardu",
+      "headers": [
+        "Nama Salat Fardu",
+        "Waktu Pelaksanaan",
+        "Jumlah Rakaat"
+      ],
+      "rows": [
+        [
+          "Subuh",
+          "Terbit fajar hingga sebelum terbit matahari",
+          "2 rakaat"
+        ],
+        [
+          "Zuhur",
+          "Matahari tergelincir siang hari",
+          "4 rakaat"
+        ],
+        [
+          "Asar",
+          "Sore hari saat bayangan benda lebih panjang",
+          "4 rakaat"
+        ],
+        [
+          "??? (Baris 4)",
+          "Matahari terbenam hingga hilang mega merah",
+          "3 rakaat"
+        ],
+        [
+          "Isya",
+          "Malam hari hingga menjelang fajar",
+          "4 rakaat"
+        ]
+      ]
+    }
   },
   {
     "id": "pai-25",
@@ -332,11 +397,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pai",
     "prompt": "Karena memiliki keteguhan hati, kesabaran, dan ketabahan yang sangat luar biasa dalam menyampaikan dakwah selama 950 tahun, Nabi Nuh a.s. mendapat gelar istimewa dari Allah Swt. sebagai salah satu dari lima rasul ....",
     "options": [
-      "Rasul Ulul Azmi yang sangat tabah hatinya",
       "Khulafaur Rasyidin sahabat utama Nabi Muhammad saw.",
+      "Rasul Ulul Azmi yang sangat tabah hatinya",
       "Asmaulhusna nama-nama Allah yang sangat indah"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Nabi Nuh a.s. termasuk salah satu dari lima Rasul Ulul Azmi (Nuh a.s., Ibrahim a.s., Musa a.s., Isa a.s., dan Muhammad saw.) karena keteguhan hati dan kesabarannya luar biasa."
   },
   {
@@ -345,11 +410,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pai",
     "prompt": "Meskipun Nabi Nuh a.s. berdakwah dengan penuh kasih sayang dan lemah lembut selama ratusan tahun, sebagian besar kaumnya tetap ingkar dan menolak beriman. Bahkan salah satu putra kandung Nabi Nuh a.s. sendiri ikut membangkang dan menolak naik ke kapal, yaitu bernama ....",
     "options": [
-      "Kan'an yang tenggelam bersama kaum kafir",
       "Ismail yang membantu membangun Ka'bah suci",
-      "Yusuf yang menjadi menteri di negeri Mesir"
+      "Yusuf yang menjadi menteri di negeri Mesir",
+      "Kan'an yang tenggelam bersama kaum kafir"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Putra Nabi Nuh a.s. yang ingkar dan tenggelam saat banjir besar bernama Kan'an."
   },
   {
@@ -371,11 +436,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pai",
     "prompt": "Ketika azab banjir besar datang menenggelamkan negeri kaum Bani Rasib yang durhaka, Allah Swt. menyelamatkan Nabi Nuh a.s., orang-orang yang beriman, serta berbagai jenis hewan berpasangan di dalam bahtera besar karena mereka ....",
     "options": [
-      "beriman dan taat kepada perintah Allah Swt.",
       "memiliki harta kekayaan emas yang sangat banyak",
+      "beriman dan taat kepada perintah Allah Swt.",
       "pandai berenang melintasi lautan yang sangat luas"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Allah menyelamatkan penumpang bahtera karena keimanan dan ketaatan mereka kepada Allah Swt."
   },
   {
@@ -384,11 +449,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pai",
     "prompt": "Dalam kehidupan sehari-hari di sekolah, seorang siswa kelas dua dapat meneladani sikap sabar dari kisah Nabi Nuh a.s. dengan cara ....",
     "options": [
-      "tidak mudah marah saat diejek oleh teman",
       "membalas ejekan teman dengan kata-kata kasar",
-      "menangis keras dan merusak alat tulis teman"
+      "menangis keras dan merusak alat tulis teman",
+      "tidak mudah marah saat diejek oleh teman"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Meneladani kesabaran Nabi Nuh a.s. dilakukan dengan tidak mudah marah saat diejek teman."
   },
   {
@@ -408,27 +473,52 @@ export const QUESTIONS_PART_2: Question[] = [
     "id": "pjok-2",
     "number": 2,
     "subjectId": "pjok",
-    "prompt": "Selain mengayun lengan dan meliukkan badan, contoh gerakan lain yang termasuk ke dalam kelompok gerak dasar nonlokomotor saat melakukan pemanasan adalah ....",
+    "prompt": "Perhatikan tabel pengelompokan tiga pola gerak dasar PJOK Kelas 2 berikut ini! Selain mengayun lengan dan meliukkan badan, contoh gerakan lain yang termasuk gerak dasar nonlokomotor saat pemanasan untuk melengkapi kolom kosong pada tabel adalah ....",
     "options": [
-      "membungkukkan badan dan memutar persendian kepala",
       "berlari cepat mengelilingi lapangan sepak bola",
+      "membungkukkan badan dan memutar persendian kepala",
       "melompat melewati rintangan kardus di halaman"
     ],
-    "correctIndex": 0,
-    "explanation": "Membungkuk dan memutar kepala di tempat juga termasuk gerak nonlokomotor."
+    "correctIndex": 1,
+    "explanation": "Membungkuk dan memutar kepala di tempat juga termasuk gerak nonlokomotor.",
+    "table": {
+      "title": "Tabel Tiga Pola Gerak Dasar PJOK (Kemendikbud)",
+      "headers": [
+        "Jenis Gerak Dasar",
+        "Ciri Utama Gerakan",
+        "Contoh Aktivitas Siswa"
+      ],
+      "rows": [
+        [
+          "Gerak Lokomotor",
+          "Tubuh berpindah tempat",
+          "Berjalan, berlari, dan melompat"
+        ],
+        [
+          "Gerak Nonlokomotor",
+          "Diam di tempat tanpa alat",
+          "Mengayun lengan, meliuk, dan ???"
+        ],
+        [
+          "Gerak Manipulatif",
+          "Memainkan bola atau benda",
+          "Melempar, menangkap, menendang"
+        ]
+      ]
+    }
   },
   {
     "id": "pjok-3",
     "number": 3,
     "subjectId": "pjok",
-    "prompt": "Pada pelajaran gerak dasar lokomotor, siswa kelas dua diajak bermain kejar-kejaran di lapangan rumput sekolah. Mereka berlari dan melompat menghindari kejaran teman secara aktif dari satu sisi ke sisi lain. Ciri utama gerak lokomotor pada permainan tersebut adalah ....",
+    "prompt": "Pak Guru mengajarkan perbedaan dua jenis gerak lokomotor saat melintasi rintangan di lapangan. Gerakan menolakkan tubuh ke depan atas dengan bertumpu menggunakan SATU KAKI disebut melompat, sedangkan menolakkan tubuh dengan bertumpu menggunakan DUA KAKI bersama-sama disebut ....",
     "options": [
-      "tubuh bergerak berpindah dari satu tempat",
-      "tubuh diam mematung pada satu titik",
-      "tubuh memutar lengan tanpa melangkahkan kaki"
+      "meloncat dengan dua kaki tumpuan",
+      "meluncur dengan satu kaki tumpuan",
+      "merangkak dengan dua tangan tumpu"
     ],
     "correctIndex": 0,
-    "explanation": "Gerak lokomotor ditandai dengan perpindahan tubuh dari satu tempat ke tempat lain."
+    "explanation": "Sesuai materi Buku Panduan Guru PJOK Kelas 2, melompat adalah menolak dengan tumpuan satu kaki, sedangkan meloncat adalah menolak dengan tumpuan dua kaki bersama-sama."
   },
   {
     "id": "pjok-4",
@@ -449,11 +539,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pjok",
     "prompt": "Dalam permainan \"Petualang Cilik\", siswa berlari melewati rintangan ban bekas, melompati tali rendah, dan merangkak di bawah palang. Seluruh rangkaian gerakan berpindah posisi dalam permainan Petualang Cilik tersebut melatih gerak dasar ....",
     "options": [
-      "lokomotor yang berpindah dari satu tempat",
       "nonlokomotor yang diam pada satu tempat",
+      "lokomotor yang berpindah dari satu tempat",
       "manipulatif yang memantulkan bola ke lantai"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Berlari, melompat, dan merangkak melewati rintangan adalah gerak lokomotor."
   },
   {
@@ -462,11 +552,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pjok",
     "prompt": "Kelompok Rudi bermain \"Bola Kaleng\" di halaman sekolah dengan cara melempar bola kasti kecil untuk merobohkan susunan kaleng bekas yang ditumpuk rapi. Keterampilan menggerakkan tubuh sambil memainkan atau membawa suatu objek benda seperti melempar bola tersebut dinamakan gerak ....",
     "options": [
-      "manipulatif yang menggunakan objek tertentu",
-      "nonlokomotor yang diam di tempat",
-      "lokomotor yang hanya berlari cepat"
+      "nonlokomotor yang tetap diam di tempat",
+      "lokomotor yang hanya berlari cepat",
+      "manipulatif yang memakai objek bola"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Melempar bola ke susunan kaleng menggunakan objek benda sehingga termasuk gerak manipulatif."
   },
   {
@@ -488,11 +578,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pjok",
     "prompt": "Perhatikan pernyataan berikut: \"Gerak dasar dalam olahraga terdiri atas gerak nonlokomotor, gerak lokomotor, dan gerak manipulatif.\" Berdasarkan materi PJOK kelas dua, kebenaran dari pernyataan tersebut adalah ....",
     "options": [
-      "benar karena ketiganya merupakan gerak dasar",
       "salah karena olahraga hanya memakai lokomotor",
+      "benar karena ketiganya merupakan gerak dasar",
       "salah karena manipulatif bukan gerak dasar"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Tiga gerak dasar olahraga adalah nonlokomotor, lokomotor, dan manipulatif."
   },
   {
@@ -501,11 +591,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pjok",
     "prompt": "Saat bermain permainan \"Menyusun Warna\" secara beregu, tim Edo berhasil menyusun seluruh kartu warna paling cepat dan meraih kemenangan. Agar tetap menjunjung tinggi nilai fair play dan sportivitas dalam permainan, sikap yang tepat ditunjukkan oleh tim Edo adalah ....",
     "options": [
-      "tetap bersikap rendah hati dan tidak mengejek lawan",
       "bersorak sombong dan meremehkan tim yang kalah",
-      "menolak berjabat tangan dengan anggota tim lawan"
+      "menolak berjabat tangan dengan anggota tim lawan",
+      "tetap bersikap rendah hati dan tidak mengejek lawan"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Sikap sportif saat menang adalah tetap rendah hati dan tidak mengejek lawan."
   },
   {
@@ -527,11 +617,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pjok",
     "prompt": "Perhatikan pernyataan berikut: \"Mengejek dan menertawakan teman yang kalah dalam perlombaan lari termasuk contoh sikap sportif (fair play).\" Berdasarkan etika bermain dalam PJOK, pernyataan tersebut adalah ....",
     "options": [
-      "salah karena menyakiti perasaan teman bermain",
       "benar karena pemenang bebas berbuat apa saja",
+      "salah karena menyakiti perasaan teman bermain",
       "benar karena menunjukkan rasa bangga berlebihan"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Mengejek teman yang kalah tidak sportif karena menyakiti perasaan teman."
   },
   {
@@ -540,11 +630,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pjok",
     "prompt": "Dalam permainan \"Menara Gelas\", setiap anggota kelompok harus bekerja sama memegang tali karet secara kompak untuk memindahkan dan menyusun gelas plastik menjadi menara tinggi tanpa menyentuh gelas secara langsung. Kemampuan bekerja sama dalam tim untuk mencapai tujuan bersama tersebut disebut ....",
     "options": [
-      "strategi kolaborasi antar anggota kelompok",
       "pertandingan individu tanpa bantuan teman",
-      "gerak keseimbangan statis satu kaki"
+      "gerak keseimbangan statis satu kaki",
+      "strategi kolaborasi antar anggota kelompok"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Kerja sama tim untuk mencapai tujuan bersama disebut strategi kolaborasi."
   },
   {
@@ -566,11 +656,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pjok",
     "prompt": "Selain permainan Menara Gelas, di bawah ini yang termasuk contoh permainan berkelompok untuk melatih strategi kolaborasi (kerja sama tim) di sekolah adalah ....",
     "options": [
-      "permainan tangkap ekorku, bola tangan, dan kasti",
       "permainan menyusun balok kayu seorang diri",
+      "permainan tangkap ekorku, bola tangan, dan kasti",
       "latihan sikap pesawat terbang di atas matras"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Tangkap ekorku, bola tangan, dan kasti adalah permainan kolaborasi kelompok."
   },
   {
@@ -579,11 +669,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pjok",
     "prompt": "Pak Guru melatih kecepatan reaksi tangan siswa kelas dua melalui permainan tradisional \"Batu-Gunting-Kertas\". Ketika seorang siswa ingin menunjukkan simbol \"Batu\" secara cepat untuk mengalahkan simbol gunting milik lawannya, posisi jari tangan yang benar adalah ....",
     "options": [
-      "semua jari tangan mengepal rapat",
       "dua jari terbuka membentuk huruf V",
-      "lima jari terbuka lebar ke depan"
+      "lima jari terbuka lebar ke depan",
+      "semua jari tangan mengepal rapat"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Simbol Batu pada Batu-Gunting-Kertas ditunjukkan dengan semua jari tangan mengepal rapat."
   },
   {
@@ -605,11 +695,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pjok",
     "prompt": "Selain permainan Batu-Gunting-Kertas, siswa kelas dua juga berlatih lompat tali (skipping) dan permainan \"Hijau Hitam\" di lapangan sekolah. Ketiga kegiatan permainan olahraga tersebut bermanfaat utama untuk melatih komponen kebugaran jasmani berupa ....",
     "options": [
-      "kecepatan gerak tubuh dalam waktu singkat",
       "kelentukan otot punggung saat membungkuk",
+      "kecepatan gerak tubuh dalam waktu singkat",
       "kekuatan otot lengan saat mengangkat beban"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Batu-gunting-kertas dan Hijau Hitam melatih kecepatan reaksi, sedangkan lompat tali (skipping) melatih kecepatan serta kelincahan gerak kaki."
   },
   {
@@ -618,11 +708,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pjok",
     "prompt": "Dalam permainan \"Hijau Hitam\", siswa dibagi menjadi dua barisan berhadapan yaitu kelompok Hijau dan kelompok Hitam. Begitu guru meneriakkan kata \"Hijau!\", kelompok Hijau segera berlari mengejar kelompok Hitam menuju garis batas. Permainan ini melatih ....",
     "options": [
-      "kecepatan reaksi mendengar aba-aba dan berlari",
       "kelentukan otot pinggang saat duduk selonjor",
-      "keseimbangan tubuh saat berdiri di atas balok"
+      "keseimbangan tubuh saat berdiri di atas balok",
+      "kecepatan reaksi mendengar aba-aba dan berlari"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Permainan Hijau Hitam melatih kecepatan reaksi mendengar aba-aba dan kecepatan lari."
   },
   {
@@ -644,11 +734,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pjok",
     "prompt": "Setelah berlari, siswa duduk selonjor dengan kedua kaki lurus rapat ke depan, lalu membungkukkan badan hingga dahi menyentuh lutut tanpa menekuk lutut. Gerakan latihan kelentukan otot pinggang dan paha belakang tersebut dinamakan ....",
     "options": [
-      "gerakan cium lutut sambil duduk selonjor",
       "gerakan sikap kobra berbaring telungkup",
+      "gerakan cium lutut sambil duduk selonjor",
       "gerakan sikap pesawat terbang satu kaki"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Duduk selonjor dengan kedua lutut tetap lurus lalu membungkuk mencium lutut disebut gerakan cium lutut."
   },
   {
@@ -657,11 +747,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pjok",
     "prompt": "Dalam latihan kelentukan tubuh, Lani berbaring telungkup di atas matras dengan kedua telapak tangan bertumpu di samping dada. Selanjutnya Lani menekan matras menggunakan kedua tangan untuk mengangkat dada dan kepalanya ke atas melengkung. Gerakan latihan kelentukan yang dilakukan Lani disebut ....",
     "options": [
-      "sikap kobra pada matras senam",
       "sikap kayang bertumpu empat anggota",
-      "sikap pesawat terbang satu kaki"
+      "sikap pesawat terbang satu kaki",
+      "sikap kobra pada matras senam"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Berbaring telungkup lalu mengangkat dada dan kepala bertumpu tangan disebut sikap kobra."
   },
   {
@@ -683,11 +773,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pjok",
     "prompt": "Kemampuan tubuh untuk mempertahankan posisi agar tetap tegak, stabil, dan tidak mudah jatuh saat diam maupun bergerak dinamakan keseimbangan. Keseimbangan dibagi menjadi dua jenis utama, yaitu ....",
     "options": [
-      "keseimbangan statis dan keseimbangan dinamis",
       "keseimbangan cepat dan keseimbangan lambat",
+      "keseimbangan statis dan keseimbangan dinamis",
       "keseimbangan berat dan keseimbangan ringan"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Keseimbangan terdiri atas keseimbangan statis (diam) dan keseimbangan dinamis (bergerak)."
   },
   {
@@ -696,25 +786,50 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pjok",
     "prompt": "Ketika siswa melakukan gerakan berdiri tegak dengan satu kaki menyerupai burung bangau serta merentangkan kedua tangan ke samping tanpa berpindah tempat selama sepuluh hitungan, gerakan tersebut termasuk jenis ....",
     "options": [
-      "keseimbangan statis dalam posisi diam",
       "keseimbangan dinamis sambil berjalan cepat",
-      "gerak manipulatif menggunakan alat bantu"
+      "gerak manipulatif menggunakan alat bantu",
+      "keseimbangan statis dalam posisi diam"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Berdiri satu kaki dalam posisi diam di tempat adalah keseimbangan statis."
   },
   {
     "id": "pjok-25",
     "number": 25,
     "subjectId": "pjok",
-    "prompt": "Sikap keseimbangan statis yang dilakukan dengan cara berdiri bertumpu pada satu kaki terkuat, badan dibungkukkan lurus ke depan sejajar lantai, satu kaki lainnya diluruskan ke belakang, dan kedua lengan direntangkan ke samping disebut ....",
+    "prompt": "Perhatikan tabel jenis latihan keseimbangan statis dan dinamis berikut ini! Sikap keseimbangan statis bertumpu satu kaki dengan badan membungkuk sejajar lantai dan kedua lengan terentang ke samping pada kolom kosong tabel disebut ....",
     "options": [
       "sikap pesawat terbang di tempat",
       "sikap kobra di atas matras",
       "sikap kayang melengkung ke atas"
     ],
     "correctIndex": 0,
-    "explanation": "Berdiri satu kaki dengan badan membungkuk dan tangan terentang adalah sikap pesawat terbang."
+    "explanation": "Berdiri satu kaki dengan badan membungkuk dan tangan terentang adalah sikap pesawat terbang.",
+    "table": {
+      "title": "Tabel Latihan Keseimbangan Statis & Dinamis",
+      "headers": [
+        "Nama Sikap / Gerakan",
+        "Jenis Keseimbangan",
+        "Cara Melakukannya"
+      ],
+      "rows": [
+        [
+          "Sikap Bangau",
+          "Statis (diam)",
+          "Berdiri satu kaki tegak, tangan rentang"
+        ],
+        [
+          "??? (Baris 2)",
+          "Statis (diam)",
+          "Berdiri satu kaki, badan sejajar lantai"
+        ],
+        [
+          "Berjalan di Balok Titian",
+          "Dinamis (bergerak)",
+          "Melangkah lurus menjaga seimbang"
+        ]
+      ]
+    }
   },
   {
     "id": "pjok-26",
@@ -722,11 +837,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pjok",
     "prompt": "Dalam latihan keseimbangan statis di atas matras, Bima duduk dengan kedua tangan menumpu di samping pinggul lalu mengangkat kedua kakinya lurus rapat ke atas sehingga tubuhnya membentuk huruf tertentu. Sikap keseimbangan statis yang dilakukan Bima tersebut dinamakan ....",
     "options": [
-      "sikap huruf V di atas matras",
       "sikap kapal terbang satu kaki",
+      "sikap huruf V di atas matras",
       "sikap meniti balok titian kayu"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Duduk mengangkat kedua kaki lurus rapat ke atas membentuk sudut seperti huruf V disebut sikap huruf V."
   },
   {
@@ -735,11 +850,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pjok",
     "prompt": "Pada uji praktik senam lantai sederhana, setiap siswa diminta berjalan lurus meniti di atas garis putih lapangan atau balok titian dari ujung awal hingga ujung akhir tanpa terjatuh. Gerakan menjaga kestabilan tubuh sambil berpindah tempat tersebut dinamakan ....",
     "options": [
-      "keseimbangan dinamis saat tubuh bergerak",
       "keseimbangan statis saat tubuh diam",
-      "gerak nonlokomotor di atas matras"
+      "gerak nonlokomotor di atas matras",
+      "keseimbangan dinamis saat tubuh bergerak"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Keseimbangan saat tubuh bergerak berpindah tempat seperti meniti garis adalah keseimbangan dinamis."
   },
   {
@@ -761,11 +876,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pjok",
     "prompt": "Selain berjalan meniti garis lurus dan meniti bangku senam, contoh kegiatan lain di sekolah yang melatih keseimbangan dinamis sambil berpindah tempat adalah ....",
     "options": [
-      "berjalan jinjit lurus membawa buku di kepala",
       "berdiri diam satu kaki memejamkan mata",
+      "berjalan jinjit lurus membawa buku di kepala",
       "duduk bersila diam mendengarkan cerita guru"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Berjalan jinjit lurus membawa buku di atas kepala melatih keseimbangan dinamis."
   },
   {
@@ -774,11 +889,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pjok",
     "prompt": "Melakukan berbagai aktivitas gerak dasar, permainan kolaborasi, serta latihan kecepatan, kelentukan, dan keseimbangan secara teratur memberikan manfaat besar bagi siswa kelas dua, yaitu menjadikan tubuh ....",
     "options": [
-      "sehat, bugar, lincah, dan berkarakter sportif",
       "lemah, lesu, dan mudah terserang penyakit",
-      "kaku, malas bergerak, dan suka bertengkar"
+      "kaku, malas bergerak, dan suka bertengkar",
+      "sehat, bugar, lincah, dan berkarakter sportif"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Olahraga teratur membuat tubuh sehat, bugar, lincah, dan berkarakter sportif."
   },
   {
@@ -787,9 +902,9 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pancasila",
     "prompt": "Setiap keluarga memiliki aturan atau tata tertib yang disepakati bersama agar kehidupan di rumah berjalan tertib dan harmonis. Ketika seluruh anggota keluarga mematuhi aturan di rumah dengan penuh tanggung jawab, manfaat utama yang dirasakan adalah ....",
     "options": [
-      "rumah menjadi bersih, nyaman, dan hidup rukun",
-      "rumah menjadi berantakan dan sering terjadi pertengkaran",
-      "anggota keluarga menjadi malas dan tidak disiplin"
+      "suasana rumah menjadi bersih, nyaman, dan rukun",
+      "suasana rumah menjadi kotor dan sering berselisih",
+      "anggota keluarga menjadi malas dan tidak tertib"
     ],
     "correctIndex": 0,
     "explanation": "Mematuhi aturan keluarga menciptakan rumah yang bersih, nyaman, tertib, dan rukun."
@@ -800,11 +915,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pancasila",
     "prompt": "Aturan yang dibuat di dalam sebuah keluarga (seperti jadwal belajar, menjaga kebersihan kamar, dan menghormati orang tua) berlaku dan wajib ditaati oleh ....",
     "options": [
-      "seluruh anggota keluarga tanpa terkecuali",
       "ayah dan ibu saja tanpa anak-anak",
+      "seluruh anggota keluarga tanpa terkecuali",
       "anak bungsu saja tanpa kakak sulung"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Aturan keluarga berlaku dan wajib ditaati oleh seluruh anggota keluarga tanpa terkecuali."
   },
   {
@@ -813,11 +928,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pancasila",
     "prompt": "Setiap pagi setelah bangun tidur, Rani selalu melipat selimut dan merapikan bantal di kamarnya sebelum mandi. Kebiasaan baik mematuhi aturan kebersihan kamar tidur yang dilakukan Rani tersebut berakibat pada kondisi tempat tidurnya yang menjadi ....",
     "options": [
-      "tampak rapi, bersih, dan nyaman untuk ditempati",
       "tampak kusut, berantakan, dan penuh debu kotor",
-      "tampak sempit, gelap, dan sulit dibersihkan ibu"
+      "tampak sempit, gelap, dan sulit dibersihkan ibu",
+      "tampak rapi, bersih, dan nyaman untuk ditempati"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Merapikan tempat tidur setelah bangun membuat tempat tidur menjadi rapi, bersih, dan nyaman ditempati."
   },
   {
@@ -839,11 +954,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pancasila",
     "prompt": "Di rumah keluarga Pak Hendra berlaku aturan belajar setiap malam mulai pukul tujuh hingga pukul delapan malam. Setelah selesai belajar, semua anak wajib tidur tepat waktu dan tidak boleh begadang. Manfaat mematuhi aturan tidur tepat waktu pada malam hari adalah ....",
     "options": [
-      "tubuh segar dan tidak mengantuk saat belajar",
       "bangun kesiangan dan terlambat tiba di sekolah",
+      "tubuh segar dan tidak mengantuk saat belajar",
       "mata menjadi lelah dan sulit konsentrasi belajar"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Tidur tepat waktu pada malam hari membuat tubuh segar dan tidak mengantuk saat belajar."
   },
   {
@@ -852,11 +967,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pancasila",
     "prompt": "Pada hari Minggu pagi, seluruh anggota keluarga bekerja bakti membersihkan lingkungan rumah. Ayah memotong rumput, ibu mengepel lantai, sedangkan Beni membantu ayah menyapu daun kering di halaman. Tugas yang dilakukan Beni termasuk dalam jenis aturan keluarga bidang ....",
     "options": [
-      "menjaga kebersihan dan kesehatan lingkungan rumah",
       "mengatur tata cara makan dan minum bersama",
-      "menentukan waktu istirahat dan tidur malam hari"
+      "menentukan waktu istirahat dan tidur malam hari",
+      "menjaga kebersihan dan kesehatan lingkungan rumah"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Menyapu halaman termasuk aturan menjaga kebersihan dan kesehatan lingkungan rumah."
   },
   {
@@ -876,14 +991,14 @@ export const QUESTIONS_PART_2: Question[] = [
     "id": "pancasila-8",
     "number": 8,
     "subjectId": "pancasila",
-    "prompt": "Ketika berbicara dengan kakak maupun adik di rumah, aturan sikap antar saudara yang baik harus dilaksanakan dengan cara ....",
+    "prompt": "Setiap siswa wajib menaati tata tertib tertulis yang berlaku di sekolah dasar. Contoh perilaku tertib siswa kelas dua saat mengikuti kegiatan belajar mengajar di dalam kelas adalah ....",
     "options": [
-      "berbicara lemah lembut dan saling menyayangi",
-      "berteriak keras dan merebut mainan adik",
-      "mengejek adik ketika melakukan kesalahan kecil"
+      "berlari-lari mengelilingi meja guru",
+      "mengangkat tangan sebelum bertanya",
+      "berbicara sendiri saat guru mengajar"
     ],
-    "correctIndex": 0,
-    "explanation": "Sesama saudara (kakak/adik) harus berbicara lemah lembut dan saling menyayangi."
+    "correctIndex": 1,
+    "explanation": "Tata tertib di sekolah saat belajar di kelas mewajibkan siswa duduk tenang, memperhatikan penjelasan guru, dan mengangkat tangan dengan sopan sebelum bertanya."
   },
   {
     "id": "pancasila-9",
@@ -891,11 +1006,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pancasila",
     "prompt": "Dalam aturan makan bersama keluarga di meja makan, setiap anggota keluarga wajib mencuci tangan, berdoa sebelum makan, duduk dengan tenang, dan menghabiskan makanan yang diambil. Di bawah ini yang merupakan contoh perilaku melanggar aturan makan di rumah adalah ....",
     "options": [
-      "makan sambil berlari-lari di sekitar ruang tamu",
       "mencuci tangan memakai sabun sebelum menyentuh makanan",
-      "membaca doa bersama sebelum mulai menyantap makanan"
+      "membaca doa bersama sebelum mulai menyantap makanan",
+      "makan sambil berlari-lari di sekitar ruang tamu"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Makan sambil berlari-lari melanggar aturan makan di rumah."
   },
   {
@@ -917,11 +1032,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pancasila",
     "prompt": "Negara Kesatuan Republik Indonesia memiliki lambang negara berupa burung Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika. Tokoh bangsa Indonesia yang merancang lambang negara Garuda Pancasila pada tahun 1950 adalah ....",
     "options": [
-      "Sultan Hamid II dari Pontianak",
       "Ir. Soekarno dari Kota Surabaya",
+      "Sultan Hamid II dari Pontianak",
       "Drs. Mohammad Hatta dari Bukittinggi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Perancang lambang negara Garuda Pancasila pada tahun 1950 adalah Sultan Hamid II dari Pontianak, lalu disempurnakan bersama Presiden Ir. Soekarno."
   },
   {
@@ -930,11 +1045,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pancasila",
     "prompt": "Pada cengkeraman kedua kaki burung Garuda Pancasila terdapat pita putih yang bertuliskan semboyan bangsa Indonesia \"Bhinneka Tunggal Ika\". Arti dari semboyan Bhinneka Tunggal Ika adalah ....",
     "options": [
-      "berbeda-beda tetapi tetap satu jua",
       "bersatu kita teguh bercerai kita runtuh",
-      "sekali merdeka tetap merdeka selamanya"
+      "sekali merdeka tetap merdeka selamanya",
+      "berbeda-beda tetapi tetap satu jua"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Bhinneka Tunggal Ika (diambil dari Kitab Sutasoma karya Mpu Tantular) berarti berbeda-beda tetapi tetap satu jua."
   },
   {
@@ -943,9 +1058,9 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pancasila",
     "prompt": "Pada bagian dada burung Garuda Pancasila terdapat sebuah perisai yang berisi gambar simbol-simbol sila Pancasila. Jumlah lambang sila Pancasila yang terdapat di dalam perisai tersebut adalah lima buah, sedangkan makna dari perisai itu sendiri melambangkan ....",
     "options": [
-      "perjuangan, pertahanan, dan perlindungan diri bangsa",
-      "kekayaan alam laut dan hutan di Indonesia",
-      "keindahan budaya tari dan lagu daerah Nusantara"
+      "perjuangan, pertahanan, dan perlindungan bangsa",
+      "kekayaan alam lautan dan hutan di Indonesia",
+      "keindahan budaya tarian dan lagu Nusantara"
     ],
     "correctIndex": 0,
     "explanation": "Perisai (tameng) pada dada Garuda melambangkan perjuangan, pertahanan, dan perlindungan diri bangsa Indonesia."
@@ -956,25 +1071,55 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pancasila",
     "prompt": "Jumlah helai bulu pada burung Garuda Pancasila melambangkan hari kemerdekaan Indonesia tanggal 17 Agustus 1945. Jumlah helai bulu pada masing-masing sayap kanan dan sayap kiri burung Garuda Pancasila adalah sebanyak ....",
     "options": [
-      "tujuh belas helai bulu sayap",
       "delapan helai bulu pada ekor",
+      "tujuh belas helai bulu sayap",
       "empat puluh lima helai bulu"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Masing-masing sayap kanan dan kiri Garuda memiliki 17 helai bulu yang melambangkan tanggal 17 (hari Proklamasi Kemerdekaan)."
   },
   {
     "id": "pancasila-15",
     "number": 15,
     "subjectId": "pancasila",
-    "prompt": "Selain tujuh belas helai bulu pada masing-masing sayapnya, burung Garuda Pancasila memiliki delapan helai bulu pada bagian ekornya yang melambangkan bulan kemerdekaan Indonesia, yaitu bulan ....",
+    "prompt": "Perhatikan tabel makna jumlah helai bulu pada lambang negara Garuda Pancasila berikut ini! Sesuai data pada tabel, delapan helai bulu pada bagian ekor Garuda melambangkan bulan kemerdekaan Republik Indonesia yaitu bulan ....",
     "options": [
-      "Agustus sebagai bulan kedelapan dalam setahun",
       "Juli sebagai bulan ketujuh dalam setahun",
-      "Oktober sebagai bulan kesepuluh dalam setahun"
+      "Oktober sebagai bulan kesepuluh dalam setahun",
+      "Agustus sebagai bulan kedelapan dalam setahun"
     ],
-    "correctIndex": 0,
-    "explanation": "8 helai bulu ekor melambangkan bulan ke-8 (Agustus), sedangkan 19 bulu di bawah perisai/pangkal ekor dan 45 bulu di leher melambangkan tahun 1945."
+    "correctIndex": 2,
+    "explanation": "8 helai bulu ekor melambangkan bulan ke-8 (Agustus), sedangkan 19 bulu di bawah perisai/pangkal ekor dan 45 bulu di leher melambangkan tahun 1945.",
+    "table": {
+      "title": "Tabel Makna Jumlah Helai Bulu Garuda Pancasila (17-8-1945)",
+      "headers": [
+        "Bagian Tubuh Garuda",
+        "Jumlah Bulu",
+        "Makna Proklamasi Kemerdekaan"
+      ],
+      "rows": [
+        [
+          "Sayap Kanan & Sayap Kiri",
+          "17 helai",
+          "Tanggal 17 hari proklamasi"
+        ],
+        [
+          "Bulu Bagian Ekor",
+          "8 helai",
+          "Bulan ke-8 (???)"
+        ],
+        [
+          "Pangkal Ekor (Bawah Perisai)",
+          "19 helai",
+          "Dua angka awal tahun 1945"
+        ],
+        [
+          "Bulu Bagian Leher",
+          "45 helai",
+          "Dua angka akhir tahun 1945"
+        ]
+      ]
+    }
   },
   {
     "id": "pancasila-16",
@@ -995,25 +1140,60 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pancasila",
     "prompt": "Sila kedua Pancasila berbunyi \"Kemanusiaan yang Adil dan Beradab\" dilambangkan dengan gambar rantai emas yang tersusun dari mata rantai berbentuk persegi dan lingkaran yang saling berkaitan. Makna dari lambang rantai emas tersebut adalah ....",
     "options": [
-      "hubungan antarmanusia yang saling membantu dan bersatu",
       "kekayaan tambang emas yang melimpah di Indonesia",
+      "hubungan antarmanusia yang saling membantu dan bersatu",
       "kekuatan hewan banteng yang suka hidup berkelompok"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Mata rantai persegi melambangkan laki-laki dan mata rantai lingkaran melambangkan perempuan yang saling berkaitan, bermakna hubungan antarmanusia yang saling membantu dan bersatu (sila ke-2)."
   },
   {
     "id": "pancasila-18",
     "number": 18,
     "subjectId": "pancasila",
-    "prompt": "Pohon beringin merupakan pohon besar yang memiliki akar tunggang kuat serta daun yang sangat rindang untuk berteduh. Dalam perisai Garuda Pancasila, gambar pohon beringin menjadi lambang dari sila ke- ....",
+    "prompt": "Perhatikan tabel lima simbol perisai Garuda Pancasila berikut ini! Pohon beringin merupakan pohon besar berakar kuat dan berdaun rindang untuk berteduh bersama. Pada kolom kosong baris ke-3 tabel, gambar pohon beringin melambangkan sila ke- ....",
     "options": [
-      "tiga yaitu Persatuan Indonesia yang kokoh",
       "empat yaitu musyawarah untuk mencapai mufakat",
-      "lima yaitu keadilan sosial bagi seluruh rakyat"
+      "lima yaitu keadilan sosial bagi seluruh rakyat",
+      "tiga yaitu Persatuan Indonesia yang kokoh"
     ],
-    "correctIndex": 0,
-    "explanation": "Pohon beringin adalah lambang sila ke-3 Persatuan Indonesia."
+    "correctIndex": 2,
+    "explanation": "Pohon beringin adalah lambang sila ke-3 Persatuan Indonesia.",
+    "table": {
+      "title": "Tabel Lima Simbol Sila pada Perisai Garuda Pancasila",
+      "headers": [
+        "Urutan Sila",
+        "Simbol Perisai",
+        "Bunyi Sila Pancasila"
+      ],
+      "rows": [
+        [
+          "Sila ke-1",
+          "Bintang Emas",
+          "Ketuhanan Yang Maha Esa"
+        ],
+        [
+          "Sila ke-2",
+          "Rantai Emas",
+          "Kemanusiaan yang Adil dan Beradab"
+        ],
+        [
+          "??? (Baris 3)",
+          "Pohon Beringin",
+          "??? (Lengkapi bunyi sila)"
+        ],
+        [
+          "Sila ke-4",
+          "Kepala Banteng",
+          "Kerakyatan yang Dipimpin oleh Hikmat..."
+        ],
+        [
+          "Sila ke-5",
+          "Padi dan Kapas",
+          "Keadilan Sosial bagi Seluruh Rakyat..."
+        ]
+      ]
+    }
   },
   {
     "id": "pancasila-19",
@@ -1021,9 +1201,9 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pancasila",
     "prompt": "Sila keempat Pancasila yang berbunyi \"Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan\" dilambangkan dengan gambar kepala banteng karena banteng merupakan hewan sosial yang suka ....",
     "options": [
-      "berkumpul bersama seperti budaya musyawarah bangsa",
-      "hidup menyendiri di dalam gua yang gelap",
-      "terbang tinggi di atas awan yang putih"
+      "suka berkumpul bersama seperti musyawarah",
+      "suka hidup menyendiri di dalam gua gelap",
+      "suka terbang tinggi di atas awan putih"
     ],
     "correctIndex": 0,
     "explanation": "Kepala banteng melambangkan budaya berkumpul dan bermusyawarah (sila ke-4)."
@@ -1034,11 +1214,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pancasila",
     "prompt": "Sila kelima Pancasila berbunyi \"Keadilan Sosial bagi Seluruh Rakyat Indonesia\" dilambangkan dengan gambar padi dan kapas. Padi dan kapas dipilih menjadi lambang sila kelima karena keduanya melambangkan kebutuhan pokok rakyat berupa ....",
     "options": [
-      "pangan (makanan) dan sandang (pakaian) seluruh rakyat",
       "kendaraan mewah dan rumah bertingkat yang megah",
+      "pangan (makanan) dan sandang (pakaian) seluruh rakyat",
       "perhiasan emas dan permata yang sangat mahal"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Padi dan kapas melambangkan kebutuhan pokok pangan dan sandang seluruh rakyat (sila ke-5)."
   },
   {
@@ -1047,11 +1227,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pancasila",
     "prompt": "Sebelum pelajaran jam pertama dimulai di kelas dua, ketua kelas memimpin seluruh siswa untuk berdoa bersama menurut agama dan keyakinan masing-masing dengan khusyuk. Kegiatan berdoa sebelum belajar tersebut merupakan contoh penerapan Pancasila sila ke- ....",
     "options": [
-      "satu dengan lambang bintang bersudut lima",
       "empat dengan lambang kepala banteng hitam",
-      "lima dengan lambang padi dan kapas"
+      "lima dengan lambang padi dan kapas",
+      "satu dengan lambang bintang bersudut lima"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Berdoa sebelum belajar adalah pengamalan sila ke-1 (Bintang)."
   },
   {
@@ -1073,11 +1253,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pancasila",
     "prompt": "Saat jam istirahat sekolah, Edo tidak sengaja tersandung batu hingga terjatuh di halaman sekolah. Melihat kejadian itu, Fajar segera berlari menolong Edo berdiri dan mengantarkannya ke ruang UKS. Sikap tolong-menolong yang ditunjukkan Fajar mencerminkan pengamalan sila ke- ....",
     "options": [
-      "dua yang dilambangkan dengan gambar rantai emas",
       "tiga yang dilambangkan dengan gambar pohon beringin",
+      "dua yang dilambangkan dengan gambar rantai emas",
       "satu yang dilambangkan dengan gambar bintang emas"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Menolong teman yang terjatuh merupakan pengamalan sila ke-2 (Rantai)."
   },
   {
@@ -1086,11 +1266,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pancasila",
     "prompt": "Setiap hari Jumat pagi, seluruh siswa kelas dua melaksanakan kegiatan piket membersihkan ruang kelas secara bersama-sama. Ada yang menyapu lantai, menghapus papan tulis, dan merapikan meja guru sehingga kelas cepat bersih. Kerja sama membersihkan kelas tersebut merupakan penerapan sila ke- ....",
     "options": [
-      "tiga yaitu Persatuan Indonesia di lingkungan sekolah",
       "empat yaitu musyawarah memilih ketua kelas baru",
-      "lima yaitu bersikap hemat dan rajin menabung"
+      "lima yaitu bersikap hemat dan rajin menabung",
+      "tiga yaitu Persatuan Indonesia di lingkungan sekolah"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Piket membersihkan kelas bersama-sama mencerminkan persatuan sesuai sila ke-3 (Pohon Beringin)."
   },
   {
@@ -1112,11 +1292,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pancasila",
     "prompt": "Setiap mendapatkan uang saku dari orang tua, Siti selalu menyisihkan sebagian uangnya untuk dimasukkan ke dalam celengan di rumah. Siti tidak suka membeli jajanan yang tidak bermanfaat. Jika seorang anak tidak mau menerapkan hidup hemat sejak kecil, akibat yang akan dialaminya adalah ....",
     "options": [
-      "tidak memiliki tabungan uang untuk masa depan",
       "memiliki banyak simpanan uang untuk keperluan sekolah",
+      "tidak memiliki tabungan uang untuk masa depan",
       "menjadi anak yang mandiri dan pandai berhitung"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Hidup hemat adalah pengamalan sila ke-5; jika boros, anak tidak memiliki tabungan masa depan."
   },
   {
@@ -1125,11 +1305,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pancasila",
     "prompt": "Selain hidup hemat dan gemar menabung, sikap adil dalam berbagi kue kepada adik dan kakak secara merata tanpa pilih kasih juga merupakan penerapan nilai Pancasila sila ke- ....",
     "options": [
-      "lima yaitu Keadilan Sosial bagi Seluruh Rakyat",
-      "tiga yaitu Persatuan Indonesia di rumah tangga",
-      "satu yaitu Ketuhanan Yang Maha Esa"
+      "tiga yaitu Persatuan Indonesia di keluarga",
+      "satu yaitu Ketuhanan Yang Maha Esa sejati",
+      "lima yaitu Keadilan Sosial Seluruh Rakyat"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Bersikap adil kepada adik dan kakak mengamalkan sila ke-5 (Padi dan Kapas)."
   },
   {
@@ -1151,11 +1331,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pancasila",
     "prompt": "Tokoh Wakil Ketua Panitia Sembilan sekaligus Wakil Presiden pertama Indonesia yang memiliki ciri khas memakai kacamata bulat dan peci hitam adalah ....",
     "options": [
-      "Drs. Mohammad Hatta yang berjasa bagi bangsa",
       "Mr. A. A. Maramis yang menyisir rambut rapi",
+      "Drs. Mohammad Hatta yang berjasa bagi bangsa",
       "H. Agus Salim yang pandai berbahasa asing"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Drs. Mohammad Hatta adalah Wakil Ketua Panitia Sembilan dan Wakil Presiden RI pertama."
   },
   {
@@ -1164,11 +1344,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "pancasila",
     "prompt": "Selain Ir. Soekarno dan Drs. Mohammad Hatta, tokoh ulama besar anggota Panitia Sembilan yang turut merumuskan Piagam Jakarta sebagai cikal bakal Pembukaan UUD 1945 adalah ....",
     "options": [
-      "K.H. Wahid Hasyim dan Abdul Kahar Muzakir",
       "Jenderal Sudirman dan Bung Tomo Surabaya",
-      "Kapitan Pattimura dan Tuanku Imam Bonjol"
+      "Kapitan Pattimura dan Tuanku Imam Bonjol",
+      "K.H. Wahid Hasyim dan Abdul Kahar Muzakir"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Anggota Panitia Sembilan antara lain Ir. Soekarno, Drs. Moh. Hatta, Mr. A.A. Maramis, Abikoesno Tjokrosoejoso, Abdul Kahar Muzakir, H. Agus Salim, Mr. Achmad Soebardjo, K.H. Wahid Hasyim, dan Mr. Moh. Yamin."
   },
   {
@@ -1190,11 +1370,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "seni-rupa",
     "prompt": "Ketika menggambar batang pohon kelapa yang berdiri tegak lurus ke atas serta garis tepi meja yang mendatar ke samping, arah garis yang digunakan secara berurutan adalah ....",
     "options": [
-      "garis vertikal dan garis horizontal",
       "garis diagonal dan garis spiral",
+      "garis vertikal dan garis horizontal",
       "garis lengkung dan garis zig-zag"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Batang pohon berdiri tegak (vertikal) dan tepi meja mendatar (horizontal)."
   },
   {
@@ -1203,11 +1383,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "seni-rupa",
     "prompt": "Ibu guru mengajak siswa kelas dua mengamati huruf-huruf alfabet untuk menemukan motif garis yang terkandung di dalamnya. Huruf kapital di bawah ini yang terbentuk dari rangkaian garis patah-patah tajam atau garis zig-zag adalah ....",
     "options": [
-      "huruf N dan huruf Z",
       "huruf O dan huruf C",
-      "huruf S dan huruf U"
+      "huruf S dan huruf U",
+      "huruf N dan huruf Z"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Huruf N dan Z tersusun atas garis zig-zag (patah-patah tajam)."
   },
   {
@@ -1229,11 +1409,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "seni-rupa",
     "prompt": "Dalam karya seni rupa dua dimensi, garis memiliki beberapa fungsi penting. Garis paling luar yang membatasi bentuk sebuah objek benda yang dilukis (outline) sehingga wujud benda terlihat jelas disebut fungsi garis sebagai ....",
     "options": [
-      "kontur atau garis tepi luar benda",
       "warna dasar pada latar belakang langit",
+      "kontur atau garis tepi luar benda",
       "tekstur kasar pada permukaan batu kali"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Garis paling luar yang membatasi objek gambar disebut kontur (outline)."
   },
   {
@@ -1242,11 +1422,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "seni-rupa",
     "prompt": "Pertemuan beberapa garis yang ujung-ujungnya saling terhubung membentuk sebuah permukaan datar dua dimensi disebut bidang. Bidang dibagi menjadi dua kelompok yaitu bidang geometris (beraturan) dan bidang organis (tidak beraturan). Contoh benda yang berbentuk bidang organis adalah ....",
     "options": [
-      "bentuk awan, daun pohon, dan genangan air",
       "bentuk papan tulis, ubin lantai, dan penggaris",
-      "bentuk roda sepeda, uang koin, dan jam"
+      "bentuk roda sepeda, uang koin, dan jam",
+      "bentuk awan, daun pohon, dan genangan air"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Bidang organis memiliki bentuk alami yang bebas/tidak beraturan seperti awan, daun, dan genangan air."
   },
   {
@@ -1268,11 +1448,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "seni-rupa",
     "prompt": "Dalam pelajaran mewarnai gambar menggunakan cat air, siswa mengenal pembagian warna primer, warna sekunder, dan warna tersier. Warna utama atau warna pokok yang tidak dapat dihasilkan dari campuran warna lain disebut warna primer, yaitu terdiri atas ....",
     "options": [
-      "warna merah, kuning, dan biru",
       "warna hijau, oranye, dan ungu",
+      "warna merah, kuning, dan biru",
       "warna hitam, putih, dan cokelat"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Tiga warna primer (warna pokok) adalah merah, kuning, dan biru."
   },
   {
@@ -1281,25 +1461,50 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "seni-rupa",
     "prompt": "Saat mewarnai gambar padang rumput dan dedaunan pada buku gambarnya, Bayu kehabisan cat air berwarna hijau. Ia segera mencampurkan dua warna primer dengan takaran sama banyak di atas palet lukisnya. Kedua warna primer yang dicampur Bayu untuk menghasilkan warna hijau adalah ....",
     "options": [
-      "warna biru dan warna kuning",
       "warna merah dan warna kuning",
-      "warna merah dan warna biru"
+      "warna merah dan warna biru",
+      "warna biru dan warna kuning"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Pencampuran warna primer biru dan kuning menghasilkan warna sekunder hijau."
   },
   {
     "id": "seni-rupa-10",
     "number": 10,
     "subjectId": "seni-rupa",
-    "prompt": "Apabila kita mencampurkan warna primer merah dengan warna primer kuning dalam takaran yang sama banyak, maka akan tercipta warna sekunder baru yaitu warna ....",
+    "prompt": "Perhatikan tabel percobaan pencampuran warna primer seni rupa berikut ini! Apabila kita mencampurkan warna primer merah dengan warna primer kuning dalam takaran yang sama banyak seperti baris ke-2 tabel, warna sekunder yang dihasilkan adalah ....",
     "options": [
       "warna oranye atau jingga yang cerah",
       "warna ungu tua seperti buah anggur",
       "warna hijau muda seperti daun pisang"
     ],
     "correctIndex": 0,
-    "explanation": "Pencampuran warna primer merah dan kuning menghasilkan warna sekunder oranye (jingga)."
+    "explanation": "Pencampuran warna primer merah dan kuning menghasilkan warna sekunder oranye (jingga).",
+    "table": {
+      "title": "Tabel Pencampuran Warna Primer Menjadi Warna Sekunder",
+      "headers": [
+        "Warna Primer 1",
+        "Warna Primer 2",
+        "Hasil Warna Sekunder"
+      ],
+      "rows": [
+        [
+          "Biru",
+          "Kuning",
+          "Hijau"
+        ],
+        [
+          "Merah",
+          "Kuning",
+          "??? (Hasil campuran)"
+        ],
+        [
+          "Merah",
+          "Biru",
+          "Ungu"
+        ]
+      ]
+    }
   },
   {
     "id": "seni-rupa-11",
@@ -1307,11 +1512,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "seni-rupa",
     "prompt": "Sedangkan apabila warna primer merah dicampurkan dengan warna primer biru dengan takaran yang seimbang, warna sekunder yang dihasilkan dari pencampuran kedua warna tersebut adalah ....",
     "options": [
-      "warna ungu yang indah dan menarik",
       "warna kuning cerah seperti sinar matahari",
+      "warna ungu yang indah dan menarik",
       "warna hijau segar seperti rumput lapangan"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Pencampuran warna primer merah dan biru menghasilkan warna sekunder ungu."
   },
   {
@@ -1320,11 +1525,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "seni-rupa",
     "prompt": "Perhatikan pernyataan mengenai kelompok warna berikut: \"Warna putih dan warna hitam termasuk ke dalam kelompok warna primer dalam seni rupa.\" Berdasarkan teori warna pada pelajaran Seni Rupa kelas dua, kebenaran dari pernyataan tersebut adalah ....",
     "options": [
-      "salah karena putih dan hitam warna netral",
       "benar karena putih dan hitam warna utama",
-      "benar karena putih hasil campuran semua warna"
+      "benar karena putih hasil campuran semua warna",
+      "salah karena putih dan hitam warna netral"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Dalam teori warna seni rupa, merah, kuning, dan biru adalah warna primer (pokok), sedangkan putih dan hitam adalah warna netral (akromatik)."
   },
   {
@@ -1346,11 +1551,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "seni-rupa",
     "prompt": "Perhatikan pernyataan berikut: \"Karya seni rupa dua dimensi seperti lukisan dan poster hanya dapat dinikmati atau dilihat keindahannya dari arah depan saja.\" Kebenaran dari pernyataan tersebut adalah ....",
     "options": [
-      "benar karena karya dua dimensi berbentuk datar",
       "salah karena karya dua dimensi punya volume",
+      "benar karena karya dua dimensi berbentuk datar",
       "salah karena bisa dilihat dari bagian belakang"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Karya seni rupa 2 dimensi berbentuk datar sehingga hanya dapat dilihat dari arah depan."
   },
   {
@@ -1359,11 +1564,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "seni-rupa",
     "prompt": "Berdasarkan kegunaannya, karya seni rupa dibedakan menjadi seni rupa murni dan seni rupa terapan. Karya seni rupa yang dibuat tidak hanya memperhatikan keindahannya saja tetapi juga memiliki fungsi pakai dalam kehidupan sehari-hari (seperti piring keramik, tas anyaman, dan kursi ukir) disebut ....",
     "options": [
-      "seni rupa terapan yang memiliki fungsi pakai",
       "seni rupa murni yang hanya sebagai hiasan",
-      "seni musik tradisional yang dimainkan alat tabuh"
+      "seni musik tradisional yang dimainkan alat tabuh",
+      "seni rupa terapan yang memiliki fungsi pakai"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Seni rupa yang memiliki fungsi pakai sehari-hari disebut seni rupa terapan."
   },
   {
@@ -1385,11 +1590,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "seni-rupa",
     "prompt": "Saat memberikan pendapat atau komentar terhadap hasil karya gambar teman yang dipajang di depan kelas, sikap dan tutur kata yang paling baik ditunjukkan oleh siswa adalah ....",
     "options": [
-      "menggunakan kata-kata yang sopan, lembut, dan memuji",
       "mengejek gambar teman yang warnanya kurang rapi",
+      "menggunakan kata-kata yang sopan, lembut, dan memuji",
       "mencoret gambar teman dengan pensil tanpa izin"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Memberi komentar pada karya teman harus menggunakan kata-kata yang sopan, santun, dan memuji kelebihan karya."
   },
   {
@@ -1398,11 +1603,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "seni-rupa",
     "prompt": "Sebelum mulai menggambar pada kertas kosong, seorang perupa harus menggali ide atau gagasan terlebih dahulu agar karyanya menarik. Salah satu langkah paling mudah untuk memperoleh inspirasi ide dari karya seni yang sudah ada disebut teknik ATM, yaitu ....",
     "options": [
-      "amati, tiru, lalu modifikasi menjadi karya baru",
       "ambil, tulis, lalu masukkan ke dalam tas",
-      "atur, timbang, lalu musnahkan karya yang lama"
+      "atur, timbang, lalu musnahkan karya yang lama",
+      "amati, tiru, lalu modifikasi menjadi karya baru"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Langkah memperoleh inspirasi dari karya seni yang ada adalah Amati, Tiru, Modifikasi (ATM)."
   },
   {
@@ -1424,11 +1629,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "seni-rupa",
     "prompt": "Ketika melihat gumpalan awan putih di langit cerah pada siang hari, Raka membayangkan bentuk seekor kelinci melompat, sedangkan Tika membayangkan bentuk kapal layar. Perbedaan imajinasi antara Raka dan Tika saat melihat awan yang sama disebabkan karena ....",
     "options": [
-      "pengalaman dan daya khayal setiap orang berbeda",
       "bentuk awan di langit selalu berwarna hitam",
+      "pengalaman dan daya khayal setiap orang berbeda",
       "kedua anak tersebut tidak suka melihat langit"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Perbedaan imajinasi saat melihat awan disebabkan perbedaan pengalaman dan daya khayal tiap orang."
   },
   {
@@ -1437,11 +1642,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "seni-rupa",
     "prompt": "Dalam kegiatan berkarya seni rupa, kita menggunakan berbagai peralatan menggambar dan memotong seperti pensil, kuas, penghapus, gunting, dan penggaris. Benda-benda yang memudahkan proses pembuatan karya seni dan tidak habis dipakai disebut ....",
     "options": [
-      "alat berkarya seni rupa yang tahan lama",
       "bahan berkarya seni rupa yang habis dipakai",
-      "limbah sisa pembuatan karya seni kerajinan"
+      "limbah sisa pembuatan karya seni kerajinan",
+      "alat berkarya seni rupa yang tahan lama"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Alat berkarya adalah perlengkapan yang membantu pembuatan karya dan tidak habis dipakai."
   },
   {
@@ -1463,11 +1668,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "seni-rupa",
     "prompt": "Dalam kegiatan mewarnai gambar, alat pewarna dibedakan menjadi pewarna kering dan pewarna basah. Kelompok alat mewarnai berikut ini yang seluruhnya termasuk jenis pewarna kering (padat dan tidak memerlukan campuran air) adalah ....",
     "options": [
-      "pensil warna, krayon, dan pastel minyak",
       "cat air, cat poster, dan tinta bak",
+      "pensil warna, krayon, dan pastel minyak",
       "cat minyak, cat akrilik, dan pewarna makanan"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Pensil warna, krayon, dan pastel minyak termasuk pewarna kering (padat)."
   },
   {
@@ -1476,11 +1681,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "seni-rupa",
     "prompt": "Untuk membuat karya tiga dimensi yang lentur, siswa kelas dua dapat membuat adonan playdough buatan sendiri dari bahan tepung terigu, garam, air, pewarna makanan, dan minyak goreng. Fungsi penambahan minyak goreng pada adonan playdough tersebut adalah agar adonan menjadi lentur dan ....",
     "options": [
-      "dapat menolak air sehingga tidak mudah lengket",
       "mudah larut apabila terkena tetesan air hujan",
-      "mengeras seketika seperti batu kali yang berat"
+      "mengeras seketika seperti batu kali yang berat",
+      "dapat menolak air sehingga tidak mudah lengket"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Penambahan minyak goreng pada adonan playdough membuatnya lentur dan dapat menolak air."
   },
   {
@@ -1502,11 +1707,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "seni-rupa",
     "prompt": "Teknik dussel (gosok) merupakan teknik menggambar dengan cara menggosokkan goresan pensil atau krayon menggunakan jari, kapas, tisu, maupun gulungan kertas. Tujuan utama penggunaan teknik dussel pada sebuah gambar adalah untuk menghasilkan kesan ....",
     "options": [
-      "efek gelap terang atau gradasi bayangan yang halus",
       "garis tepi putus-putus yang sangat kasar",
+      "efek gelap terang atau gradasi bayangan yang halus",
       "titik-titik warna yang terpisah saling berjauhan"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Teknik dussel (gosok) dilakukan dengan menggosok arsiran pensil atau krayon memakai kapas, tisu, atau jari agar menghasilkan efek gelap terang dan bayangan yang halus."
   },
   {
@@ -1515,11 +1720,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "seni-rupa",
     "prompt": "Perhatikan pernyataan berikut: \"Menggambar menggunakan ujung penghapus di atas bidang arsiran pensil memiliki cara kerja yang sama seperti menggambar menggunakan jari pada kaca jendela yang berdebu, yaitu dengan menghapus sebagian lapisannya.\" Berdasarkan eksplorasi teknik gambar dalam modul Seni Rupa kelas dua, pernyataan tersebut adalah ....",
     "options": [
-      "benar karena keduanya membentuk gambar dengan menghapus sebagian lapisan",
-      "salah karena keduanya memakai teknik lipat kertas origami",
-      "salah karena keduanya harus memakai cat air basah"
+      "salah karena memakai teknik melipat kertas warna",
+      "salah karena wajib memakai cat air yang basah",
+      "benar karena menghapus lapisan agar muncul terang"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Menggambar dengan penghapus di atas arsiran pensil membentuk garis atau cahaya terang dengan cara menghilangkan sebagian arsiran, sama halnya seperti jari yang menyapu debu pada kaca jendela."
   },
   {
@@ -1539,14 +1744,44 @@ export const QUESTIONS_PART_2: Question[] = [
     "id": "seni-rupa-29",
     "number": 29,
     "subjectId": "seni-rupa",
-    "prompt": "Dalam membentuk karya kerajinan dari tanah liat atau plastisin, perajin sering menggunakan teknik pijat atau cubit (pinching) yang dipadukan bersama teknik pilin (coiling). Cara melakukan teknik pijat atau cubit pada tanah liat yang benar adalah ....",
+    "prompt": "Perhatikan tabel teknik berkarya seni rupa 2D dan 3D berikut ini! Dalam membentuk karya kerajinan dari tanah liat atau plastisin, cara melakukan teknik pijat atau cubit (pinching) sesuai baris ke-4 tabel yang benar adalah ....",
     "options": [
-      "menekan dan menjepit memakai ibu jari telunjuk",
       "memukul tanah liat memakai palu kayu besar",
+      "menekan dan menjepit memakai ibu jari telunjuk",
       "memotong tanah liat memakai pisau dapur tajam"
     ],
-    "correctIndex": 0,
-    "explanation": "Teknik pijat/cubit (pinching) dilakukan dengan menekan dan menjepit tanah liat memakai ibu jari dan jari telunjuk."
+    "correctIndex": 1,
+    "explanation": "Teknik pijat/cubit (pinching) dilakukan dengan menekan dan menjepit tanah liat memakai ibu jari dan jari telunjuk.",
+    "table": {
+      "title": "Tabel Teknik Berkarya Seni Rupa Kelas 2 SD",
+      "headers": [
+        "Nama Teknik",
+        "Media yang Digunakan",
+        "Cara Mengerjakannya"
+      ],
+      "rows": [
+        [
+          "Dussel (Gosok)",
+          "Pensil grafit / krayon",
+          "Menggosok arsiran memakai jari atau kapas"
+        ],
+        [
+          "Kolase",
+          "Daun, biji, kain perca",
+          "Menempelkan aneka bahan berbeda jenis"
+        ],
+        [
+          "Pilin (Coiling)",
+          "Tanah liat / plastisin",
+          "Memelintir bahan memanjang seperti tali"
+        ],
+        [
+          "Cubit (Pinching)",
+          "Tanah liat / plastisin",
+          "??? (Tentukan cara mengerjakannya)"
+        ]
+      ]
+    }
   },
   {
     "id": "seni-rupa-30",
@@ -1554,11 +1789,11 @@ export const QUESTIONS_PART_2: Question[] = [
     "subjectId": "seni-rupa",
     "prompt": "Setelah bentuk mangkuk kecil dari tanah liat selesai dibentuk menggunakan teknik cubit, bagian dinding atas mangkuk ditambahkan hiasan melingkar dari tanah liat yang dipelintir memanjang menyerupai tali atau cacing. Teknik membentuk tanah liat dengan cara memelintir memanjang seperti tali tersebut dinamakan ....",
     "options": [
-      "teknik pilin (coiling) untuk menambah tinggi wadah",
       "teknik lempeng (slab) menggunakan alat penggilas kayu",
-      "teknik cetak tekan menggunakan cetakan gips"
+      "teknik cetak tekan menggunakan cetakan gips",
+      "teknik pilin (coiling) untuk menambah tinggi wadah"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Teknik pilin (coiling) dilakukan dengan memelintir tanah liat memanjang menyerupai tali."
   }
 ];

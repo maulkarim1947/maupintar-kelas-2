@@ -218,12 +218,14 @@ function resolveSubjectId(subjectName: string): SubjectId {
     (s) => s.name.toLowerCase() === lower || s.shortName.toLowerCase() === lower
   );
   if (found) return found.id;
+  if (lower.includes('inggris') || lower.includes('english')) return 'bahasa-inggris';
   if (lower.includes('jawa')) return 'bahasa-jawa';
   if (lower.includes('btq') || lower.includes('qur')) return 'btq';
   if (lower.includes('matematika')) return 'matematika';
   if (lower.includes('pai') || lower.includes('agama')) return 'pai';
   if (lower.includes('pjok') || lower.includes('jasmani')) return 'pjok';
   if (lower.includes('pancasila') || lower.includes('pkn')) return 'pancasila';
+  if (lower.includes('musik')) return 'seni-musik';
   if (lower.includes('seni')) return 'seni-rupa';
   return 'bahasa-indonesia';
 }

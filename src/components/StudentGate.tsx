@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { ShieldAlert, ArrowRight, UserCheck } from 'lucide-react';
-import { CLASS_OPTIONS, EXAM_PERIOD_LABEL, GRADE_LABEL, REGION_LABEL } from '../content/subjects.ts';
+import { CLASS_OPTIONS, EXAM_PERIOD_LABEL, GRADE_LABEL, REGION_LABEL, SUBJECTS } from '../content/subjects.ts';
+import { ALL_QUESTIONS } from '../content/bankSoal.ts';
 import type { StudentProfile } from '../types.ts';
 import { soundEngine } from '../utils/soundAndSpeech.ts';
 
@@ -98,7 +99,7 @@ export const StudentGate: React.FC<StudentGateProps> = ({
                 {EXAM_PERIOD_LABEL}
               </h2>
               <p className="text-sm sm:text-base text-[#4A5248] leading-relaxed">
-                Berlatih 8 mata pelajaran lengkap (240 soal dan pembahasan) serta baca ringkasan{' '}
+                Berlatih {SUBJECTS.length} mata pelajaran lengkap ({ALL_QUESTIONS.length} soal dan pembahasan) serta baca ringkasan{' '}
                 <strong className="text-[#1E241E]">Materi Inti Wajib Paham</strong> dengan suara pemandu.
                 Siswa langsung masuk memakai nama dan kelas tanpa perlu login Google.
               </p>

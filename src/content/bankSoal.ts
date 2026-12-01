@@ -1,8 +1,13 @@
 import type { ExamMode, Question, ShuffledQuestion, SubjectId } from '../types.ts';
 import { QUESTIONS_PART_1 } from './questionsPart1.ts';
 import { QUESTIONS_PART_2 } from './questionsPart2.ts';
+import { QUESTIONS_PART_3 } from './questionsPart3.ts';
 
-export const ALL_QUESTIONS: Question[] = [...QUESTIONS_PART_1, ...QUESTIONS_PART_2];
+export const ALL_QUESTIONS: Question[] = [
+  ...QUESTIONS_PART_1,
+  ...QUESTIONS_PART_2,
+  ...QUESTIONS_PART_3,
+];
 
 export function getQuestionsBySubject(subjectId: SubjectId): Question[] {
   return ALL_QUESTIONS.filter((q) => q.subjectId === subjectId);
@@ -39,6 +44,7 @@ export function buildExamQuestions(subjectId: SubjectId, mode: ExamMode): Shuffl
       originalNumber: q.number,
       displayOrder: idx + 1,
       prompt: q.prompt,
+      table: q.table,
       options: shuffledOptions,
       correctOriginalIndex: q.correctIndex,
       explanation: q.explanation,

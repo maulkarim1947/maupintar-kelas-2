@@ -72,7 +72,7 @@ export const MateriIntiView: React.FC<MateriIntiViewProps> = ({
     soundEngine.playBlockClick();
     downloadCompletePrintModule(MATERI_INTI_LIST, SUBJECTS);
     setDownloadNotice(
-      '✅ 1 File Modul Lengkap (8 Mapel, Maks 2 Halaman per Mapel) berhasil diunduh!'
+      `✅ 1 File Modul Lengkap (${SUBJECTS.length} Mapel, Maks 2 Halaman per Mapel) berhasil diunduh!`
     );
     setTimeout(() => setDownloadNotice(null), 4000);
   };
@@ -163,7 +163,7 @@ export const MateriIntiView: React.FC<MateriIntiViewProps> = ({
           </div>
         </div>
 
-        {/* 8-Subject Selector Tabs */}
+        {/* Subject Selector Tabs */}
         <div className="flex flex-wrap gap-2 pt-2 border-t-2 border-[#E5DEC9]">
           {SUBJECTS.map((s) => {
             const active = s.id === subject.id;
@@ -463,10 +463,10 @@ export const MateriIntiView: React.FC<MateriIntiViewProps> = ({
               </p>
               <ul className="list-disc pl-5 space-y-1 text-xs text-[#4A5248] leading-relaxed">
                 <li>
-                  <strong>1 File Siap Cetak:</strong> Memuat materi seluruh 8 mata pelajaran lengkap dengan tabel pemetaan 30 butir soal SAS.
+                  <strong>1 File Siap Cetak:</strong> Memuat materi seluruh {SUBJECTS.length} mata pelajaran lengkap dengan tabel pemetaan 30 butir soal SAS.
                 </li>
                 <li>
-                  <strong>Maksimal 2 Halaman per Mapel:</strong> Didesain presisi (A4 portrait) agar hemat kertas, padat, dan bebas tercecer (Total 16 halaman untuk 8 mapel).
+                  <strong>Maksimal 2 Halaman per Mapel:</strong> Didesain presisi (A4 portrait) agar hemat kertas, padat, dan bebas tercecer (Total {SUBJECTS.length * 2} halaman untuk {SUBJECTS.length} mapel).
                 </li>
                 <li>
                   <strong>Sesuai Buku Resmi Kemendikbud:</strong> Mengacu pada buku teks Kurikulum Merdeka dan modul pendamping guru Kabupaten Sidoarjo.
@@ -487,7 +487,7 @@ export const MateriIntiView: React.FC<MateriIntiViewProps> = ({
                 className="mc-btn mc-btn-emerald w-full py-3 px-4 text-xs sm:text-sm flex items-center justify-center gap-2 font-bold"
               >
                 <FileDown className="w-5 h-5" />
-                <span>Unduh 1 File Lengkap (Semua 8 Mapel · 16 Hal)</span>
+                <span>Unduh 1 File Lengkap (Semua {SUBJECTS.length} Mapel · {SUBJECTS.length * 2} Hal)</span>
               </button>
 
               <button

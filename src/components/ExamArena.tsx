@@ -20,6 +20,7 @@ import type {
   SubjectMeta,
 } from '../types.ts';
 import { soundEngine } from '../utils/soundAndSpeech.ts';
+import { QuestionVisuals } from './QuestionVisuals.tsx';
 
 interface ExamArenaProps {
   draft: ExamDraft;
@@ -43,109 +44,6 @@ function getCheatStatus(total: number): CheatStatus {
   if (total <= 2) return 'Perlu Perhatian';
   return 'Pelanggaran Fokus';
 }
-
-const TableVisualizer: React.FC<{ prompt: string }> = ({ prompt }) => {
-  const lower = prompt.toLowerCase();
-  if (lower.includes('tabel') && (lower.includes('keluarga david') || lower.includes('piket'))) {
-    return (
-      <div className="my-4 overflow-x-auto border-3 border-[#2D332B] bg-[#FAF7F0] p-3 shadow-sm">
-        <div className="flex items-center gap-2 mb-2 pb-2 border-b-2 border-[#D6D2C8]">
-          <span className="w-3 h-3 bg-[#1F9D55] inline-block border border-[#14532D]"></span>
-          <p className="font-pixel text-xs text-[#14532D] uppercase tracking-wider">
-            Tabel Jadwal Tugas Piket Keluarga David
-          </p>
-        </div>
-        <table className="w-full text-left border-collapse text-xs sm:text-sm">
-          <thead>
-            <tr className="bg-[#3B4239] text-white">
-              <th className="p-2 border border-[#2D332B] font-extrabold">Nama Anggota Keluarga</th>
-              <th className="p-2 border border-[#2D332B] font-extrabold">Hari Sabtu</th>
-              <th className="p-2 border border-[#2D332B] font-extrabold">Hari Minggu</th>
-            </tr>
-          </thead>
-          <tbody className="divide-y divide-[#E5DEC9]">
-            <tr className="bg-white">
-              <td className="p-2 border border-[#D6D2C8] font-bold text-[#1E241E]">Ayah</td>
-              <td className="p-2 border border-[#D6D2C8] text-[#4A5248]">Menyapu halaman</td>
-              <td className="p-2 border border-[#D6D2C8] text-[#4A5248]">Membersihkan kaca</td>
-            </tr>
-            <tr className="bg-[#FAF7F0]">
-              <td className="p-2 border border-[#D6D2C8] font-bold text-[#1E241E]">Ibu</td>
-              <td className="p-2 border border-[#D6D2C8] text-[#4A5248]">Memasak sarapan</td>
-              <td className="p-2 border border-[#D6D2C8] text-[#4A5248]">Mencuci pakaian</td>
-            </tr>
-            <tr className="bg-white">
-              <td className="p-2 border border-[#D6D2C8] font-bold text-[#1E241E]">David</td>
-              <td className="p-2 border border-[#D6D2C8] text-[#4A5248]">Merapikan kamar</td>
-              <td className="p-2 border border-[#D6D2C8] text-[#4A5248]">Menyiram bunga</td>
-            </tr>
-            <tr className="bg-[#FAF7F0]">
-              <td className="p-2 border border-[#D6D2C8] font-bold text-[#1E241E]">Adik</td>
-              <td className="p-2 border border-[#D6D2C8] text-[#4A5248]">Merapikan mainan</td>
-              <td className="p-2 border border-[#D6D2C8] text-[#4A5248]">Memberi makan ikan</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    );
-  }
-
-  if (lower.includes('grafik batang')) {
-    const items = [
-      { label: 'Jeruk', count: 12, color: 'bg-[#F59E0B] border-[#B45309]' },
-      { label: 'Apel', count: 8, color: 'bg-[#EF4444] border-[#991B1B]' },
-      { label: 'Pisang', count: 5, color: 'bg-[#EAB308] border-[#854D0E]' },
-    ];
-    return (
-      <div className="my-4 border-3 border-[#2D332B] bg-[#FAF7F0] p-3.5 shadow-sm">
-        <div className="flex items-center gap-2 mb-3 pb-2 border-b-2 border-[#D6D2C8]">
-          <span className="w-3 h-3 bg-[#0284C7] inline-block border border-[#074366]"></span>
-          <p className="font-pixel text-xs text-[#074366] uppercase tracking-wider">
-            Ilustrasi Grafik Batang Tegak: Buah Kesukaan Siswa
-          </p>
-        </div>
-        <div className="bg-white border-2 border-[#D6D2C8] p-4">
-          <div className="flex items-end justify-around gap-4 h-36 border-b-2 border-l-2 border-[#2D332B] px-4 pt-3 pb-0">
-            {items.map((item) => (
-              <div key={item.label} className="flex flex-col items-center gap-1 h-full justify-end w-20">
-                <span className="text-xs font-mono-num font-extrabold text-[#1E241E]">{item.count}</span>
-                <div
-                  className={`w-10 sm:w-12 border-2 ${item.color}`}
-                  style={{ height: `${Math.round((item.count / 14) * 100)}%` }}
-                />
-              </div>
-            ))}
-          </div>
-          <div className="flex justify-around gap-4 px-4 pt-2">
-            {items.map((item) => (
-              <span key={item.label} className="w-20 text-center text-xs font-bold text-[#1E241E]">
-                {item.label}
-              </span>
-            ))}
-          </div>
-        </div>
-      </div>
-    );
-  }
-
-  if (lower.includes('daftar belanjaan')) {
-    return (
-      <div className="my-4 border-3 border-[#2D332B] bg-[#FAF7F0] p-3 shadow-sm">
-        <div className="flex items-center gap-2 mb-2 pb-2 border-b-2 border-[#D6D2C8]">
-          <span className="w-3 h-3 bg-[#0284C7] inline-block border border-[#074366]"></span>
-          <p className="font-pixel text-xs text-[#074366] uppercase tracking-wider">
-            Catatan Daftar Belanjaan Ibu
-          </p>
-        </div>
-        <div className="bg-white border-2 border-[#D6D2C8] p-3 text-xs sm:text-sm text-[#1E241E] font-semibold">
-          1. Gula pasir &nbsp;&nbsp; 2. Tepung terigu &nbsp;&nbsp; 3. Minyak goreng
-        </div>
-      </div>
-    );
-  }
-
-  return null;
-};
 
 export const ExamArena: React.FC<ExamArenaProps> = ({
   draft,
@@ -607,11 +505,11 @@ export const ExamArena: React.FC<ExamArenaProps> = ({
             </button>
           </div>
 
-          <p className="text-base sm:text-lg font-semibold text-[#1E241E] leading-relaxed">
+          <p className="text-base sm:text-lg font-semibold text-[#1E241E] leading-relaxed whitespace-pre-line">
             {currentQ.prompt}
           </p>
 
-          <TableVisualizer prompt={currentQ.prompt} />
+          <QuestionVisuals prompt={currentQ.prompt} table={currentQ.table} />
 
           <div className="space-y-3">
             {currentQ.options.map((opt) => {

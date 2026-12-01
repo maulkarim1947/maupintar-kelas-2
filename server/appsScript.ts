@@ -221,7 +221,7 @@ export const GOOGLE_APPS_SCRIPT_TEMPLATE = `/**
  *
  * FITUR OTOMATIS:
  * 1. Membuat Folder Utama di Google Drive Guru: "MauPintar - SAS Kelas 2"
- * 2. Membuat Subfolder Otomatis per Mata Pelajaran (8 Mapel: Agama Islam, Pancasila, B. Indonesia, Matematika, PJOK, Seni Rupa, B. Inggris, B. Jawa)
+ * 2. Membuat Subfolder Otomatis per Mata Pelajaran (10 Mapel: B. Indonesia, B. Jawa, BTQ, Matematika, PAI, PJOK, Pancasila, Seni Rupa, B. Inggris, Seni Musik)
  * 3. Di dalam setiap folder mapel:
  *    a. Spreadsheet Rekap Nilai ("Rekap Nilai - [Nama Mapel]") dengan 15 kolom, otomatis diurutkan sesuai ABJAD NAMA SISWA (A-Z)
  *    b. Lembar Catatan Hasil Ujian & Pengawas Kejujuran Lengkap per Siswa (".txt")

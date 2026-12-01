@@ -1,11 +1,13 @@
 export type SubjectId =
   | 'bahasa-indonesia'
+  | 'bahasa-inggris'
   | 'bahasa-jawa'
   | 'btq'
   | 'matematika'
   | 'pai'
   | 'pjok'
   | 'pancasila'
+  | 'seni-musik'
   | 'seni-rupa';
 
 export type ExamMode = 'simulasi' | 'latihan';
@@ -34,11 +36,18 @@ export interface SubjectMeta {
   questionCount: number;
 }
 
+export interface QuestionTable {
+  title: string;
+  headers: string[];
+  rows: string[][];
+}
+
 export interface Question {
   id: string;
   number: number;
   subjectId: SubjectId;
   prompt: string;
+  table?: QuestionTable;
   options: string[];
   correctIndex: number;
   explanation: string;
@@ -49,6 +58,7 @@ export interface ShuffledQuestion {
   originalNumber: number;
   displayOrder: number;
   prompt: string;
+  table?: QuestionTable;
   /** Options in shuffled display order */
   options: Array<{
     label: string;
