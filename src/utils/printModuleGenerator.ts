@@ -620,11 +620,11 @@ export function generateFullPrintModuleHtml(
     }
 
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-family: "Times New Roman", Times, serif;
       color: #1A201A;
       background-color: #E2DDD5;
-      font-size: 8.5pt;
-      line-height: 1.35;
+      font-size: 11pt;
+      line-height: 1.0;
       -webkit-font-smoothing: antialiased;
     }
 
