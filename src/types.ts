@@ -75,10 +75,19 @@ export interface StudySource {
   url: string;
 }
 
+export interface StudyTableRow {
+  topic: string;
+  definition: string;
+  details: string[];
+  exampleOrTip: string;
+}
+
 export interface StudyChapter {
   id: string;
   title: string;
+  atpGoal?: string;
   summary: string;
+  conceptTable: StudyTableRow[];
   keyConcepts: string[];
   rulesAndFormulas: string[];
   thinkingPattern: string;
@@ -87,6 +96,7 @@ export interface StudyChapter {
 export interface StudyGuide {
   subjectId: SubjectId;
   overview: string;
+  cpFaseA?: string;
   chapters: StudyChapter[];
   sources: StudySource[];
 }

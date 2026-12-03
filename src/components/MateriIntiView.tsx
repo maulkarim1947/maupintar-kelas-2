@@ -198,10 +198,11 @@ export const MateriIntiView: React.FC<MateriIntiViewProps> = ({
             )}
           </div>
           <p className="text-sm text-[#4A3219] leading-relaxed">{guide.overview}</p>
-          {sasMapping && (
-            <p className="text-xs text-[#5C3A1B] font-semibold pt-1">
-              <strong>Capaian Pembelajaran:</strong> {sasMapping.targetCompetency}
-            </p>
+          {guide.cpFaseA && (
+            <div className="mt-2 bg-[#FAF7F0] border-l-4 border-[#14532D] px-3 py-2 text-xs text-[#1E241E] leading-relaxed">
+              <strong className="text-[#14532D]">Acuan Resmi CP Fase A:</strong>{' '}
+              {guide.cpFaseA.replace(/^CP(?:\s*&\s*ATP[^:]*|\s*Fase\s*A)?:\s*/i, '')}
+            </div>
           )}
         </div>
 
@@ -362,33 +363,67 @@ export const MateriIntiView: React.FC<MateriIntiViewProps> = ({
               </button>
             </div>
 
-            <div className="p-5 sm:p-6 space-y-5">
+            <div className="p-5 sm:p-6 space-y-4">
+              {chap.atpGoal && (
+                <div className="bg-[#EFF6FF] border-l-4 border-[#0284C7] px-3.5 py-2 text-xs sm:text-sm text-[#0C4A6E] font-medium">
+                  <strong>Alur Tujuan Pembelajaran (ATP):</strong>{' '}
+                  {chap.atpGoal.replace(/^ATP:\s*/i, '')}
+                </div>
+              )}
+
               <p className="text-sm sm:text-base text-[#1E241E] leading-relaxed font-medium">
                 {chap.summary}
               </p>
 
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-                <div className="bg-[#FAF7F0] border-2 border-[#D6D2C8] p-4 space-y-2.5">
-                  <h4 className="text-sm font-extrabold text-[#14532D]">
-                    Konsep &amp; Definisi Wajib Paham
-                  </h4>
-                  <ul className="space-y-2 text-sm text-[#1E241E] leading-relaxed list-disc pl-5">
-                    {chap.keyConcepts.map((item) => (
-                      <li key={item}>{item}</li>
+              {/* Structured Focus Table: Pengertian, Ciri-Ciri/Perbedaan, Contoh & Trik */}
+              <div className="overflow-x-auto border-2 border-[#2D332B]">
+                <table className="w-full text-left text-xs sm:text-sm border-collapse">
+                  <thead>
+                    <tr className="bg-[#14532D] text-white">
+                      <th className="p-3 w-[18%] font-bold border-r border-[#1F9D55]">Materi / Konsep</th>
+                      <th className="p-3 w-[25%] font-bold border-r border-[#1F9D55]">Pengertian (1 Tarikan Napas)</th>
+                      <th className="p-3 w-[35%] font-bold border-r border-[#1F9D55]">Ciri-Ciri / Perbedaan / Kaidah</th>
+                      <th className="p-3 w-[22%] font-bold">Contoh &amp; Trik Hafal</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-[#D6D2C8]">
+                    {chap.conceptTable.map((row, rIdx) => (
+                      <tr key={rIdx} className={rIdx % 2 === 0 ? 'bg-white' : 'bg-[#FAF7F0]'}>
+                        <td className="p-3 font-extrabold text-[#14532D] align-top border-r border-[#E5DEC9]">
+                          {row.topic}
+                        </td>
+                        <td className="p-3 text-[#1E241E] leading-snug align-top border-r border-[#E5DEC9] font-medium">
+                          {row.definition}
+                        </td>
+                        <td className="p-3 text-[#1E241E] leading-snug align-top border-r border-[#E5DEC9]">
+                          <div className="space-y-1">
+                            {row.details.map((line, lIdx) => {
+                              const isHeading = line.trim().endsWith(':');
+                              const isIndented = line.startsWith('   ');
+                              return (
+                                <div
+                                  key={lIdx}
+                                  className={
+                                    isHeading
+                                      ? `font-extrabold text-[#074366] ${lIdx > 0 ? 'pt-1.5' : ''}`
+                                      : isIndented
+                                        ? 'pl-3 text-[#2D332B]'
+                                        : 'text-[#1E241E]'
+                                  }
+                                >
+                                  {line.trim()}
+                                </div>
+                              );
+                            })}
+                          </div>
+                        </td>
+                        <td className="p-3 text-[#78350F] bg-[#FFFBEB]/60 leading-snug align-top font-medium">
+                          {row.exampleOrTip}
+                        </td>
+                      </tr>
                     ))}
-                  </ul>
-                </div>
-
-                <div className="bg-[#EFF6FF] border-2 border-[#93C5FD] p-4 space-y-2.5">
-                  <h4 className="text-sm font-extrabold text-[#074366]">
-                    Rumus, Aturan Bahasa &amp; Kaidah
-                  </h4>
-                  <ul className="space-y-2 text-sm text-[#1E241E] leading-relaxed list-disc pl-5">
-                    {chap.rulesAndFormulas.map((rule) => (
-                      <li key={rule}>{rule}</li>
-                    ))}
-                  </ul>
-                </div>
+                  </tbody>
+                </table>
               </div>
 
               <div className="bg-[#FFFBEB] border-2 border-[#F59E0B] p-4 flex items-start gap-3">
@@ -463,16 +498,16 @@ export const MateriIntiView: React.FC<MateriIntiViewProps> = ({
               </p>
               <ul className="list-disc pl-5 space-y-1 text-xs text-[#4A5248] leading-relaxed">
                 <li>
-                  <strong>1 File Siap Cetak:</strong> Memuat materi seluruh {SUBJECTS.length} mata pelajaran lengkap dengan tabel pemetaan 30 butir soal SAS.
+                  <strong>Font Times New Roman 11 &amp; Spasi 1:</strong> Seluruh teks modul cetak diset presisi pada huruf Times New Roman ukuran 11 pt dengan spasi baris 1.0 agar terbaca tegas dan nyaman.
                 </li>
                 <li>
-                  <strong>Maksimal 2 Halaman per Mapel:</strong> Didesain presisi (A4 portrait) agar hemat kertas, padat, dan bebas tercecer (Total {SUBJECTS.length * 2} halaman untuk {SUBJECTS.length} mapel).
+                  <strong>Format Tabel Terstruktur per Bab:</strong> Memuat Pengertian (1 tarikan napas), Ciri-ciri, Perbedaan tersusun rapi per baris (tidak gandeng), beserta Contoh dan Trik Hafal.
                 </li>
                 <li>
-                  <strong>Sesuai Buku Resmi Kemendikbud:</strong> Mengacu pada buku teks Kurikulum Merdeka dan modul pendamping guru Kabupaten Sidoarjo.
+                  <strong>1 File Lengkap &amp; Terpadu CP/ATP:</strong> Mengacu pada CP Fase A &amp; ATP Kemendikbudristek, modul pendamping siswa/guru, serta artikel edukasi terpercaya.
                 </li>
                 <li>
-                  <strong>Mudah Disimpan &amp; Dicetak:</strong> File dapat dibuka offline di HP/laptop dan langsung dicetak ke kertas atau disimpan sebagai PDF.
+                  <strong>Siap Cetak A4 (Hemat Kertas):</strong> File dapat langsung dibuka di HP/laptop dan dicetak ke kertas atau disimpan sebagai PDF.
                 </li>
               </ul>
             </div>

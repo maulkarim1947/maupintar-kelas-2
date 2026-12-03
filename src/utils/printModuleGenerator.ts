@@ -354,8 +354,53 @@ export const SUBJECT_SAS_MAPPING: Record<
   },
 };
 
+function renderChapterRowsHtml(chapters: StudyGuide['chapters']): string {
+  return chapters
+    .map((chap) => {
+      const chapHeaderRow = `
+        <tr class="chapter-divider-row">
+          <td colspan="3">
+            <strong>${escapeHtml(chap.title)}</strong>${
+        chap.atpGoal ? ` — <span class="atp-inline">${escapeHtml(chap.atpGoal)}</span>` : ''
+      }
+          </td>
+        </tr>
+      `;
+
+      const tableRows = (chap.conceptTable || [])
+        .map((row) => {
+          const detailLines = row.details
+            .map((line) => {
+              const trimmed = line.trim();
+              const isHeading = trimmed.endsWith(':');
+              const isIndented = line.startsWith('   ');
+              if (isHeading) {
+                return `<div class="detail-heading">${escapeHtml(trimmed)}</div>`;
+              }
+              return `<div class="${isIndented ? 'detail-sub' : 'detail-item'}">${escapeHtml(trimmed)}</div>`;
+            })
+            .join('');
+
+          return `
+            <tr>
+              <td class="col-topic"><strong>${escapeHtml(row.topic)}</strong></td>
+              <td class="col-def">${escapeHtml(row.definition)}</td>
+              <td class="col-details">
+                ${detailLines}
+                <div class="detail-example"><strong>Contoh / Trik:</strong> ${escapeHtml(row.exampleOrTip)}</div>
+              </td>
+            </tr>
+          `;
+        })
+        .join('');
+
+      return chapHeaderRow + tableRows;
+    })
+    .join('\n');
+}
+
 /**
- * Builds the complete HTML page for a single subject (strictly 2 pages)
+ * Builds clean, table-focused HTML pages per subject (Times New Roman 11pt, line-height 1.0)
  */
 function buildSubjectPagesHtml(
   guide: StudyGuide,
@@ -366,208 +411,110 @@ function buildSubjectPagesHtml(
   const mapData = SUBJECT_SAS_MAPPING[guide.subjectId];
   if (!mapData) return '';
 
-  const page1Number = subjectIndex * 2 + 1;
-  const page2Number = subjectIndex * 2 + 2;
-  const totalPages = totalSubjects * 2;
+  const splitIndex = Math.ceil(guide.chapters.length / 2);
+  const firstHalfChapters = guide.chapters.slice(0, splitIndex);
+  const secondHalfChapters = guide.chapters.slice(splitIndex);
 
-  // Chapter 1 & Chapter 2 highlights for Page 1
-  const chap1 = guide.chapters[0];
-  const chap2 = guide.chapters[1];
+  const cpText = guide.cpFaseA
+    ? guide.cpFaseA.replace(/^CP(?:\s*&\s*ATP[^:]*|\s*Fase\s*A)?:\s*/i, '')
+    : mapData.targetCompetency;
 
-  // Chapter 3 & Chapter 4 highlights for Page 2
-  const chap3 = guide.chapters[2];
-  const chap4 = guide.chapters[3];
+  const sourcesText = guide.sources
+    .map((s) => `${s.title} (${s.publisher})`)
+    .join(' · ');
 
   return `
-  <!-- ==================== MAPEL: ${escapeHtml(meta.name)} (PAGE 1 DARI 2) ==================== -->
-  <div class="sheet-page" id="page-${page1Number}">
-    <!-- Header Instansi & Identitas Ujian -->
+  <!-- ==================== MAPEL: ${escapeHtml(meta.name)} (BAGIAN 1: BAB 1–2) ==================== -->
+  <div class="sheet-page" id="subject-${escapeHtml(guide.subjectId)}-p1">
     <div class="page-top-header">
       <div class="header-branding">
         <div class="brand-logo-box">MP</div>
-        <div class="brand-texts">
+        <div>
           <div class="brand-title">BIMBINGAN BELAJAR MAUPINTAR · SIDOARJO</div>
-          <div class="brand-subtitle">MODUL PENDAMPING RESMI MATERI INTI &amp; STRATEGI SUKSES SAS KELAS 2 SD</div>
+          <div class="brand-subtitle">MODUL TABEL MATERI INTI &amp; CP/ATP SAS KELAS 2 SD (MAPEL ${subjectIndex + 1} DARI ${totalSubjects})</div>
         </div>
       </div>
       <div class="header-badges">
         <span class="badge badge-emerald">${escapeHtml(mapData.curriculumCode)}</span>
-        <span class="badge badge-dark">HALAMAN 1 DARI 2</span>
+        <span class="badge badge-dark">BAGIAN 1</span>
       </div>
     </div>
 
-    <!-- Subject Banner -->
     <div class="subject-banner">
       <div class="subject-title-row">
         <h1 class="subject-name">${escapeHtml(meta.name)}</h1>
-        <span class="subject-tag">Fase A · Kelas 2 SD · Kurikulum Merdeka Kemendikbudristek</span>
+        <span class="subject-tag">Kurikulum Merdeka · Kelas 2 SD Semester 1</span>
       </div>
       <div class="subject-desc">
-        <strong>Capaian Pembelajaran (CP):</strong> ${escapeHtml(mapData.targetCompetency)}
+        <strong>CP Fase A:</strong> ${escapeHtml(cpText)}
       </div>
     </div>
 
-    <!-- Rangkuman Konsep Bab 1 & Bab 2 -->
-    <div class="content-columns-2">
-      <div class="card-box">
-        <div class="card-box-header bg-emerald">
-          <span class="box-icon">📖</span> ${escapeHtml(chap1?.title || 'Bab 1')}
-        </div>
-        <div class="card-box-body">
-          <p class="summary-lead">${escapeHtml(chap1?.summary || '')}</p>
-          <ul class="bullet-list">
-            ${(chap1?.keyConcepts || []).slice(0, 4).map((k) => `<li>${escapeHtml(k)}</li>`).join('')}
-          </ul>
-        </div>
-      </div>
-
-      <div class="card-box">
-        <div class="card-box-header bg-sky">
-          <span class="box-icon">💡</span> ${escapeHtml(chap2?.title || 'Bab 2')}
-        </div>
-        <div class="card-box-body">
-          <p class="summary-lead">${escapeHtml(chap2?.summary || '')}</p>
-          <ul class="bullet-list">
-            ${(chap2?.keyConcepts || []).slice(0, 4).map((k) => `<li>${escapeHtml(k)}</li>`).join('')}
-          </ul>
-        </div>
-      </div>
-    </div>
-
-    <!-- Tabel Pemetaan Soal SAS No. 1–15 -->
     <div class="table-section">
-      <div class="table-title">
-        <span>📋</span> ${escapeHtml(mapData.page1TableTitle)}
-      </div>
       <table class="sas-table">
         <thead>
           <tr>
-            <th style="width: 15%;">${escapeHtml(mapData.page1Headers[0])}</th>
-            <th style="width: 27%;">${escapeHtml(mapData.page1Headers[1])}</th>
-            <th style="width: 58%;">${escapeHtml(mapData.page1Headers[2])}</th>
+            <th style="width: 20%;">Materi / Konsep</th>
+            <th style="width: 25%;">Pengertian (1 Napas)</th>
+            <th style="width: 55%;">Ciri-Ciri, Perbedaan, Kaidah &amp; Contoh</th>
           </tr>
         </thead>
         <tbody>
-          ${mapData.page1Rows
-            .map(
-              (r) => `
-            <tr>
-              <td class="text-center font-bold text-emerald">${escapeHtml(r[0])}</td>
-              <td class="font-bold">${escapeHtml(r[1])}</td>
-              <td>${escapeHtml(r[2])}</td>
-            </tr>
-          `
-            )
-            .join('')}
+          ${renderChapterRowsHtml(firstHalfChapters)}
         </tbody>
       </table>
     </div>
 
-    <!-- Page 1 Footer -->
     <div class="page-bottom-footer">
-      <div>Bimbel MauPintar Sidoarjo · Dokumen Resmi Bahan Ajar &amp; Ujian SAS Kelas 2 SD</div>
-      <div class="font-bold">Mapel: ${escapeHtml(meta.name)} · Hal. 1 dari 2 (Total Hal. ${page1Number} dari ${totalPages})</div>
+      <div>MauPintar Sidoarjo · Standar Times New Roman 11pt, Spasi 1</div>
+      <div class="font-bold">${escapeHtml(meta.name)} · Bagian 1</div>
     </div>
   </div>
 
-  <!-- ==================== MAPEL: ${escapeHtml(meta.name)} (PAGE 2 DARI 2) ==================== -->
-  <div class="sheet-page" id="page-${page2Number}">
-    <!-- Header Instansi & Identitas Ujian Lanjutan -->
+  <!-- ==================== MAPEL: ${escapeHtml(meta.name)} (BAGIAN 2: LANJUTAN) ==================== -->
+  <div class="sheet-page" id="subject-${escapeHtml(guide.subjectId)}-p2">
     <div class="page-top-header">
       <div class="header-branding">
         <div class="brand-logo-box">MP</div>
-        <div class="brand-texts">
-          <div class="brand-title">BIMBINGAN BELAJAR MAUPINTAR · SIDOARJO</div>
-          <div class="brand-subtitle">MODUL PENDAMPING RESMI MATERI INTI &amp; STRATEGI SUKSES SAS KELAS 2 SD</div>
+        <div>
+          <div class="brand-title">${escapeHtml(meta.name.toUpperCase())} (LANJUTAN)</div>
+          <div class="brand-subtitle">MODUL TABEL MATERI INTI &amp; CP/ATP SAS KELAS 2 SD</div>
         </div>
       </div>
       <div class="header-badges">
         <span class="badge badge-emerald">${escapeHtml(mapData.curriculumCode)}</span>
-        <span class="badge badge-dark">HALAMAN 2 DARI 2</span>
+        <span class="badge badge-dark">BAGIAN 2</span>
       </div>
     </div>
 
-    <!-- Subject Continuation Title -->
-    <div class="subject-banner-mini">
-      <h2 class="subject-name-mini">${escapeHtml(meta.name)} (Lanjutan: Bab 3, Bab 4 &amp; Pemetaan SAS 16–30)</h2>
-    </div>
-
-    <!-- Rangkuman Konsep Bab 3 & Bab 4 -->
-    <div class="content-columns-2">
-      <div class="card-box">
-        <div class="card-box-header bg-emerald">
-          <span class="box-icon">⚡</span> ${escapeHtml(chap3?.title || 'Bab 3')}
-        </div>
-        <div class="card-box-body">
-          <p class="summary-lead">${escapeHtml(chap3?.summary || '')}</p>
-          <ul class="bullet-list">
-            ${(chap3?.keyConcepts || []).slice(0, 4).map((k) => `<li>${escapeHtml(k)}</li>`).join('')}
-          </ul>
-        </div>
-      </div>
-
-      <div class="card-box">
-        <div class="card-box-header bg-sky">
-          <span class="box-icon">🎯</span> ${escapeHtml(chap4?.title || 'Bab 4')}
-        </div>
-        <div class="card-box-body">
-          <p class="summary-lead">${escapeHtml(chap4?.summary || '')}</p>
-          <ul class="bullet-list">
-            ${(chap4?.keyConcepts || []).slice(0, 4).map((k) => `<li>${escapeHtml(k)}</li>`).join('')}
-          </ul>
-        </div>
-      </div>
-    </div>
-
-    <!-- Tabel Pemetaan Soal SAS No. 16–30 -->
     <div class="table-section">
-      <div class="table-title">
-        <span>📋</span> ${escapeHtml(mapData.page2TableTitle)}
-      </div>
       <table class="sas-table">
         <thead>
           <tr>
-            <th style="width: 15%;">${escapeHtml(mapData.page2Headers[0])}</th>
-            <th style="width: 27%;">${escapeHtml(mapData.page2Headers[1])}</th>
-            <th style="width: 58%;">${escapeHtml(mapData.page2Headers[2])}</th>
+            <th style="width: 20%;">Materi / Konsep</th>
+            <th style="width: 25%;">Pengertian (1 Napas)</th>
+            <th style="width: 55%;">Ciri-Ciri, Perbedaan, Kaidah &amp; Contoh</th>
           </tr>
         </thead>
         <tbody>
-          ${mapData.page2Rows
-            .map(
-              (r) => `
-            <tr>
-              <td class="text-center font-bold text-sky">${escapeHtml(r[0])}</td>
-              <td class="font-bold">${escapeHtml(r[1])}</td>
-              <td>${escapeHtml(r[2])}</td>
-            </tr>
-          `
-            )
-            .join('')}
+          ${renderChapterRowsHtml(secondHalfChapters)}
         </tbody>
       </table>
     </div>
 
-    <!-- Trik Cepat & Sumber Rujukan Resmi -->
     <div class="trik-and-sources-box">
-      <div class="trik-section">
-        <div class="trik-title">
-          <span>💡</span> POLA CARA BERPIKIR CEPAT &amp; TRIK LOLOS SAS NILAI 100 (${escapeHtml(meta.name)}):
-        </div>
-        <ul class="trik-list">
-          ${mapData.essentialMnemonics.map((m) => `<li><strong>•</strong> ${escapeHtml(m)}</li>`).join('')}
-        </ul>
-      </div>
-
+      <div class="trik-title">TRIK CEPAT HAFALAN &amp; KUNCI SAS (${escapeHtml(meta.name.toUpperCase())}):</div>
+      <ul class="trik-list">
+        ${mapData.essentialMnemonics.map((m) => `<li>• ${escapeHtml(m)}</li>`).join('')}
+      </ul>
       <div class="sources-strip">
-        <strong>Sumber Referensi Resmi &amp; Modul Pendamping:</strong> ${escapeHtml(mapData.officialBookSource)}
+        <strong>Sumber Acuan:</strong> ${escapeHtml(sourcesText)}
       </div>
     </div>
 
-    <!-- Page 2 Footer -->
     <div class="page-bottom-footer">
-      <div>Bimbel MauPintar Sidoarjo · Dokumen Resmi Bahan Ajar &amp; Ujian SAS Kelas 2 SD</div>
-      <div class="font-bold">Mapel: ${escapeHtml(meta.name)} · Hal. 2 dari 2 (Total Hal. ${page2Number} dari ${totalPages}) · Lolos KKM 75!</div>
+      <div>MauPintar Sidoarjo · Standar Times New Roman 11pt, Spasi 1</div>
+      <div class="font-bold">${escapeHtml(meta.name)} · Bagian 2 (Siap SAS Nilai 100!)</div>
     </div>
   </div>
   `;
@@ -701,25 +648,26 @@ export function generateFullPrintModuleHtml(
     /* Page Container for Preview & Print */
     .print-canvas {
       max-width: 210mm;
-      margin: 20px auto;
+      margin: 16px auto;
     }
 
-    /* Strict A4 Sheet (210mm x 297mm) */
+    /* A4 Sheet Layout: Times New Roman 11pt, Line Spacing 1.0 */
     .sheet-page {
       width: 210mm;
       min-height: 297mm;
-      max-height: 297mm;
-      padding: 10mm 12mm 9mm 12mm;
+      padding: 10mm 11mm 9mm 11mm;
       margin: 0 auto 20px auto;
       background: #FFFFFF;
       box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-      overflow: hidden;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       position: relative;
       page-break-after: always;
       break-after: page;
+      font-family: "Times New Roman", Times, serif;
+      font-size: 11pt;
+      line-height: 1.0;
     }
 
     /* Header Styling */
@@ -727,7 +675,7 @@ export function generateFullPrintModuleHtml(
       display: flex;
       align-items: center;
       justify-content: space-between;
-      border-bottom: 2.5px solid #14532D;
+      border-bottom: 2px solid #14532D;
       padding-bottom: 4px;
       margin-bottom: 6px;
     }
@@ -739,32 +687,30 @@ export function generateFullPrintModuleHtml(
     }
 
     .brand-logo-box {
-      width: 28px;
-      height: 28px;
+      width: 26px;
+      height: 26px;
       background: #14532D;
       color: #FFFFFF;
-      font-weight: 900;
-      font-size: 13px;
+      font-weight: 700;
+      font-size: 11pt;
       display: flex;
       align-items: center;
       justify-content: center;
-      border-radius: 4px;
-      border: 1.5px solid #064E3B;
+      border-radius: 3px;
     }
 
     .brand-title {
-      font-size: 10.5pt;
-      font-weight: 900;
+      font-size: 11pt;
+      font-weight: 700;
       color: #14532D;
-      line-height: 1.1;
-      letter-spacing: 0.3px;
+      line-height: 1.0;
     }
 
     .brand-subtitle {
-      font-size: 6.8pt;
+      font-size: 9pt;
       color: #4A5248;
       font-weight: 700;
-      letter-spacing: 0.2px;
+      line-height: 1.0;
     }
 
     .header-badges {
@@ -777,9 +723,8 @@ export function generateFullPrintModuleHtml(
       display: inline-block;
       padding: 2px 6px;
       border-radius: 3px;
-      font-size: 6.8pt;
-      font-weight: 800;
-      letter-spacing: 0.3px;
+      font-size: 9pt;
+      font-weight: 700;
     }
 
     .badge-emerald {
@@ -793,11 +738,11 @@ export function generateFullPrintModuleHtml(
       color: #FFFFFF;
     }
 
-    /* Subject Banners */
+    /* Subject Banner */
     .subject-banner {
       background: #FAF7F0;
-      border: 1.5px solid #3B4239;
-      border-left: 5px solid #14532D;
+      border: 1px solid #3B4239;
+      border-left: 4px solid #14532D;
       padding: 5px 8px;
       margin-bottom: 6px;
     }
@@ -810,172 +755,139 @@ export function generateFullPrintModuleHtml(
     }
 
     .subject-name {
-      font-size: 12.5pt;
-      font-weight: 900;
+      font-size: 13pt;
+      font-weight: 700;
       color: #14532D;
-      line-height: 1.1;
+      line-height: 1.0;
     }
 
     .subject-tag {
-      font-size: 7pt;
+      font-size: 10pt;
       font-weight: 700;
       color: #074366;
     }
 
     .subject-desc {
-      font-size: 7.2pt;
-      color: #2D332B;
-      margin-top: 2px;
-      line-height: 1.25;
+      font-size: 11pt;
+      color: #1A201A;
+      margin-top: 3px;
+      line-height: 1.0;
     }
 
-    .subject-banner-mini {
-      background: #FAF7F0;
-      border-bottom: 1.5px solid #14532D;
-      padding: 3px 0;
-      margin-bottom: 6px;
-    }
-
-    .subject-name-mini {
-      font-size: 10.5pt;
-      font-weight: 900;
-      color: #14532D;
-    }
-
-    /* 2-Column Summary Cards */
-    .content-columns-2 {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 6px;
-      margin-bottom: 6px;
-    }
-
-    .card-box {
-      border: 1px solid #C4BDAD;
-      background: #FFFFFF;
-      overflow: hidden;
-    }
-
-    .card-box-header {
-      padding: 3px 6px;
-      font-size: 7.6pt;
-      font-weight: 800;
-      display: flex;
-      align-items: center;
-      gap: 4px;
-    }
-
-    .bg-emerald {
-      background: #D1FAE5;
-      color: #064E3B;
-      border-bottom: 1px solid #A7F3D0;
-    }
-
-    .bg-sky {
-      background: #E0F2FE;
-      color: #0C4A6E;
-      border-bottom: 1px solid #BAE6FD;
-    }
-
-    .card-box-body {
-      padding: 4px 6px;
-    }
-
-    .summary-lead {
-      font-size: 7.2pt;
-      font-weight: 600;
-      color: #1E241E;
-      line-height: 1.25;
-      margin-bottom: 4px;
-      border-bottom: 1px dashed #E5DEC9;
-      padding-bottom: 3px;
-    }
-
-    .bullet-list {
-      list-style-type: none;
-      padding-left: 0;
-    }
-
-    .bullet-list li {
-      font-size: 6.9pt;
-      line-height: 1.28;
-      color: #262E26;
-      margin-bottom: 2.5px;
-      position: relative;
-      padding-left: 9px;
-    }
-
-    .bullet-list li::before {
-      content: "▪";
-      position: absolute;
-      left: 0;
-      color: #14532D;
-      font-size: 8pt;
-      line-height: 1;
-    }
-
-    /* SAS Mapping Table */
+    /* Focused Structured Material Table (Strict 11pt Times New Roman, line-height 1.0) */
     .table-section {
       margin-bottom: 6px;
       flex-grow: 1;
     }
 
-    .table-title {
-      font-size: 7.8pt;
-      font-weight: 800;
-      color: #1E241E;
-      margin-bottom: 3px;
-      display: flex;
-      align-items: center;
-      gap: 4px;
-    }
-
     .sas-table {
       width: 100%;
       border-collapse: collapse;
-      font-size: 6.8pt;
-      line-height: 1.25;
+      font-family: "Times New Roman", Times, serif;
+      font-size: 11pt;
+      line-height: 1.0;
+    }
+
+    .sas-table thead {
+      display: table-header-group;
+    }
+
+    .sas-table tr {
+      page-break-inside: avoid;
+      break-inside: avoid;
     }
 
     .sas-table th, .sas-table td {
-      border: 1px solid #D6D2C8;
-      padding: 2.5px 5px;
+      border: 1px solid #52524E;
+      padding: 3px 5px;
       vertical-align: top;
+      font-size: 11pt;
+      line-height: 1.0;
     }
 
     .sas-table th {
-      background: #2D332B;
+      background: #14532D;
       color: #FFFFFF;
-      font-weight: 800;
+      font-weight: 700;
       text-align: left;
-      font-size: 7pt;
     }
 
-    .sas-table tr:nth-child(even) td {
+    .sas-table tr.chapter-divider-row td {
+      background: #E0F2FE;
+      color: #0C4A6E;
+      padding: 3px 6px;
+      font-size: 11pt;
+      line-height: 1.0;
+    }
+
+    .atp-inline {
+      font-weight: 400;
+      color: #1E293B;
+    }
+
+    .col-topic {
+      color: #14532D;
       background: #FAF8F5;
     }
 
-    .text-center { text-align: center; }
-    .font-bold { font-weight: 700; }
-    .text-emerald { color: #065F46; }
-    .text-sky { color: #0369A1; }
+    .col-def {
+      color: #1A201A;
+    }
 
-    /* Page 2 Bottom Trik & Sources Box */
+    .col-details {
+      color: #1A201A;
+    }
+
+    .detail-heading {
+      font-weight: 700;
+      color: #074366;
+      margin-top: 2px;
+      line-height: 1.0;
+    }
+
+    .detail-heading:first-child {
+      margin-top: 0;
+    }
+
+    .detail-item {
+      line-height: 1.0;
+      margin-top: 1px;
+    }
+
+    .detail-sub {
+      padding-left: 10px;
+      line-height: 1.0;
+      margin-top: 1px;
+    }
+
+    .detail-example {
+      margin-top: 3px;
+      padding-top: 2px;
+      border-top: 1px dashed #B8B2A6;
+      color: #78350F;
+      line-height: 1.0;
+    }
+
+    .font-bold { font-weight: 700; }
+
+    /* Bottom Trik & Sources Box */
     .trik-and-sources-box {
       background: #FFFBEB;
-      border: 1.5px solid #F59E0B;
-      padding: 5px 8px;
+      border: 1.5px solid #D97706;
+      padding: 5px 7px;
       margin-bottom: 6px;
+      page-break-inside: avoid;
+      break-inside: avoid;
+      font-size: 11pt;
+      line-height: 1.0;
     }
 
     .trik-title {
-      font-size: 7.4pt;
-      font-weight: 800;
+      font-size: 11pt;
+      font-weight: 700;
       color: #92400E;
       margin-bottom: 3px;
-      display: flex;
-      align-items: center;
-      gap: 4px;
+      line-height: 1.0;
     }
 
     .trik-list {
@@ -983,18 +895,19 @@ export function generateFullPrintModuleHtml(
     }
 
     .trik-list li {
-      font-size: 6.8pt;
-      color: #78350F;
-      line-height: 1.25;
+      font-size: 11pt;
+      color: #1A201A;
+      line-height: 1.0;
       margin-bottom: 2px;
     }
 
     .sources-strip {
-      border-top: 1px dashed #FCD34D;
-      margin-top: 4px;
+      border-top: 1px dashed #D97706;
+      margin-top: 3px;
       padding-top: 3px;
-      font-size: 6.4pt;
-      color: #4A5248;
+      font-size: 10pt;
+      color: #2D332B;
+      line-height: 1.0;
     }
 
     /* Page Footer */
@@ -1003,20 +916,23 @@ export function generateFullPrintModuleHtml(
       padding-top: 3px;
       display: flex;
       justify-content: space-between;
-      font-size: 6.6pt;
-      color: #555E55;
+      font-size: 9.5pt;
+      color: #4A5248;
+      line-height: 1.0;
     }
 
-    /* Print Media Rules */
+    /* Print Media Rules: Enforce 11pt Times New Roman, single line-height 1.0 */
     @media print {
       @page {
         size: A4 portrait;
-        margin: 0;
+        margin: 8mm 9mm;
       }
 
       body {
         background: #FFFFFF;
-        font-size: 8.5pt;
+        font-family: "Times New Roman", Times, serif;
+        font-size: 11pt;
+        line-height: 1.0;
       }
 
       .screen-control-bar {
@@ -1029,18 +945,16 @@ export function generateFullPrintModuleHtml(
       }
 
       .sheet-page {
-        width: 210mm;
-        height: 297mm;
-        min-height: 297mm;
-        max-height: 297mm;
-        padding: 9mm 11mm 8mm 11mm;
+        width: 100%;
+        min-height: auto;
+        padding: 0;
         margin: 0;
         box-shadow: none;
         page-break-after: always;
         break-after: page;
-        page-break-inside: avoid;
-        break-inside: avoid;
-        overflow: hidden;
+        font-family: "Times New Roman", Times, serif;
+        font-size: 11pt;
+        line-height: 1.0;
       }
 
       /* Force background colors in print */
@@ -1056,8 +970,8 @@ export function generateFullPrintModuleHtml(
   <!-- Floating Screen Control Bar -->
   <div class="screen-control-bar">
     <div class="title-group">
-      <h1>🖨️ MODUL MATERI INTI &amp; PEMBAHASAN SAS KELAS 2 SD (MAUPINTAR)</h1>
-      <p>Format Resmi Siap Cetak A4 · Maksimal 2 Halaman per Mata Pelajaran · Standar Kurikulum Merdeka Kemendikbudristek</p>
+      <h1>🖨️ MODUL TABEL MATERI INTI &amp; CP/ATP SAS KELAS 2 SD (MAUPINTAR)</h1>
+      <p>Format Siap Cetak A4 · Huruf Times New Roman 11 pt · Spasi 1 · Standar Kemendikbudristek &amp; Pendamping Siswa</p>
     </div>
 
     <div class="screen-btn-group">
